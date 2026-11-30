@@ -265,9 +265,28 @@ var T = {
     privT: "Kein Konto. Die Daten bleiben auf Ihrem Handy.", priv: "Keine E-Mail, keine Anmeldung. Sie können eine Sicherungskopie behalten.",
     luckyT: "Gemacht für Lucky", lucky: "Lucky ist ein 6-jähriger Pinscher. PetCare entstand, weil sein Besitzer seine Impfungen vergaß. Eine portugiesische App, von einer einzigen Person gemacht.",
     siga: "Folgen Sie PetCare:", vet: "Die App ersetzt nicht den Tierarzt.", politica: "Datenschutzerklärung"
+  },
+  "it": {
+    nome: "Italiano", titulo: "PetCare: Salute di Cane e Gatto", img: "en", // ainda sem capturas italianas: imagens em inglês
+    lema: "La salute del tuo animale, sul telefono",
+    sub: "Vaccini e sverminazioni con la sveglia nel giorno giusto, peso, documenti e un volantino «Animale smarrito» in un minuto. Per cani, gatti e più di 20 altri animali.",
+    gratisLinha: "Gratis per Android e iPhone · Premium facoltativo",
+    qr: "Inquadra con la fotocamera del telefono per installare", abrir: "Apertura dello store…",
+    fTitulo: "Cosa fa PetCare",
+    f1t: "Una sveglia nel giorno giusto", f1d: "Suona come una sveglia, anche con l'app chiusa. Segna la dose come somministrata e la prossima viene programmata.",
+    f2t: "Dose saltata? Te lo ricorda ancora", f2d: "Se dimentichi una dose, PetCare continua a ricordartela per un mese al massimo, finché non la registri.",
+    f3t: "Volantino «Animale smarrito»", f3d: "Foto, segni particolari e recapiti in un volantino pronto da stampare o condividere, in circa un minuto.",
+    f4t: "Una scheda per il veterinario", f4d: "Vaccini, trattamenti e peso in una scheda PDF da portare alla visita.",
+    gpTitulo: "Gratis, con Premium facoltativo",
+    gratisH: "Sempre gratis", gratis: ["Vaccini, sverminazioni e promemoria", "Piano vaccinale suggerito", "Agenda: visite, bagno e toelettatura", "Volantino «Animale smarrito»", "Registro delle spese"],
+    premiumH: "Premium (facoltativo)", premium: ["Nessuna pubblicità", "Schede PDF illimitate", "Resoconto delle spese", "Scheda per chi si prende cura dell'animale", "QR di emergenza per il collare"],
+    ads: "La versione gratuita mostra pubblicità.",
+    privT: "Nessun account. I dati restano sul tuo telefono.", priv: "Niente e-mail né registrazione. Puoi conservare un backup.",
+    luckyT: "Pensata per Lucky", lucky: "Lucky è un Pinscher di 6 anni. PetCare è nata perché il suo proprietario dimenticava i suoi vaccini. È un'app portoghese, fatta da una sola persona.",
+    siga: "Segui PetCare:", vet: "L'app non sostituisce il medico veterinario.", politica: "Informativa sulla privacy"
   }
 };
-var ORDEM = ["pt-PT", "pt-BR", "en", "es", "fr", "de"];
+var ORDEM = ["pt-PT", "pt-BR", "en", "es", "fr", "de", "it"];
 
 function escolher(l) {
   l = (l || "").toLowerCase();
@@ -285,7 +304,7 @@ function aplicar(id) {
     ul.innerHTML = "";
     t[ul.getAttribute("data-lista")].forEach(function (x) { var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
   });
-  document.querySelectorAll("[data-img]").forEach(function (img) { img.src = "img/" + id + "-" + img.getAttribute("data-img") + ".webp"; img.alt = t.titulo; });
+  document.querySelectorAll("[data-img]").forEach(function (img) { img.src = "img/" + (t.img || id) + "-" + img.getAttribute("data-img") + ".webp"; img.alt = t.titulo; });
   document.querySelectorAll("#linguas button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === id ? "true" : "false"); });
 }
 
