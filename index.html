@@ -1,8 +1,463 @@
 <!doctype html>
-<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LFSA Apps</title>
-<style>body{margin:0;font-family:system-ui,sans-serif;background:#fff8e6;color:#2b2418}main{max-width:640px;margin:0 auto;padding:32px 16px}a{color:#7a5a00;font-weight:600}</style></head>
-<body><main><h1>LFSA Apps</h1>
-<p>Políticas de privacidade / Privacy policies:</p>
-<ul><li><a href="petcare/">PetCare</a></li><li><a href="medistock/">MediStock</a></li><li><a href="bancaplus/">BancaPro</a></li><li><a href="novemeses/">Nove Meses</a></li></ul>
-<p>Contacto / Contact: lfsaapps@gmail.com</p></main></body></html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LFSA Apps · Aplicações para telemóvel</title>
+<meta name="description" content="LFSA Apps: aplicações para telemóvel de um programador independente em Portugal. PetCare, MediStock, Sueca &amp; Bisca, Contas da Obra, Terra a Terra e BancaPro. Mobile apps by an independent developer in Portugal.">
+<meta property="og:title" content="LFSA Apps">
+<meta property="og:description" content="Aplicações para telemóvel de um programador independente em Portugal: PetCare, MediStock, jogos e contas de obra.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lfsaapps.github.io/">
+<meta property="og:image" content="https://lfsaapps.github.io/img/petcare-1.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2a4a'/%3E%3Cpath d='M20 14v30h24v-7H28V14z' fill='%23ffc233'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --tinta: #172033; --mudo: #5a6578; --fundo: #f6f3ec; --cartao: #ffffff; --linha: #e7e1d3;
+    --noite: #131c33; --ouro: #ffc233; --raio: 24px;
+    --sombra: 0 1px 2px rgba(23,32,51,.06), 0 12px 32px rgba(23,32,51,.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fundo); line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  ul { list-style: none; }
+  .faixa { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+  /* língua: só uma das versões aparece */
+  html[lang="en"] .pt { display: none !important; }
+  html:not([lang="en"]) .en { display: none !important; }
+
+  /* cabeçalho */
+  .topo { position: sticky; top: 0; z-index: 20; background: rgba(246,243,236,.88); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--linha); }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+  .marca { display: flex; align-items: baseline; gap: 6px; text-decoration: none; font-size: 21px; letter-spacing: -.02em; }
+  .marca b { font-weight: 900; }
+  .marca span { font-weight: 500; color: var(--mudo); }
+  .menu { display: flex; align-items: center; gap: 4px; }
+  .menu a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 8px 12px; border-radius: 999px; }
+  .menu a:hover { background: rgba(23,32,51,.07); }
+  .lingua { display: inline-flex; border: 1px solid var(--linha); background: #fff; border-radius: 999px; padding: 2px; margin-left: 6px; }
+  .lingua button { border: 0; background: transparent; color: var(--tinta); font: inherit; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  .lingua button[aria-pressed="true"] { background: var(--tinta); color: #fff; cursor: default; }
+  .lingua button:not([aria-pressed="true"]):hover { background: rgba(23,32,51,.08); }
+
+  /* herói */
+  .heroi { padding: 44px 0 36px; background:
+      radial-gradient(900px 380px at 85% -10%, rgba(255,194,51,.35), transparent 60%),
+      radial-gradient(700px 360px at 0% 10%, rgba(43,100,240,.14), transparent 60%); }
+  .heroi .faixa { display: grid; gap: 30px; }
+  .etiqueta { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7a5a00; background: #fff1c9; border-radius: 999px; padding: 5px 12px; }
+  h1 { font-size: clamp(34px, 8.6vw, 60px); line-height: 1.04; letter-spacing: -.035em; font-weight: 900; margin-top: 14px; max-width: 14ch; }
+  .sub { font-size: clamp(17px, 4.2vw, 20px); color: var(--mudo); margin-top: 16px; max-width: 56ch; }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .botao { display: inline-block; text-decoration: none; font-weight: 800; font-size: 16px; border-radius: 14px; padding: 13px 22px; background: var(--tinta); color: #fff; }
+  .botao.claro { background: #fff; color: var(--tinta); border: 1px solid var(--linha); }
+  .botao:hover { filter: brightness(1.12); }
+  .icones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 360px; }
+  .icones a { text-decoration: none; text-align: center; font-size: 12.5px; font-weight: 700; color: var(--mudo); }
+  .icones img { width: 100%; max-width: 92px; aspect-ratio: 1; margin: 0 auto 6px; border-radius: 22%; box-shadow: var(--sombra); background: #fff; transition: transform .2s; }
+  .icones a:hover img { transform: translateY(-3px); }
+
+  /* secções */
+  section { padding: 48px 0; }
+  .cab { margin-bottom: 26px; max-width: 62ch; }
+  h2 { font-size: clamp(27px, 6vw, 38px); line-height: 1.1; letter-spacing: -.03em; font-weight: 900; }
+  .cab p { color: var(--mudo); margin-top: 10px; font-size: 17px; }
+
+  /* cartões */
+  .destaque { display: grid; gap: 22px; }
+  .cartao { background: var(--cartao); border-radius: var(--raio); box-shadow: var(--sombra); overflow: hidden; display: flex; flex-direction: column; border: 1px solid rgba(23,32,51,.05); }
+  .vitrine { display: flex; justify-content: center; align-items: flex-end; gap: 10px; padding: 24px 18px 0; height: 270px; overflow: hidden; background: var(--tom, #eee); }
+  .vitrine img { width: 31%; max-width: 150px; height: auto; border-radius: 14px 14px 0 0; box-shadow: 0 10px 28px rgba(0,0,0,.25); }
+  .vitrine img:nth-child(2) { transform: translateY(-12px); }
+  .vitrine.dois img { width: 38%; max-width: 160px; }
+  .vitrine.dois img:nth-child(2) { transform: translateY(0); margin-bottom: -14px; }
+  .corpo { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
+  .nome { display: flex; align-items: center; gap: 14px; }
+  .nome img { width: 64px; height: 64px; border-radius: 22%; flex: none; box-shadow: 0 2px 10px rgba(0,0,0,.15); background: #fff; }
+  .nome h3 { font-size: 22px; line-height: 1.15; letter-spacing: -.02em; }
+  .nome small { display: block; font-size: 13.5px; color: var(--mudo); font-weight: 600; margin-top: 2px; }
+  .frase { margin-top: 14px; font-size: 16.5px; }
+  .lista { margin-top: 14px; display: grid; gap: 6px; font-size: 15px; color: #2c374b; }
+  .lista li { padding-left: 24px; position: relative; }
+  .lista li::before { content: ""; position: absolute; left: 2px; top: .42em; width: 12px; height: 7px; border-left: 2.5px solid var(--cor, #2b64f0); border-bottom: 2.5px solid var(--cor, #2b64f0); transform: rotate(-45deg); }
+  .lista li.mais { color: var(--mudo); font-style: italic; }
+  .lista li.mais::before { border: 0; width: 5px; height: 5px; border-radius: 50%; background: var(--cor, #2b64f0); transform: none; left: 5px; top: .62em; }
+  .nota { margin-top: 14px; font-size: 13.5px; color: var(--mudo); }
+  .selo { display: inline-block; font-size: 12px; font-weight: 800; border-radius: 6px; padding: 2px 7px; background: #3a1d4a; color: #fff; margin-right: 6px; letter-spacing: .02em; }
+  .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 20px; }
+  .ver { margin-top: 12px; font-weight: 800; font-size: 14.5px; }
+  .ver[hidden] { display: none; }
+
+  /* botões das lojas (feitos em HTML/CSS) */
+  a.loja { display: inline-flex; align-items: center; gap: 8px; background: #0b0b0d; color: #fff; text-decoration: none; border-radius: 11px; border: 1px solid #8a8a90; padding: 7px 12px 7px 11px; min-height: 48px; }
+  a.loja:hover { background: #26262c; }
+  a.loja svg { width: 24px; height: 24px; flex: none; }
+  a.loja span { display: block; line-height: 1.1; }
+  a.loja small { display: block; white-space: nowrap; font-size: 11px; font-weight: 500; opacity: .9; }
+  a.loja b { display: block; white-space: nowrap; font-size: 16.5px; font-weight: 700; letter-spacing: -.01em; margin-top: 1px; }
+  .lojas a.loja { flex: 1 1 0; min-width: 150px; justify-content: flex-start; }
+  .lojas.coluna a.loja { flex: 1 1 100%; }
+
+  /* cores por app */
+  .petcare { --tom: linear-gradient(160deg, #ffd23f, #ffa000); --cor: #d98200; }
+  .medistock { --tom: linear-gradient(160deg, #3b78ff, #1b3fa8); --cor: #2b64f0; }
+  .sueca { --tom: linear-gradient(160deg, #1f7a46, #0f3d25); --cor: #1f7a46; }
+  .obra { --tom: linear-gradient(160deg, #ffc933, #f09a00); --cor: #c47b00; }
+  .terra { --tom: linear-gradient(160deg, #2a62c9, #123a85); --cor: #1d4fa6; }
+  .bancapro { --tom: linear-gradient(160deg, #3a1d6e, #0f0a24); --cor: #1fa463; }
+
+  .mais-apps { display: grid; gap: 22px; }
+
+  /* imprensa */
+  .imprensa { background: var(--noite); color: #eef1f8; border-radius: 32px 32px 0 0; margin-top: 24px; }
+  .imprensa h2 { color: #fff; }
+  .imprensa .cab p { color: #aab4cb; }
+  .duas { display: grid; gap: 28px; }
+  .quem { align-self: start; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--raio); padding: 24px; }
+  .quem h3, .kit h3 { font-size: 18px; margin-bottom: 8px; }
+  .quem p { color: #cfd6e6; margin-top: 8px; }
+  .contacto { display: inline-block; margin-top: 16px; background: var(--ouro); color: #1b1500; font-weight: 900; text-decoration: none; padding: 13px 20px; border-radius: 14px; font-size: 17px; word-break: break-all; }
+  .contacto:hover { filter: brightness(1.06); }
+  .kit { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: var(--raio); padding: 24px; }
+  .kit li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: center; padding: 10px 0; border-top: 1px solid rgba(255,255,255,.1); }
+  .kit li:first-child { border-top: 0; }
+  .kit img { width: 44px; height: 44px; border-radius: 22%; }
+  .kit strong { display: block; font-size: 15.5px; }
+  .kit .lig { font-size: 14px; color: #aab4cb; }
+  .kit .lig a { color: #ffd979; font-weight: 700; text-underline-offset: 3px; display: inline-block; padding: 4px 5px; }
+  .zip { display: inline-block; margin-top: 14px; font-weight: 800; color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 12px; padding: 10px 16px; text-decoration: none; font-size: 15px; }
+  .zip:hover { background: rgba(255,255,255,.1); }
+
+  /* rodapé */
+  footer { background: var(--noite); color: #aab4cb; padding: 8px 0 34px; font-size: 14px; }
+  footer .faixa { border-top: 1px solid rgba(255,255,255,.12); padding-top: 24px; }
+  footer h4 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: #8d98b2; margin-bottom: 10px; }
+  footer ul { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  footer a { color: #d6dcec; text-underline-offset: 3px; }
+  footer .fim { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+
+  @media (min-width: 640px) {
+    .mais-apps { grid-template-columns: 1fr 1fr; }
+    .vitrine { height: 290px; }
+  }
+  @media (min-width: 860px) {
+    .heroi { padding: 72px 0 60px; }
+    .heroi .faixa { grid-template-columns: 1.25fr .75fr; align-items: center; gap: 48px; }
+    .icones { justify-self: end; max-width: 400px; gap: 20px; }
+    .destaque { grid-template-columns: 1fr 1fr; gap: 28px; }
+    .vitrine { height: 330px; padding-top: 30px; }
+    .duas { grid-template-columns: 1fr 1.2fr; gap: 28px; }
+    section { padding: 72px 0; }
+  }
+  @media (min-width: 1100px) {
+    .mais-apps { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .mais-apps .vitrine { height: 250px; }
+    .mais-apps .corpo { padding: 20px; }
+    .mais-apps .nome h3 { font-size: 20px; }
+  }
+  @media (max-width: 420px) {
+    .menu a.ocultavel { display: none; }
+    .faixa { padding: 0 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .icones img { transition: none; } }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="faixa barra">
+    <a class="marca" href="#"><b>LFSA</b><span>Apps</span></a>
+    <nav class="menu" aria-label="Navegação">
+      <a href="#apps" class="ocultavel"><span class="pt">Apps</span><span class="en">Apps</span></a>
+      <a href="#imprensa"><span class="pt">Imprensa</span><span class="en">Press</span></a>
+      <div class="lingua" id="lingua" role="group" aria-label="Português / English"><button type="button" data-l="pt" lang="pt" aria-label="Português">PT</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="heroi">
+  <div class="faixa">
+    <div>
+      <span class="etiqueta"><span class="pt">Programador independente · Portugal</span><span class="en">Independent developer · Portugal</span></span>
+      <h1><span class="pt">Apps simples, para o dia a dia.</span><span class="en">Simple apps for everyday life.</span></h1>
+      <p class="sub"><span class="pt">Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.</span><span class="en">Mobile apps made by one person: to look after your pet’s health, take your medicines on time, write quotes for building jobs and play card and word games. Free to download, with discreet ads and, in some of them, an optional Premium.</span></p>
+      <div class="acoes">
+        <a class="botao" href="#apps"><span class="pt">Ver as apps</span><span class="en">See the apps</span></a>
+        <a class="botao claro" href="#imprensa"><span class="pt">Imprensa</span><span class="en">Press</span></a>
+      </div>
+    </div>
+    <nav class="icones" aria-label="Apps">
+      <a href="#petcare"><img src="img/ic-petcare.webp" alt="" width="92" height="92">PetCare</a>
+      <a href="#medistock"><img src="img/ic-medistock.webp" alt="" width="92" height="92">MediStock</a>
+      <a href="#obra"><img src="img/ic-obra.webp" alt="" width="92" height="92">Contas da Obra</a>
+      <a href="#bancapro"><img src="img/ic-bancapro.webp" alt="" width="92" height="92">BancaPro</a>
+      <a href="#sueca"><img src="img/ic-sueca.webp" alt="" width="92" height="92">Sueca &amp; Bisca</a>
+      <a href="#terra"><img src="img/ic-terra.webp" alt="" width="92" height="92">Terra a Terra</a>
+    </nav>
+  </div>
+</div>
+
+<section id="apps">
+  <div class="faixa">
+    <div class="cab">
+      <h2><span class="pt">Em destaque</span><span class="en">Featured</span></h2>
+      <p><span class="pt">Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.</span><span class="en">Two apps for looking after the ones you love: your pet and your medication.</span></p>
+    </div>
+    <div class="destaque">
+
+      <!-- PetCare -->
+      <article class="cartao petcare" id="petcare">
+        <div class="vitrine" aria-hidden="true">
+          <img src="img/petcare-1.webp" data-en="img/en/petcare-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/petcare-2.webp" data-en="img/en/petcare-2.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/petcare-3.webp" data-en="img/en/petcare-3.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-petcare.webp" alt="" width="64" height="64">
+            <div><h3>PetCare</h3><small><span class="pt">Vacinas do Cão e Gato</span><span class="en">Dog &amp; Cat Health</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.</span><span class="en">Your pet's health record, always in your pocket: vaccines and parasite treatments with a reminder on the right day.</span></p>
+          <ul class="lista">
+            <li><span class="pt">Para cães, gatos e mais de 20 outros animais</span><span class="en">For dogs, cats and 20+ other animals</span></li>
+            <li><span class="pt">Alarme com som, mesmo com a app fechada</span><span class="en">Alarm sound, even with the app closed</span></li>
+            <li><span class="pt">Cartaz «Animal perdido» pronto a partilhar</span><span class="en">“Lost pet” poster ready to share</span></li>
+            <li><span class="pt">Ficha em PDF para levar ao veterinário</span><span class="en">PDF record to take to the vet</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <p class="nota"><span class="pt">Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.</span><span class="en">No account: your data stays encrypted on your phone. It does not replace your vet.</span></p>
+          <div class="lojas">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829416820"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+          </div>
+          <a class="ver" hidden data-pagina href="petcare/app/"><span class="pt">Página completa da app →</span><span class="en">Full app page →</span></a>
+        </div>
+      </article>
+
+      <!-- MediStock -->
+      <article class="cartao medistock" id="medistock">
+        <div class="vitrine" aria-hidden="true">
+          <img src="img/medistock-1.webp" data-en="img/en/medistock-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/medistock-2.webp" data-en="img/en/medistock-2.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/medistock-4.webp" data-en="img/en/medistock-4.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-medistock.webp" alt="" width="64" height="64">
+            <div><h3>MediStock</h3><small><span class="pt">Lembrete Medicação</span><span class="en">Medication Reminder</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.</span><span class="en">A medication alarm at the right time, with a voice that says the name, and your pill stock always in view. Simple, with large text.</span></p>
+          <ul class="lista">
+            <li><span class="pt">Alarme a sério, como um despertador</span><span class="en">A real alarm, like an alarm clock</span></li>
+            <li><span class="pt">Aviso quando a caixa está a acabar</span><span class="en">A warning when a pack is running out</span></li>
+            <li><span class="pt">Consultas e exames num só sítio</span><span class="en">Appointments and tests in one place</span></li>
+            <li><span class="pt">Relatório em PDF para levar ao médico</span><span class="en">PDF report to take to your doctor</span></li>
+            <li><span class="pt">Cuidar à distância: a família vê se a toma foi feita (Premium)</span><span class="en">Care from a distance: family can see if a dose was taken (Premium)</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <p class="nota"><span class="pt">Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.</span><span class="en">No account: your health data stays encrypted on your phone. It is not a medical device.</span></p>
+          <div class="lojas">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.medistock.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833540416"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+          </div>
+          <a class="ver" hidden data-pagina href="medistock/app/"><span class="pt">Página completa da app →</span><span class="en">Full app page →</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab">
+      <h2><span class="pt">Mais apps</span><span class="en">More apps</span></h2>
+      <p><span class="pt">Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.</span><span class="en">A tool for people who work on building jobs, a notebook for your betting bankroll and games to pass the time.</span></p>
+    </div>
+    <div class="mais-apps">
+
+      <!-- Contas da Obra -->
+      <article class="cartao obra" id="obra">
+        <div class="vitrine dois" aria-hidden="true">
+          <img src="img/obra-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/obra-2.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-obra.webp" alt="" width="64" height="64">
+            <div><h3>Contas da Obra</h3><small><span class="pt">Orçamentos</span><span class="en">Quotes &amp; job costing</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.</span><span class="en">For painters, builders, electricians and renovations: PDF quotes, expenses, hours and what each job really earned.</span></p>
+          <ul class="lista">
+            <li><span class="pt">Orçamento em PDF enviado por WhatsApp</span><span class="en">PDF quote sent by WhatsApp</span></li>
+            <li><span class="pt">Gastos com foto do talão e horas por obra</span><span class="en">Expenses with a photo of the receipt, and hours per job</span></li>
+            <li><span class="pt">Calculadoras de tinta, azulejo e mais</span><span class="en">Paint, tile and other material calculators</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <div class="lojas coluna">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833074391"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BancaPro (só Android) -->
+      <article class="cartao bancapro" id="bancapro">
+        <div class="vitrine dois" aria-hidden="true">
+          <img src="img/bancapro-1.webp" data-en="img/en/bancapro-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/bancapro-2.webp" data-en="img/en/bancapro-2.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-bancapro.webp" alt="" width="64" height="64">
+            <div><h3>BancaPro</h3><small><span class="pt">Gestão de Banca</span><span class="en">Bankroll tracker</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.</span><span class="en">A notebook to log sports bets and follow your bankroll. It is not a betting site: you cannot place bets in the app.</span></p>
+          <ul class="lista">
+            <li><span class="pt">Estatísticas por desporto, liga e clube</span><span class="en">Stats by sport, league and club</span></li>
+            <li><span class="pt">Limites de gasto e pausa voluntária</span><span class="en">Spending limits and voluntary break</span></li>
+            <li><span class="pt">Dados cifrados no telemóvel, sem conta</span><span class="en">Data encrypted on your phone, no account</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <p class="nota"><span class="selo">18+</span><span class="pt">Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt</span><span class="en">Adults only (18+). Play responsibly. Help in Portugal: Linha Vida (SICAD) 1414 · jogoresponsavel.pt</span></p>
+          <div class="lojas coluna">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.bancapro.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sueca & Bisca -->
+      <article class="cartao sueca" id="sueca">
+        <div class="vitrine dois" aria-hidden="true">
+          <img src="img/sueca-1.webp" data-en="img/en/sueca-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/sueca-2.webp" data-en="img/en/sueca-2.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-sueca.webp" alt="" width="64" height="64">
+            <div><h3>Sueca &amp; Bisca</h3><small><span class="pt">Jogos de Cartas</span><span class="en">Card games</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.</span><span class="en">Classic Portuguese card games in one app, against the computer, with large, easy-to-read cards.</span></p>
+          <ul class="lista">
+            <li><span class="pt">Sueca a 4 e Bisca de 3, 7 ou 9 cartas</span><span class="en">Sueca for 4 and Bisca with 3, 7 or 9 cards</span></li>
+            <li><span class="pt">Copas, Dominó, Oito Maluco e mais</span><span class="en">Hearts, Dominoes, Crazy Eights and more</span></li>
+            <li><span class="pt">Tutorial em 4 passos e pista</span><span class="en">4-step tutorial and hints</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <div class="lojas coluna">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829889489"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Terra a Terra -->
+      <article class="cartao terra" id="terra">
+        <div class="vitrine dois" aria-hidden="true">
+          <img src="img/terra-1.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/terra-2.webp" alt="" width="360" height="640" loading="lazy">
+        </div>
+        <div class="corpo">
+          <div class="nome">
+            <img src="img/ic-terra.webp" alt="" width="64" height="64">
+            <div><h3>Terra a Terra</h3><small><span class="pt">Jogo de palavras</span><span class="en">Word game</span></small></div>
+          </div>
+          <p class="frase"><span class="pt">Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.</span><span class="en">A trip around Portugal playing with words: every municipality is a stage and earns an illustrated stamp.</span></p>
+          <ul class="lista">
+            <li><span class="pt">308 concelhos, do Minho ao Algarve, com os Açores e a Madeira</span><span class="en">308 municipalities, from Minho to the Algarve, plus the Azores and Madeira</span></li>
+            <li><span class="pt">Caderneta de selos em estilo azulejo</span><span class="en">A sticker album in azulejo-tile style</span></li>
+            <li><span class="pt">Desafio novo todos os dias</span><span class="en">A new challenge every day</span></li>
+            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+          </ul>
+          <div class="lojas coluna">
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.terraaterra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6835124256"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="imprensa" id="imprensa">
+  <div class="faixa">
+    <div class="cab">
+      <h2><span class="pt">Imprensa</span><span class="en">Press</span></h2>
+      <p><span class="pt">Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.</span><span class="en">For interviews, images or more information about any of the apps.</span></p>
+    </div>
+    <div class="duas">
+      <div class="quem">
+        <h3><span class="pt">Quem faz as apps</span><span class="en">Who makes the apps</span></h3>
+        <p><span class="pt">As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.</span><span class="en">The apps are designed and maintained by Luís Almeida, an independent developer in Portugal, under the name LFSA Apps.</span></p>
+        <p><span class="pt">A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.</span><span class="en">MediStock is not a medical device and PetCare does not replace a vet.</span></p>
+        <a class="contacto" href="mailto:lfsaapps@gmail.com?subject=Imprensa%20%2F%20Press">lfsaapps@gmail.com</a>
+      </div>
+      <div class="kit">
+        <h3><span class="pt">Imagens para imprensa</span><span class="en">Images for press</span></h3>
+        <ul>
+          <li><img src="img/ic-petcare.webp" alt="" width="44" height="44" loading="lazy"><div><strong>PetCare</strong><span class="lig"><a href="img/imprensa/icone-petcare-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/petcare-1-alarme.jpg" data-en="img/imprensa/en/petcare-1-alarme.jpg" download>1</a> <a href="img/imprensa/petcare-2-cartaz.jpg" data-en="img/imprensa/en/petcare-2-cartaz.jpg" download>2</a> <a href="img/imprensa/petcare-3-ficha.jpg" data-en="img/imprensa/en/petcare-3-ficha.jpg" download>3</a> <a href="img/imprensa/petcare-4-diario.jpg" data-en="img/imprensa/en/petcare-4-diario.jpg" download>4</a></span></div></li>
+          <li><img src="img/ic-medistock.webp" alt="" width="44" height="44" loading="lazy"><div><strong>MediStock</strong><span class="lig"><a href="img/imprensa/icone-medistock-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/medistock-1-alarme.jpg" data-en="img/imprensa/en/medistock-1-alarme.jpg" download>1</a> <a href="img/imprensa/medistock-2-caixas.jpg" data-en="img/imprensa/en/medistock-2-caixas.jpg" download>2</a> <a href="img/imprensa/medistock-3-consultas.jpg" data-en="img/imprensa/en/medistock-3-consultas.jpg" download>3</a> <a href="img/imprensa/medistock-4-relatorio.jpg" data-en="img/imprensa/en/medistock-4-relatorio.jpg" download>4</a></span></div></li>
+          <li><img src="img/ic-obra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Contas da Obra</strong><span class="lig"><a href="img/imprensa/icone-contas-da-obra-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/contas-da-obra-1.jpg" download>1</a> <a href="img/imprensa/contas-da-obra-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-bancapro.webp" alt="" width="44" height="44" loading="lazy"><div><strong>BancaPro</strong><span class="lig"><a href="img/imprensa/icone-bancapro-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/bancapro-1.jpg" data-en="img/imprensa/en/bancapro-1.jpg" download>1</a> <a href="img/imprensa/bancapro-2.jpg" data-en="img/imprensa/en/bancapro-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-sueca.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Sueca &amp; Bisca</strong><span class="lig"><a href="img/imprensa/icone-sueca-bisca-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/sueca-bisca-1.jpg" data-en="img/imprensa/en/sueca-bisca-1.jpg" download>1</a> <a href="img/imprensa/sueca-bisca-2.jpg" data-en="img/imprensa/en/sueca-bisca-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-terra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Terra a Terra</strong><span class="lig"><a href="img/imprensa/icone-terra-a-terra-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/terra-a-terra-1.jpg" download>1</a> <a href="img/imprensa/terra-a-terra-2.jpg" download>2</a></span></div></li>
+        </ul>
+        <a class="zip" href="img/imprensa/lfsa-apps-imprensa.zip" data-en="img/imprensa/lfsa-apps-press-en.zip" download><span class="pt">Descarregar tudo (ZIP)</span><span class="en">Download everything (ZIP)</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="faixa">
+    <h4><span class="pt">Políticas de privacidade</span><span class="en">Privacy policies</span></h4>
+    <ul>
+      <li><a href="petcare/">PetCare</a></li>
+      <li><a href="medistock/">MediStock</a></li>
+      <li><a href="contasdaobra/">Contas da Obra</a></li>
+      <li><a href="bancaplus/">BancaPro</a></li>
+      <li><a href="cartas/">Sueca &amp; Bisca</a></li>
+      <li><a href="terraaterra/">Terra a Terra</a></li>
+    </ul>
+    <div class="fim">
+      <span>© 2026 LFSA Apps · Luís Almeida</span>
+      <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Língua: ?lang=pt|en força; senão segue o navegador (português → PT, restantes → EN).
+  var html = document.documentElement, titulos = { pt: "LFSA Apps · Aplicações para telemóvel", en: "LFSA Apps · Mobile apps" };
+  function pôr(l) {
+    var en = l === "en"; html.lang = en ? "en" : "pt-PT"; document.title = titulos[en ? "en" : "pt"];
+    document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (en ? "en" : "pt") ? "true" : "false"); });
+    // capturas e ficheiros de imprensa: versão inglesa quando existe (senão fica a portuguesa)
+    document.querySelectorAll("[data-en]").forEach(function (e) {
+      var a = e.tagName === "IMG" ? "src" : "href";
+      if (!e.dataset.pt) e.dataset.pt = e.getAttribute(a);
+      e.setAttribute(a, en ? e.dataset.en : e.dataset.pt);
+    });
+  }
+  var q = new URLSearchParams(location.search), f = (q.get("lang") || "").toLowerCase();
+  var nav = (navigator.language || "pt").toLowerCase();
+  pôr(f ? (f.indexOf("en") === 0 ? "en" : "pt") : (nav.indexOf("pt") === 0 ? "pt" : "en"));
+  document.querySelectorAll("#lingua button").forEach(function (b) { b.onclick = function () { pôr(b.dataset.l); }; });
+
+  // ?c=<canal> segue para as lojas (Google Play: referrer; App Store: ct); sem ?c= fica «site».
+  var c = (q.get("c") || "site").replace(/[^a-z0-9_-]/gi, "").slice(0, 40) || "site";
+  document.querySelectorAll("a[data-play]").forEach(function (a) { a.href += "&referrer=" + encodeURIComponent("utm_source=" + c + "&utm_medium=web&utm_campaign=site"); });
+  document.querySelectorAll("a[data-apple]").forEach(function (a) { a.href += "?ct=" + encodeURIComponent(c); });
+
+  // Ligação às páginas das apps só no computador (no telemóvel essas páginas abrem logo a loja).
+  var ua = navigator.userAgent || "", movel = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  if (!movel) document.querySelectorAll("a[data-pagina]").forEach(function (a) { a.hidden = false; });
+})();
+</script>
+</body>
+</html>

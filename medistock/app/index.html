@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediStock: Lembrete Medicação</title>
+<meta name="description" content="MediStock: alarme de medicamentos com voz, stock das caixas, consultas e relatório em PDF. Grátis para Android e iPhone. Medication alarm with voice, pill stock and PDF report. Free for Android and iPhone.">
+<meta property="og:title" content="MediStock: Lembrete Medicação">
+<meta property="og:description" content="Alarme de medicamentos à hora certa, stock das caixas e relatório em PDF para o médico. Grátis para Android e iPhone.">
+<meta property="og:image" content="https://lfsaapps.github.io/medistock/app/img/pt-PT-1-alarme.webp">
+<link rel="icon" href="icone-512.png">
+<style>
+  :root { --texto: #121a30; --mudo: #55607a; --acento: #2b64f0; --claro: #7aa2ff; --borda: #d9e1f5; --fundo: #f3f5fa; --noite: #0e1a3d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: var(--fundo); line-height: 1.5; }
+  a { color: inherit; }
+  .faixa { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  header.topo { background: linear-gradient(135deg, #3b78ff, #1b3fa8); color: #fff; }
+  .barra { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 12px; flex-wrap: wrap; }
+  .marca { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 20px; text-decoration: none; }
+  .marca img { width: 40px; height: 40px; border-radius: 10px; }
+  .linguas { display: flex; flex-wrap: wrap; gap: 6px; }
+  .linguas button { border: 0; background: rgba(255,255,255,.2); color: #fff; border-radius: 999px; padding: 5px 10px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .linguas button[aria-pressed="true"] { background: #fff; color: #1b3fa8; }
+
+  .heroi { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: center; padding: 26px 0 44px; }
+  h1 { font-size: 44px; line-height: 1.1; font-weight: 900; }
+  .sub { font-size: 18px; margin-top: 14px; max-width: 480px; opacity: .95; }
+  .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  a.loja { display: inline-block; text-decoration: none; background: #fff; color: #11214d; border-radius: 14px; padding: 11px 18px; font-weight: 800; font-size: 16px; min-width: 170px; text-align: center; }
+  a.loja small { display: block; font-weight: 600; font-size: 12px; opacity: .75; }
+  .gratis-linha { margin-top: 10px; font-weight: 700; font-size: 14px; }
+  .cartao-qr { background: #fff; color: var(--texto); border-radius: 22px; padding: 18px; text-align: center; box-shadow: 0 10px 30px rgba(10,20,70,.3); max-width: 300px; justify-self: center; }
+  .cartao-qr .qr { width: 220px; height: 220px; display: block; margin: 0 auto; }
+  .cartao-qr p { font-weight: 800; margin-top: 8px; }
+  .cartao-qr small { color: var(--mudo); display: block; margin-top: 4px; font-size: 12.5px; }
+
+  section { padding: 44px 0; }
+  h2 { font-size: 30px; font-weight: 900; text-align: center; margin-bottom: 26px; }
+  .funcoes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .funcao { background: #fff; border: 1px solid var(--borda); border-radius: 18px; padding: 12px 12px 16px; text-align: center; }
+  .funcao img { width: 100%; height: auto; border-radius: 12px; display: block; aspect-ratio: 9 / 16; object-fit: cover; background: #dbe6ff; }
+  .funcao h3 { font-size: 17px; margin-top: 12px; }
+  .funcao p { font-size: 14px; color: var(--mudo); margin-top: 4px; }
+
+  .escuro { background: var(--noite); color: #fff; }
+  .destaque-texto { max-width: 720px; margin: 0 auto; text-align: center; }
+  .destaque-texto h2 { margin-bottom: 14px; }
+  .destaque-texto p { font-size: 17px; opacity: .92; }
+  .destaque-texto .etq { display: inline-block; margin-top: 14px; background: rgba(255,255,255,.14); border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
+  .planos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 820px; margin: 0 auto; }
+  .plano { background: #fff; border: 1px solid var(--borda); border-radius: 18px; padding: 20px 22px; }
+  .plano h3 { font-size: 20px; color: var(--acento); margin-bottom: 8px; }
+  .plano ul { list-style: none; }
+  .plano li { padding: 5px 0 5px 26px; position: relative; }
+  .plano li::before { content: "✓"; position: absolute; left: 0; color: var(--acento); font-weight: 900; }
+  .nota-ads { text-align: center; margin-top: 14px; font-size: 14px; color: var(--mudo); }
+
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  .bloco { background: #fff; border: 1px solid var(--borda); border-radius: 18px; padding: 22px; display: flex; gap: 16px; align-items: flex-start; }
+  .bloco .icone { font-size: 34px; }
+  .bloco h3 { font-size: 19px; margin-bottom: 4px; }
+  .bloco p { color: var(--mudo); font-size: 15px; }
+
+  footer { background: var(--noite); color: #d5defa; padding: 26px 0 30px; font-size: 14px; text-align: center; }
+  footer p { margin-top: 4px; opacity: .9; }
+
+  @media (max-width: 860px) {
+    .heroi { grid-template-columns: 1fr; text-align: center; }
+    .sub { margin-left: auto; margin-right: auto; }
+    .lojas { justify-content: center; }
+    .funcoes { grid-template-columns: 1fr 1fr; }
+    .planos, .duas { grid-template-columns: 1fr; }
+    h1 { font-size: 34px; }
+  }
+  @media (max-width: 420px) { .funcoes { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="faixa">
+    <div class="barra">
+      <a class="marca" href="#"><img src="img/icone.webp" alt="">MediStock</a>
+      <nav class="linguas" id="linguas" aria-label="Língua / Language"></nav>
+    </div>
+    <div class="heroi">
+      <div>
+        <h1 data-t="lema">Os seus medicamentos, à hora certa</h1>
+        <p class="sub" data-t="sub"></p>
+        <div class="lojas">
+          <a class="loja" id="google" href="https://play.google.com/store/apps/details?id=pt.medistock.app">Google Play<small>Android</small></a>
+          <a class="loja" id="apple" href="https://apps.apple.com/app/id6833540416">App Store<small>iPhone</small></a>
+        </div>
+        <p class="gratis-linha" data-t="gratisLinha"></p>
+        <p class="gratis-linha" id="aviso" style="font-weight:600"></p>
+      </div>
+      <div class="cartao-qr">
+        <svg class="qr" role="img" aria-label="QR" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges"><rect width="37" height="37" fill="#fff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM10,2h1v1h-1zM11,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM19,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM31,2h1v1h-1zM32,2h1v1h-1zM33,2h1v1h-1zM34,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM12,3h1v1h-1zM13,3h1v1h-1zM14,3h1v1h-1zM18,3h1v1h-1zM19,3h1v1h-1zM21,3h1v1h-1zM22,3h1v1h-1zM28,3h1v1h-1zM34,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM11,4h1v1h-1zM14,4h1v1h-1zM15,4h1v1h-1zM17,4h1v1h-1zM23,4h1v1h-1zM25,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM31,4h1v1h-1zM32,4h1v1h-1zM34,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM10,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM13,5h1v1h-1zM14,5h1v1h-1zM16,5h1v1h-1zM17,5h1v1h-1zM19,5h1v1h-1zM20,5h1v1h-1zM21,5h1v1h-1zM22,5h1v1h-1zM25,5h1v1h-1zM26,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM31,5h1v1h-1zM32,5h1v1h-1zM34,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM13,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM20,6h1v1h-1zM21,6h1v1h-1zM22,6h1v1h-1zM24,6h1v1h-1zM25,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM31,6h1v1h-1zM32,6h1v1h-1zM34,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM13,7h1v1h-1zM14,7h1v1h-1zM15,7h1v1h-1zM18,7h1v1h-1zM21,7h1v1h-1zM28,7h1v1h-1zM34,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM31,8h1v1h-1zM32,8h1v1h-1zM33,8h1v1h-1zM34,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM13,9h1v1h-1zM14,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM19,9h1v1h-1zM20,9h1v1h-1zM23,9h1v1h-1zM24,9h1v1h-1zM25,9h1v1h-1zM26,9h1v1h-1zM2,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM11,10h1v1h-1zM19,10h1v1h-1zM21,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM28,10h1v1h-1zM29,10h1v1h-1zM30,10h1v1h-1zM31,10h1v1h-1zM34,10h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM9,11h1v1h-1zM12,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM18,11h1v1h-1zM20,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM31,11h1v1h-1zM32,11h1v1h-1zM33,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM10,12h1v1h-1zM13,12h1v1h-1zM17,12h1v1h-1zM19,12h1v1h-1zM24,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM31,12h1v1h-1zM33,12h1v1h-1zM6,13h1v1h-1zM11,13h1v1h-1zM12,13h1v1h-1zM13,13h1v1h-1zM16,13h1v1h-1zM17,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM22,13h1v1h-1zM23,13h1v1h-1zM24,13h1v1h-1zM25,13h1v1h-1zM3,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM13,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM20,14h1v1h-1zM21,14h1v1h-1zM22,14h1v1h-1zM28,14h1v1h-1zM29,14h1v1h-1zM30,14h1v1h-1zM31,14h1v1h-1zM34,14h1v1h-1zM2,15h1v1h-1zM3,15h1v1h-1zM4,15h1v1h-1zM5,15h1v1h-1zM7,15h1v1h-1zM11,15h1v1h-1zM18,15h1v1h-1zM21,15h1v1h-1zM25,15h1v1h-1zM26,15h1v1h-1zM29,15h1v1h-1zM31,15h1v1h-1zM2,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM11,16h1v1h-1zM14,16h1v1h-1zM15,16h1v1h-1zM18,16h1v1h-1zM21,16h1v1h-1zM23,16h1v1h-1zM24,16h1v1h-1zM25,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM32,16h1v1h-1zM33,16h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM5,17h1v1h-1zM7,17h1v1h-1zM9,17h1v1h-1zM10,17h1v1h-1zM12,17h1v1h-1zM14,17h1v1h-1zM19,17h1v1h-1zM21,17h1v1h-1zM22,17h1v1h-1zM23,17h1v1h-1zM24,17h1v1h-1zM27,17h1v1h-1zM28,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM3,18h1v1h-1zM6,18h1v1h-1zM7,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM17,18h1v1h-1zM19,18h1v1h-1zM20,18h1v1h-1zM23,18h1v1h-1zM24,18h1v1h-1zM26,18h1v1h-1zM28,18h1v1h-1zM30,18h1v1h-1zM33,18h1v1h-1zM4,19h1v1h-1zM5,19h1v1h-1zM7,19h1v1h-1zM11,19h1v1h-1zM13,19h1v1h-1zM15,19h1v1h-1zM17,19h1v1h-1zM18,19h1v1h-1zM19,19h1v1h-1zM20,19h1v1h-1zM23,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM27,19h1v1h-1zM31,19h1v1h-1zM32,19h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM5,20h1v1h-1zM7,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM12,20h1v1h-1zM14,20h1v1h-1zM15,20h1v1h-1zM16,20h1v1h-1zM17,20h1v1h-1zM20,20h1v1h-1zM22,20h1v1h-1zM25,20h1v1h-1zM26,20h1v1h-1zM29,20h1v1h-1zM31,20h1v1h-1zM33,20h1v1h-1zM2,21h1v1h-1zM4,21h1v1h-1zM5,21h1v1h-1zM6,21h1v1h-1zM9,21h1v1h-1zM13,21h1v1h-1zM16,21h1v1h-1zM24,21h1v1h-1zM29,21h1v1h-1zM33,21h1v1h-1zM34,21h1v1h-1zM3,22h1v1h-1zM4,22h1v1h-1zM6,22h1v1h-1zM8,22h1v1h-1zM9,22h1v1h-1zM11,22h1v1h-1zM14,22h1v1h-1zM17,22h1v1h-1zM18,22h1v1h-1zM24,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM28,22h1v1h-1zM30,22h1v1h-1zM31,22h1v1h-1zM33,22h1v1h-1zM34,22h1v1h-1zM2,23h1v1h-1zM3,23h1v1h-1zM9,23h1v1h-1zM10,23h1v1h-1zM12,23h1v1h-1zM13,23h1v1h-1zM14,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM25,23h1v1h-1zM27,23h1v1h-1zM29,23h1v1h-1zM32,23h1v1h-1zM33,23h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM9,24h1v1h-1zM10,24h1v1h-1zM13,24h1v1h-1zM14,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM25,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM32,24h1v1h-1zM33,24h1v1h-1zM5,25h1v1h-1zM7,25h1v1h-1zM10,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM15,25h1v1h-1zM16,25h1v1h-1zM17,25h1v1h-1zM18,25h1v1h-1zM19,25h1v1h-1zM23,25h1v1h-1zM26,25h1v1h-1zM34,25h1v1h-1zM2,26h1v1h-1zM3,26h1v1h-1zM4,26h1v1h-1zM6,26h1v1h-1zM7,26h1v1h-1zM8,26h1v1h-1zM9,26h1v1h-1zM12,26h1v1h-1zM15,26h1v1h-1zM16,26h1v1h-1zM19,26h1v1h-1zM21,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM28,26h1v1h-1zM29,26h1v1h-1zM30,26h1v1h-1zM10,27h1v1h-1zM11,27h1v1h-1zM12,27h1v1h-1zM14,27h1v1h-1zM15,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM20,27h1v1h-1zM25,27h1v1h-1zM26,27h1v1h-1zM30,27h1v1h-1zM32,27h1v1h-1zM2,28h1v1h-1zM3,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM7,28h1v1h-1zM8,28h1v1h-1zM10,28h1v1h-1zM13,28h1v1h-1zM17,28h1v1h-1zM19,28h1v1h-1zM22,28h1v1h-1zM23,28h1v1h-1zM24,28h1v1h-1zM26,28h1v1h-1zM28,28h1v1h-1zM30,28h1v1h-1zM31,28h1v1h-1zM33,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM11,29h1v1h-1zM15,29h1v1h-1zM16,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM21,29h1v1h-1zM22,29h1v1h-1zM23,29h1v1h-1zM26,29h1v1h-1zM30,29h1v1h-1zM33,29h1v1h-1zM2,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM15,30h1v1h-1zM17,30h1v1h-1zM20,30h1v1h-1zM21,30h1v1h-1zM22,30h1v1h-1zM26,30h1v1h-1zM27,30h1v1h-1zM28,30h1v1h-1zM29,30h1v1h-1zM30,30h1v1h-1zM31,30h1v1h-1zM33,30h1v1h-1zM2,31h1v1h-1zM4,31h1v1h-1zM5,31h1v1h-1zM6,31h1v1h-1zM8,31h1v1h-1zM11,31h1v1h-1zM12,31h1v1h-1zM14,31h1v1h-1zM16,31h1v1h-1zM18,31h1v1h-1zM19,31h1v1h-1zM21,31h1v1h-1zM23,31h1v1h-1zM24,31h1v1h-1zM28,31h1v1h-1zM29,31h1v1h-1zM30,31h1v1h-1zM33,31h1v1h-1zM2,32h1v1h-1zM4,32h1v1h-1zM5,32h1v1h-1zM6,32h1v1h-1zM8,32h1v1h-1zM12,32h1v1h-1zM13,32h1v1h-1zM18,32h1v1h-1zM19,32h1v1h-1zM21,32h1v1h-1zM28,32h1v1h-1zM29,32h1v1h-1zM30,32h1v1h-1zM32,32h1v1h-1zM2,33h1v1h-1zM8,33h1v1h-1zM12,33h1v1h-1zM15,33h1v1h-1zM16,33h1v1h-1zM19,33h1v1h-1zM20,33h1v1h-1zM21,33h1v1h-1zM22,33h1v1h-1zM23,33h1v1h-1zM24,33h1v1h-1zM26,33h1v1h-1zM27,33h1v1h-1zM28,33h1v1h-1zM31,33h1v1h-1zM2,34h1v1h-1zM3,34h1v1h-1zM4,34h1v1h-1zM5,34h1v1h-1zM6,34h1v1h-1zM7,34h1v1h-1zM8,34h1v1h-1zM10,34h1v1h-1zM11,34h1v1h-1zM12,34h1v1h-1zM13,34h1v1h-1zM14,34h1v1h-1zM15,34h1v1h-1zM17,34h1v1h-1zM19,34h1v1h-1zM22,34h1v1h-1zM23,34h1v1h-1zM24,34h1v1h-1zM26,34h1v1h-1zM34,34h1v1h-1z" fill="#000"/></svg>
+        <p data-t="qr"></p>
+        <small>lfsaapps.github.io/medistock/app</small>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="faixa">
+    <h2 data-t="fTitulo"></h2>
+    <div class="funcoes">
+      <div class="funcao"><img data-img="1-alarme" alt="" width="360" height="640" loading="lazy"><h3 data-t="f1t"></h3><p data-t="f1d"></p></div>
+      <div class="funcao"><img data-img="3-farmacia" alt="" width="360" height="640" loading="lazy"><h3 data-t="f2t"></h3><p data-t="f2d"></p></div>
+      <div class="funcao"><img data-img="4-consultas" alt="" width="360" height="640" loading="lazy"><h3 data-t="f3t"></h3><p data-t="f3d"></p></div>
+      <div class="funcao"><img data-img="6-relatorio-pdf" alt="" width="360" height="640" loading="lazy"><h3 data-t="f4t"></h3><p data-t="f4d"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="escuro">
+  <div class="faixa destaque-texto">
+    <h2 data-t="cuidarT"></h2>
+    <p data-t="cuidar"></p>
+    <span class="etq" data-t="cuidarEtq"></span>
+  </div>
+</section>
+
+<section>
+  <div class="faixa">
+    <h2 data-t="gpTitulo"></h2>
+    <div class="planos">
+      <div class="plano"><h3 data-t="gratisH"></h3><ul data-lista="gratis"></ul></div>
+      <div class="plano"><h3 data-t="premiumH"></h3><ul data-lista="premium"></ul></div>
+    </div>
+    <p class="nota-ads" data-t="ads"></p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="faixa duas">
+    <div class="bloco"><div class="icone">🔒</div><div><h3 data-t="privT"></h3><p data-t="priv"></p></div></div>
+    <div class="bloco"><div class="icone">ℹ️</div><div><h3 data-t="medT"></h3><p data-t="med"></p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="faixa">
+    <p><a href="../" data-t="politica"></a> · LFSA Apps · lfsaapps@gmail.com</p>
+  </div>
+</footer>
+
+<script>
+// Textos nas línguas da app. Língua: a do navegador (outras ficam em inglês); ?lang=xx força uma língua; os botões do topo mudam.
+var T = {
+  "pt-PT": {
+    nome: "Português (PT)", titulo: "MediStock: Lembrete Medicação",
+    lema: "Os seus medicamentos, à hora certa",
+    sub: "Alarme com voz que diz o nome do medicamento, stock das caixas com aviso antes de acabarem, consultas e exames, e um relatório em PDF para levar ao médico. Simples, com letras grandes.",
+    gratisLinha: "Grátis para Android e iPhone · Premium opcional",
+    qr: "Aponte a câmara do telemóvel para instalar", abrir: "A abrir a loja…",
+    fTitulo: "O que a MediStock faz",
+    f1t: "Alarme como um despertador", f1d: "Toca com o ecrã bloqueado, diz o nome do medicamento em voz alta e insiste se não responder.",
+    f2t: "Saiba quando a caixa vai acabar", f2d: "Indique quantas caixas tem: a app avisa antes de acabarem e antes da validade.",
+    f3t: "Consultas e exames", f3d: "Num separador próprio, com resumo por especialidade e aviso na véspera.",
+    f4t: "Relatório em PDF para o médico", f4d: "O histórico das tomas, pronto a mostrar ou a enviar por e-mail ou WhatsApp.",
+    cuidarT: "Cuidar à distância",
+    cuidar: "Um familiar ou quem cuida vê no telemóvel se a pessoa já tomou e recebe um aviso se uma toma passar da hora. Se a pessoa deixar, vê também os medicamentos e as consultas e pode pedir mudanças: nada muda sem ela saber.",
+    cuidarEtq: "Com o Premium",
+    gpTitulo: "Grátis, com Premium opcional",
+    gratisH: "Sempre grátis", gratis: ["Alarmes e lembretes de medicamentos", "Stock das caixas e validades", "Consultas e exames", "Registo de glicemia e tensão arterial, com gráficos", "Histórico e relatórios em PDF e Excel", "e muito mais"],
+    premiumH: "Premium (opcional)", premium: ["Sem anúncios", "Várias pessoas na mesma app, para cuidar dos pais ou de outros", "Cuidar à distância", "Fotos e PDF anexados às consultas e exames", "e muito mais"],
+    ads: "A versão grátis tem anúncios discretos.",
+    privT: "Sem conta. Dados cifrados.", priv: "Os dados de saúde ficam cifrados no telemóvel, sem conta nem registo. Só saem se ligar «Cuidar à distância», e mesmo aí vão cifrados. Cópia de segurança com palavra-passe (opcional).",
+    medT: "Não é um dispositivo médico", med: "A MediStock é um utilitário de lembrete, de stock e de registo. Não diagnostica, não trata nem substitui o conselho do médico ou do farmacêutico. Os lembretes podem falhar ou atrasar-se: não altere doses sem falar com o seu médico.",
+    politica: "Política de privacidade"
+  },
+  "pt-BR": {
+    nome: "Português (BR)", titulo: "MediStock: Lembrete de Remédio",
+    lema: "Seus remédios, na hora certa",
+    sub: "Alarme com voz que diz o nome do remédio, estoque das caixas com aviso antes de acabarem, consultas e exames, e um relatório em PDF para levar ao médico. Simples, com letras grandes.",
+    gratisLinha: "Grátis para Android e iPhone · Premium opcional",
+    qr: "Aponte a câmera do celular para instalar", abrir: "Abrindo a loja…",
+    fTitulo: "O que o MediStock faz",
+    f1t: "Alarme como um despertador", f1d: "Toca com a tela bloqueada, diz o nome do remédio em voz alta e insiste se você não responder.",
+    f2t: "Saiba quando a caixa vai acabar", f2d: "Informe quantas caixas você tem: o app avisa antes de acabarem e antes da validade.",
+    f3t: "Consultas e exames", f3d: "Numa aba própria, com resumo por especialidade e aviso na véspera.",
+    f4t: "Relatório em PDF para o médico", f4d: "O histórico das doses, pronto para mostrar ou enviar por e-mail ou WhatsApp.",
+    cuidarT: "Cuidar à distância",
+    cuidar: "Um familiar ou cuidador vê no celular se a pessoa já tomou e recebe um aviso se uma dose passar da hora. Se a pessoa permitir, vê também os remédios e as consultas e pode pedir mudanças: nada muda sem ela saber.",
+    cuidarEtq: "Com o Premium",
+    gpTitulo: "Grátis, com Premium opcional",
+    gratisH: "Sempre grátis", gratis: ["Alarmes e lembretes de remédios", "Estoque das caixas e validades", "Consultas e exames", "Registro de glicemia e pressão arterial, com gráficos", "Histórico e relatórios em PDF e Excel", "e muito mais"],
+    premiumH: "Premium (opcional)", premium: ["Sem anúncios", "Várias pessoas no mesmo app, para cuidar dos pais ou de outros", "Cuidar à distância", "Fotos e PDF anexados às consultas e exames", "e muito mais"],
+    ads: "A versão grátis tem anúncios discretos.",
+    privT: "Sem cadastro. Dados criptografados.", priv: "Os dados de saúde ficam criptografados no celular, sem conta nem cadastro. Só saem se você ligar «Cuidar à distância», e mesmo aí vão criptografados. Cópia de segurança com senha (opcional).",
+    medT: "Não é um dispositivo médico", med: "O MediStock é um utilitário de lembrete, de estoque e de registro. Não diagnostica, não trata nem substitui a orientação do médico ou do farmacêutico. Os lembretes podem falhar ou atrasar: não altere doses sem falar com o seu médico.",
+    politica: "Política de privacidade"
+  },
+  "en": {
+    nome: "English", titulo: "MediStock: Medication Reminder",
+    lema: "Your medication, at the right time",
+    sub: "An alarm with a voice that says the medication's name, pill stock with a warning before a pack runs out, appointments and tests, and a PDF report to take to your doctor. Simple, with large text.",
+    gratisLinha: "Free for Android and iPhone · Optional Premium",
+    qr: "Point your phone's camera to install", abrir: "Opening the store…",
+    fTitulo: "What MediStock does",
+    f1t: "An alarm like an alarm clock", f1d: "Rings with the screen locked, says the medication's name out loud and insists if you don't respond.",
+    f2t: "Know when a pack is running out", f2d: "Say how many packs you have: the app warns you before they run out and before they expire.",
+    f3t: "Appointments and tests", f3d: "In their own tab, with a summary by specialty and a reminder the day before.",
+    f4t: "PDF report for your doctor", f4d: "Your dose history, ready to show or to send by e-mail or WhatsApp.",
+    cuidarT: "Care from a distance",
+    cuidar: "A family member or carer sees on their phone whether the person has taken their dose, and gets an alert if a dose runs late. If the person allows it, they also see the medications and appointments and can ask for changes: nothing changes without the person knowing.",
+    cuidarEtq: "With Premium",
+    gpTitulo: "Free, with optional Premium",
+    gratisH: "Always free", gratis: ["Medication alarms and reminders", "Pill stock and expiry dates", "Appointments and tests", "Blood sugar and blood pressure log, with charts", "History and reports in PDF and Excel", "and much more"],
+    premiumH: "Premium (optional)", premium: ["No ads", "Several people in one app, to look after your parents or others", "Care from a distance", "Photos and PDFs attached to appointments and tests", "and much more"],
+    ads: "The free version shows discreet ads.",
+    privT: "No account. Encrypted data.", priv: "Your health data is encrypted on your phone, with no account or sign-up. It only leaves if you turn on “Care from a distance”, and even then it goes encrypted. Optional password-protected backup.",
+    medT: "Not a medical device", med: "MediStock is a reminder, stock and logging tool. It does not diagnose or treat, and does not replace the advice of your doctor or pharmacist. Reminders can fail or be delayed: do not change doses without talking to your doctor.",
+    politica: "Privacy policy"
+  },
+  "es": {
+    nome: "Español", titulo: "MediStock: Recordatorio Medicación",
+    lema: "Sus medicamentos, a la hora justa",
+    sub: "Alarma con voz que dice el nombre del medicamento, stock de las cajas con aviso antes de que se acaben, citas y pruebas, y un informe en PDF para llevar al médico. Sencilla, con letra grande.",
+    gratisLinha: "Gratis para Android y iPhone · Premium opcional",
+    qr: "Apunte la cámara del móvil para instalar", abrir: "Abriendo la tienda…",
+    fTitulo: "Qué hace MediStock",
+    f1t: "Alarma como un despertador", f1d: "Suena con la pantalla bloqueada, dice el nombre del medicamento en voz alta e insiste si no responde.",
+    f2t: "Sepa cuándo se acaba la caja", f2d: "Indique cuántas cajas tiene: la app avisa antes de que se acaben y antes de la caducidad.",
+    f3t: "Citas y pruebas", f3d: "En una pestaña propia, con resumen por especialidad y aviso la víspera.",
+    f4t: "Informe en PDF para el médico", f4d: "El historial de tomas, listo para enseñar o enviar por correo o WhatsApp.",
+    cuidarT: "Cuidar a distancia",
+    cuidar: "Un familiar o quien cuida ve en su móvil si la persona ya ha tomado y recibe un aviso si una toma se pasa de la hora. Si la persona lo permite, ve también los medicamentos y las citas y puede pedir cambios: nada cambia sin que ella lo sepa.",
+    cuidarEtq: "Con Premium",
+    gpTitulo: "Gratis, con Premium opcional",
+    gratisH: "Siempre gratis", gratis: ["Alarmas y recordatorios de medicamentos", "Stock de cajas y caducidades", "Citas y pruebas", "Registro de glucemia y tensión arterial, con gráficos", "Historial e informes en PDF y Excel", "y mucho más"],
+    premiumH: "Premium (opcional)", premium: ["Sin anuncios", "Varias personas en la misma app, para cuidar de sus padres o de otros", "Cuidar a distancia", "Fotos y PDF adjuntos a las citas y pruebas", "y mucho más"],
+    ads: "La versión gratis tiene anuncios discretos.",
+    privT: "Sin cuenta. Datos cifrados.", priv: "Los datos de salud se quedan cifrados en el móvil, sin cuenta ni registro. Solo salen si activa «Cuidar a distancia», y aun así van cifrados. Copia de seguridad con contraseña (opcional).",
+    medT: "No es un producto sanitario", med: "MediStock es una utilidad de recordatorio, stock y registro. No diagnostica, no trata ni sustituye el consejo del médico o del farmacéutico. Los recordatorios pueden fallar o retrasarse: no cambie dosis sin hablar con su médico.",
+    politica: "Política de privacidad"
+  },
+  "fr": {
+    nome: "Français", titulo: "MediStock: Rappel Médicaments",
+    lema: "Vos médicaments, à la bonne heure",
+    sub: "Une alarme avec une voix qui dit le nom du médicament, le stock des boîtes avec alerte avant la fin, les rendez-vous et examens, et un rapport PDF à apporter au médecin. Simple, en gros caractères.",
+    gratisLinha: "Gratuit pour Android et iPhone · Premium en option",
+    qr: "Visez avec l'appareil photo du téléphone pour installer", abrir: "Ouverture de la boutique…",
+    fTitulo: "Ce que fait MediStock",
+    f1t: "Une alarme comme un réveil", f1d: "Sonne écran verrouillé, dit le nom du médicament à voix haute et insiste si vous ne répondez pas.",
+    f2t: "Sachez quand la boîte va se terminer", f2d: "Indiquez combien de boîtes vous avez : l'application prévient avant la fin et avant la péremption.",
+    f3t: "Rendez-vous et examens", f3d: "Dans un onglet à part, avec un résumé par spécialité et un rappel la veille.",
+    f4t: "Un rapport PDF pour le médecin", f4d: "L'historique des prises, prêt à montrer ou à envoyer par e-mail ou WhatsApp.",
+    cuidarT: "Veiller à distance",
+    cuidar: "Un proche ou un aidant voit sur son téléphone si la personne a pris son traitement et reçoit une alerte si une prise dépasse l'heure. Si la personne l'autorise, il voit aussi les médicaments et les rendez-vous et peut demander des changements : rien ne change à son insu.",
+    cuidarEtq: "Avec Premium",
+    gpTitulo: "Gratuit, avec Premium en option",
+    gratisH: "Toujours gratuit", gratis: ["Alarmes et rappels de médicaments", "Stock des boîtes et dates de péremption", "Rendez-vous et examens", "Suivi de la glycémie et de la tension, avec graphiques", "Historique et rapports PDF et Excel", "et bien plus encore"],
+    premiumH: "Premium (en option)", premium: ["Sans publicité", "Plusieurs personnes dans la même application, pour s'occuper de ses parents ou d'autres", "Veiller à distance", "Photos et PDF joints aux rendez-vous et examens", "et bien plus encore"],
+    ads: "La version gratuite affiche des publicités discrètes.",
+    privT: "Sans compte. Données chiffrées.", priv: "Vos données de santé restent chiffrées sur le téléphone, sans compte ni inscription. Elles ne sortent que si vous activez « Veiller à distance », et même alors elles sont chiffrées. Sauvegarde avec mot de passe (en option).",
+    medT: "Ce n'est pas un dispositif médical", med: "MediStock est un outil de rappel, de stock et de suivi. Il ne pose pas de diagnostic, ne soigne pas et ne remplace pas l'avis du médecin ou du pharmacien. Les rappels peuvent échouer ou être en retard : ne modifiez pas les doses sans en parler à votre médecin.",
+    politica: "Politique de confidentialité"
+  },
+  "de": {
+    nome: "Deutsch", titulo: "MediStock: Medikamenten-Erinnerung",
+    lema: "Ihre Medikamente, zur richtigen Zeit",
+    sub: "Ein Alarm mit Stimme, die den Namen des Medikaments sagt, Packungsbestand mit Hinweis vor dem Ende, Termine und Untersuchungen und ein PDF-Bericht für den Arzt. Einfach, mit großer Schrift.",
+    gratisLinha: "Kostenlos für Android und iPhone · Premium optional",
+    qr: "Mit der Handykamera scannen und installieren", abrir: "Store wird geöffnet…",
+    fTitulo: "Was MediStock kann",
+    f1t: "Ein Alarm wie ein Wecker", f1d: "Klingelt bei gesperrtem Bildschirm, sagt den Namen des Medikaments laut und erinnert erneut, wenn Sie nicht reagieren.",
+    f2t: "Wissen, wann die Packung zu Ende geht", f2d: "Geben Sie an, wie viele Packungen Sie haben: Die App warnt vor dem Ende und vor dem Verfallsdatum.",
+    f3t: "Termine und Untersuchungen", f3d: "In einem eigenen Tab, mit Übersicht nach Fachrichtung und Erinnerung am Vortag.",
+    f4t: "PDF-Bericht für den Arzt", f4d: "Der Verlauf der Einnahmen, bereit zum Zeigen oder zum Senden per E-Mail oder WhatsApp.",
+    cuidarT: "Fürsorge aus der Ferne",
+    cuidar: "Ein Angehöriger oder eine Betreuungsperson sieht auf dem eigenen Handy, ob die Person ihre Dosis genommen hat, und wird gewarnt, wenn eine Einnahme überfällig ist. Wenn die Person es erlaubt, sieht sie auch Medikamente und Termine und kann Änderungen anfragen: Nichts ändert sich ohne ihr Wissen.",
+    cuidarEtq: "Mit Premium",
+    gpTitulo: "Kostenlos, mit optionalem Premium",
+    gratisH: "Immer kostenlos", gratis: ["Medikamenten-Alarme und -Erinnerungen", "Packungsbestand und Verfallsdaten", "Termine und Untersuchungen", "Blutzucker und Blutdruck erfassen, mit Diagrammen", "Verlauf und Berichte als PDF und Excel", "und vieles mehr"],
+    premiumH: "Premium (optional)", premium: ["Ohne Werbung", "Mehrere Personen in einer App, um Eltern oder andere zu betreuen", "Fürsorge aus der Ferne", "Fotos und PDFs an Termine und Untersuchungen anhängen", "und vieles mehr"],
+    ads: "Die kostenlose Version zeigt dezente Werbung.",
+    privT: "Kein Konto. Verschlüsselte Daten.", priv: "Ihre Gesundheitsdaten bleiben verschlüsselt auf dem Handy, ohne Konto und ohne Anmeldung. Sie verlassen es nur, wenn Sie „Fürsorge aus der Ferne“ einschalten, und dann ebenfalls verschlüsselt. Sicherungskopie mit Passwort (optional).",
+    medT: "Kein Medizinprodukt", med: "MediStock ist ein Hilfsmittel für Erinnerung, Bestand und Aufzeichnung. Es stellt keine Diagnosen, behandelt nicht und ersetzt nicht den Rat von Arzt oder Apotheker. Erinnerungen können ausfallen oder sich verspäten: Ändern Sie keine Dosen, ohne mit Ihrem Arzt zu sprechen.",
+    politica: "Datenschutzerklärung"
+  }
+};
+var ORDEM = ["pt-PT", "pt-BR", "en", "es", "fr", "de"];
+
+function escolher(l) {
+  l = (l || "").toLowerCase();
+  if (l === "pt-br") return "pt-BR";
+  if (l.indexOf("pt") === 0) return "pt-PT";
+  var b = l.slice(0, 2);
+  return T[b] ? b : null;
+}
+function aplicar(id) {
+  var t = T[id];
+  document.documentElement.lang = id;
+  document.title = t.titulo;
+  document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t[el.getAttribute("data-t")]; });
+  document.querySelectorAll("[data-lista]").forEach(function (ul) {
+    ul.innerHTML = "";
+    t[ul.getAttribute("data-lista")].forEach(function (x) { var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
+  });
+  document.querySelectorAll("[data-img]").forEach(function (img) { img.src = "img/" + (t.img || id) + "-" + img.getAttribute("data-img") + ".webp"; img.alt = t.titulo; });
+  document.querySelectorAll("#linguas button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === id ? "true" : "false"); });
+}
+
+(function () {
+  var nav = document.getElementById("linguas");
+  ORDEM.forEach(function (id) {
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.l = id; b.textContent = T[id].nome;
+    b.onclick = function () { aplicar(id); };
+    nav.appendChild(b);
+  });
+  var forcada = new URLSearchParams(location.search).get("lang");
+  var lista = forcada ? [forcada] : (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]);
+  var id = null;
+  for (var i = 0; i < lista.length && !id; i++) id = escolher(lista[i]);
+  id = id || "en";
+  aplicar(id);
+  window.MEDISTOCK_ABRIR = T[id].abrir;
+})();
+</script>
+<script>
+// Um só QR/link para as duas lojas: Android vai para a Google Play, iPhone para a App Store; no computador mostra a página.
+// ?c=<canal> (ex.: folheto, imprensa, instagram, grupos, site) segue para as lojas para saber de onde vêm
+// as instalações (Google Play: referrer UTM; App Store: ct).
+(function () {
+  var c = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 40);
+  var g = document.getElementById("google"), a = document.getElementById("apple");
+  if (c) {
+    g.href += "&referrer=" + encodeURIComponent("utm_source=" + c + "&utm_medium=qr&utm_campaign=lancamento");
+    a.href += "?ct=" + encodeURIComponent(c);
+  }
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  if (android || ios) {
+    document.getElementById("aviso").textContent = window.MEDISTOCK_ABRIR || "A abrir a loja…";
+    setTimeout(function () { location.replace((android ? g : a).href); }, 300);
+  }
+})();
+</script>
+</body>
+</html>
