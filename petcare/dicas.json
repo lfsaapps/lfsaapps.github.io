@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-07",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -980,54 +980,80 @@
    },
    "passos": [
     {
+     "icone": "🏷️",
+     "texto": {
+      "pt-PT": "Uns dias antes: confirme que a chapa da coleira e o registo do microchip têm o seu contacto atual, e tire uma foto recente do seu animal.",
+      "pt-BR": "Alguns dias antes: confira se a plaquinha da coleira e o cadastro do microchip têm o seu contato atual, e tire uma foto recente do seu pet.",
+      "en-US": "A few days before: check that the collar tag and the microchip registration show your current contact details, and take a recent photo of your pet.",
+      "en-GB": "A few days before: check that the collar tag and the microchip registration show your current contact details, and take a recent photo of your pet.",
+      "es": "Unos días antes: comprueba que la chapa del collar y el registro del microchip tienen tu contacto actual, y hazle una foto reciente a tu animal.",
+      "fr": "Quelques jours avant : vérifiez que la médaille du collier et l'enregistrement de la puce indiquent vos coordonnées actuelles, et prenez une photo récente de votre animal.",
+      "de": "Einige Tage vorher: Prüfe, ob Halsbandmarke und Chip-Registrierung deine aktuellen Kontaktdaten enthalten, und mach ein aktuelles Foto von deinem Tier.",
+      "it": "Qualche giorno prima: controlla che la medaglietta del collare e la registrazione del microchip abbiano i tuoi contatti aggiornati, e scatta una foto recente del tuo animale."
+     }
+    },
+    {
+     "icone": "🕒",
+     "texto": {
+      "pt-PT": "No dia 31: dê o passeio e a comida mais cedo, antes de começar o barulho. Deixe sempre água fresca.",
+      "pt-BR": "No dia 31: faça o passeio e dê a comida mais cedo, antes de começar o barulho. Deixe sempre água fresca.",
+      "en-US": "On the 31st: walk and feed your pet earlier, before the noise starts. Always leave fresh water out.",
+      "en-GB": "On the 31st: walk and feed your pet earlier, before the noise starts. Always leave fresh water out.",
+      "es": "El día 31: adelanta el paseo y la comida, antes de que empiece el ruido. Deja siempre agua fresca.",
+      "fr": "Le 31 : avancez la promenade et le repas, avant que le bruit commence. Laissez toujours de l'eau fraîche.",
+      "de": "Am 31.: Erledige Spaziergang und Fütterung früher, bevor der Lärm beginnt. Stell immer frisches Wasser bereit.",
+      "it": "Il 31: anticipa la passeggiata e il pasto, prima che inizi il rumore. Lascia sempre acqua fresca."
+     }
+    },
+    {
      "icone": "🏠",
      "texto": {
-      "pt-PT": "Mantenha o seu animal dentro de casa, com portas e janelas fechadas.",
-      "pt-BR": "Mantenha o seu pet dentro de casa, com portas e janelas fechadas.",
-      "en-US": "Keep your pet indoors, with doors and windows closed.",
-      "en-GB": "Keep your pet indoors, with doors and windows closed.",
-      "es": "Mantén a tu animal dentro de casa, con puertas y ventanas cerradas.",
-      "fr": "Gardez votre animal à l’intérieur, portes et fenêtres fermées.",
-      "de": "Lass dein Tier im Haus, bei geschlossenen Türen und Fenstern.",
-      "it": "Tieni il tuo animale in casa, con porte e finestre chiuse."
+      "pt-PT": "Durante a noite: mantenha-o dentro de casa, com portas e janelas fechadas. Nunca o deixe preso nem sozinho na varanda ou no quintal.",
+      "pt-BR": "Durante a noite: mantenha o pet dentro de casa, com portas e janelas fechadas. Nunca o deixe amarrado nem sozinho na varanda ou no quintal.",
+      "en-US": "During the night: keep your pet indoors, with doors and windows closed. Never leave it tied up or alone outside or on the balcony.",
+      "en-GB": "During the night: keep your pet indoors, with doors and windows closed. Never leave it tied up or alone outside or on the balcony.",
+      "es": "Durante la noche: mantenlo dentro de casa, con puertas y ventanas cerradas. Nunca lo dejes atado ni solo en el balcón o en el patio.",
+      "fr": "Pendant la nuit : gardez-le à l'intérieur, portes et fenêtres fermées. Ne le laissez jamais attaché ni seul sur le balcon ou dans le jardin.",
+      "de": "In der Nacht: Lass dein Tier im Haus, bei geschlossenen Türen und Fenstern. Lass es nie angebunden oder allein auf dem Balkon oder im Garten.",
+      "it": "Durante la notte: tienilo in casa, con porte e finestre chiuse. Non lasciarlo mai legato o da solo sul balcone o in giardino."
      }
     },
     {
      "icone": "🛏️",
      "texto": {
-      "pt-PT": "Prepare um cantinho sossegado onde ele se possa esconder.",
-      "pt-BR": "Prepare um cantinho sossegado onde ele possa se esconder.",
-      "en-US": "Set up a quiet corner where your pet can hide.",
-      "en-GB": "Set up a quiet corner where your pet can hide.",
-      "es": "Prepara un rincón tranquilo donde pueda esconderse.",
-      "fr": "Préparez un coin tranquille où il pourra se cacher.",
-      "de": "Richte eine ruhige Ecke ein, in die es sich zurückziehen kann.",
-      "it": "Prepara un angolino tranquillo dove possa nascondersi."
+      "pt-PT": "Um cantinho sossegado: prepare-lhe um sítio com a caminha e uma peça de roupa com o seu cheiro. Cortinas fechadas e a televisão ou música a volume normal ajudam a disfarçar o barulho.",
+      "pt-BR": "Um cantinho tranquilo: prepare um lugar com a caminha e uma peça de roupa com o seu cheiro. Cortinas fechadas e TV ou música em volume normal ajudam a disfarçar o barulho.",
+      "en-US": "A quiet corner: set up a spot with its bed and a piece of clothing that smells of you. Closed curtains and the TV or music at normal volume help mask the noise.",
+      "en-GB": "A quiet corner: set up a spot with its bed and a piece of clothing that smells of you. Closed curtains and the TV or music at normal volume help mask the noise.",
+      "es": "Un rincón tranquilo: prepárale un sitio con su cama y una prenda con tu olor. Las cortinas cerradas y la tele o música a volumen normal ayudan a disimular el ruido.",
+      "fr": "Un coin tranquille : préparez-lui un endroit avec son panier et un vêtement qui porte votre odeur. Rideaux fermés, télévision ou musique à volume normal aident à couvrir le bruit.",
+      "de": "Eine ruhige Ecke: Richte ihm einen Platz mit seinem Körbchen und einem Kleidungsstück ein, das nach dir riecht. Geschlossene Vorhänge und Fernseher oder Musik in normaler Lautstärke überdecken den Lärm etwas.",
+      "it": "Un angolo tranquillo: preparagli un posto con la sua cuccia e un capo d'abbigliamento con il tuo odore. Tende chiuse e TV o musica a volume normale aiutano a coprire il rumore."
      }
     },
     {
-     "icone": "🏷️",
+     "icone": "🤗",
      "texto": {
-      "pt-PT": "Confirme que a chapa da coleira e o registo do microchip têm o seu contacto atual.",
-      "pt-BR": "Confira se a plaquinha da coleira e o cadastro do microchip têm o seu contato atual.",
-      "en-US": "Check that the collar tag and the microchip registration show your current contact details.",
-      "en-GB": "Check that the collar tag and the microchip registration show your current contact details.",
-      "es": "Comprueba que la chapa del collar y el registro del microchip tienen tu contacto actual.",
-      "fr": "Vérifiez que la médaille du collier et l’enregistrement de la puce indiquent vos coordonnées actuelles.",
-      "de": "Prüfe, ob Halsbandmarke und Chip-Registrierung deine aktuellen Kontaktdaten enthalten.",
-      "it": "Controlla che la medaglietta e l'anagrafe del microchip riportino i tuoi recapiti aggiornati."
+      "pt-PT": "Fique por perto e com calma: pode fazer-lhe festas se ele as procurar. Não o castigue nem o obrigue a sair do esconderijo, sobretudo se for um gato.",
+      "pt-BR": "Fique por perto e mantenha a calma: pode fazer carinho se ele procurar. Não castigue nem force o pet a sair do esconderijo, principalmente se for um gato.",
+      "en-US": "Stay close and stay calm: you can comfort your pet if it seeks you out. Don't scold it or force it out of its hiding place, especially if it's a cat.",
+      "en-GB": "Stay close and stay calm: you can comfort your pet if it seeks you out. Don't scold it or force it out of its hiding place, especially if it's a cat.",
+      "es": "Quédate cerca y mantén la calma: puedes acariciarlo si te busca. No lo castigues ni lo obligues a salir de su escondite, sobre todo si es un gato.",
+      "fr": "Restez près de lui et gardez votre calme : vous pouvez le caresser s'il le cherche. Ne le grondez pas et ne le forcez pas à sortir de sa cachette, surtout s'il s'agit d'un chat.",
+      "de": "Bleib in der Nähe und ruhig: Du darfst dein Tier streicheln, wenn es deine Nähe sucht. Schimpf nicht und hol es nicht aus seinem Versteck, besonders bei Katzen.",
+      "it": "Resta vicino e mantieni la calma: puoi accarezzarlo se ti cerca. Non sgridarlo e non costringerlo a uscire dal nascondiglio, soprattutto se è un gatto."
      }
     }
    ],
    "nota": {
-    "pt-PT": "Conselhos gerais. Se o seu animal tem muito medo do barulho, fale com o veterinário com antecedência.",
-    "pt-BR": "Conselhos gerais. Se o seu pet tem muito medo de barulho, fale com o veterinário com antecedência.",
-    "en-US": "General advice. If your pet is very afraid of noise, talk to your vet in advance.",
-    "en-GB": "General advice. If your pet is very afraid of noise, talk to your vet in advance.",
-    "es": "Consejos generales. Si tu animal tiene mucho miedo al ruido, habla con el veterinario con antelación.",
-    "fr": "Conseils généraux. Si votre animal a très peur du bruit, parlez-en à votre vétérinaire à l’avance.",
-    "de": "Allgemeine Tipps. Wenn dein Tier große Angst vor Lärm hat, sprich rechtzeitig mit deiner Tierarztpraxis.",
-    "it": "Consigli generali. Se il tuo animale ha molta paura dei rumori, parlane per tempo con il veterinario."
+    "pt-PT": "Conselhos gerais. Se o seu animal tem muito medo do barulho, fale com o veterinário com antecedência; calmantes só com indicação dele, nunca remédios de pessoas.",
+    "pt-BR": "Conselhos gerais. Se o seu pet tem muito medo de barulho, fale com o veterinário com antecedência; calmantes só com orientação dele, nunca remédio de uso humano.",
+    "en-US": "General advice. If your pet is very afraid of noise, talk to your vet in advance; calming products only on your vet's advice, never human medicines.",
+    "en-GB": "General advice. If your pet is very afraid of noise, talk to your vet in advance; calming products only on your vet's advice, never human medicines.",
+    "es": "Consejos generales. Si tu animal tiene mucho miedo al ruido, habla con el veterinario con antelación; tranquilizantes solo con su indicación, nunca medicamentos de personas.",
+    "fr": "Conseils généraux. Si votre animal a très peur du bruit, parlez-en à votre vétérinaire à l'avance ; calmants uniquement sur son conseil, jamais de médicaments pour humains.",
+    "de": "Allgemeine Tipps. Wenn dein Tier große Angst vor Lärm hat, sprich rechtzeitig mit deiner Tierarztpraxis; Beruhigungsmittel nur nach tierärztlichem Rat, niemals Medikamente für Menschen.",
+    "it": "Consigli generali. Se il tuo animale ha molta paura dei rumori, parlane per tempo con il veterinario; calmanti solo su sua indicazione, mai farmaci per persone."
    },
    "fonte": null,
    "notificacao": {
@@ -1042,14 +1068,14 @@
      "it": "Capodanno: {n} ha paura dei botti?"
     },
     "texto": {
-     "pt-PT": "Faltam {d} dias. Veja 3 passos simples para preparar o seu animal.",
-     "pt-BR": "Faltam {d} dias. Veja 3 passos simples para preparar o seu pet.",
-     "en-US": "{d} days to go. See 3 simple steps to get your pet ready.",
-     "en-GB": "{d} days to go. See 3 simple steps to get your pet ready.",
-     "es": "Faltan {d} días. Mira 3 pasos sencillos para preparar a tu animal.",
-     "fr": "Plus que {d} jours. Voici 3 étapes simples pour préparer votre animal.",
-     "de": "Noch {d} Tage. 3 einfache Schritte, um dein Tier vorzubereiten.",
-     "it": "Mancano {d} giorni. Ecco 3 semplici passi per preparare il tuo animale."
+     "pt-PT": "Faltam {d} dias. Veja como preparar o seu animal.",
+     "pt-BR": "Faltam {d} dias. Veja como preparar o seu pet.",
+     "en-US": "{d} days to go. See how to get your pet ready.",
+     "en-GB": "{d} days to go. See how to get your pet ready.",
+     "es": "Faltan {d} días. Mira cómo preparar a tu animal.",
+     "fr": "Plus que {d} jours. Voici comment préparer votre animal.",
+     "de": "Noch {d} Tage. So bereitest du dein Tier vor.",
+     "it": "Mancano {d} giorni. Ecco come preparare il tuo animale."
     }
    },
    "partilha": {
@@ -1069,7 +1095,7 @@
  ],
  "guia": {
   "app": [
-   "0.8.6"
+   "0.8.7"
   ],
   "seccoes": [
    {
