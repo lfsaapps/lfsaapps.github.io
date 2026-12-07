@@ -86,6 +86,7 @@
   .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 20px; }
   .ver { margin-top: 12px; font-weight: 800; font-size: 14.5px; }
   .ver[hidden] { display: none; }
+  [data-sem-br][hidden] { display: none; }
 
   /* botões das lojas (feitos em HTML/CSS) */
   a.loja { display: inline-flex; align-items: center; gap: 8px; background: #0b0b0d; color: #fff; text-decoration: none; border-radius: 11px; border: 1px solid #8a8a90; padding: 7px 12px 7px 11px; min-height: 48px; }
@@ -153,6 +154,7 @@
     .mais-apps .vitrine { height: 250px; }
     .mais-apps .corpo { padding: 20px; }
     .mais-apps .nome h3 { font-size: 20px; }
+    html[lang="pt-BR"] .mais-apps { grid-template-columns: repeat(3, 1fr); }
   }
   @media (max-width: 600px) { .menu a { display: none; } }
   @media (max-width: 420px) { .faixa { padding: 0 16px; } }
@@ -188,7 +190,7 @@
       <a href="#petcare"><img src="img/ic-petcare.webp" alt="" width="92" height="92">PetCare</a>
       <a href="#medistock"><img src="img/ic-medistock.webp" alt="" width="92" height="92">MediStock</a>
       <a href="#obra"><img src="img/ic-obra.webp" alt="" width="92" height="92">Contas da Obra</a>
-      <a href="#bancapro"><img src="img/ic-bancapro.webp" alt="" width="92" height="92">BancaPro</a>
+      <a href="#bancapro" data-sem-br><img src="img/ic-bancapro.webp" alt="" width="92" height="92">BancaPro</a>
       <a href="#sueca"><img src="img/ic-sueca.webp" alt="" width="92" height="92"><span data-i>Sueca &amp; Bisca</span></a>
       <a href="#terra"><img src="img/ic-terra.webp" alt="" width="92" height="92">Terra a Terra</a>
     </nav>
@@ -299,7 +301,7 @@
       </article>
 
       <!-- BancaPro (só Android) -->
-      <article class="cartao bancapro" id="bancapro">
+      <article class="cartao bancapro" id="bancapro" data-sem-br>
         <div class="vitrine dois" aria-hidden="true">
           <img src="img/bancapro-1.webp" data-img="bancapro-1" alt="" width="360" height="640" loading="lazy">
           <img src="img/bancapro-2.webp" data-img="bancapro-2" alt="" width="360" height="640" loading="lazy">
@@ -395,11 +397,11 @@
           <li><img src="img/ic-petcare.webp" alt="" width="44" height="44" loading="lazy"><div><strong>PetCare</strong><span class="lig"><a href="img/imprensa/icone-petcare-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/petcare-1-alarme.jpg" data-en="img/imprensa/en/petcare-1-alarme.jpg" download>1</a> <a href="img/imprensa/petcare-2-cartaz.jpg" data-en="img/imprensa/en/petcare-2-cartaz.jpg" download>2</a> <a href="img/imprensa/petcare-3-ficha.jpg" data-en="img/imprensa/en/petcare-3-ficha.jpg" download>3</a> <a href="img/imprensa/petcare-4-diario.jpg" data-en="img/imprensa/en/petcare-4-diario.jpg" download>4</a></span></div></li>
           <li><img src="img/ic-medistock.webp" alt="" width="44" height="44" loading="lazy"><div><strong>MediStock</strong><span class="lig"><a href="img/imprensa/icone-medistock-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/medistock-1-alarme.jpg" data-en="img/imprensa/en/medistock-1-alarme.jpg" download>1</a> <a href="img/imprensa/medistock-2-caixas.jpg" data-en="img/imprensa/en/medistock-2-caixas.jpg" download>2</a> <a href="img/imprensa/medistock-3-consultas.jpg" data-en="img/imprensa/en/medistock-3-consultas.jpg" download>3</a> <a href="img/imprensa/medistock-4-relatorio.jpg" data-en="img/imprensa/en/medistock-4-relatorio.jpg" download>4</a></span></div></li>
           <li><img src="img/ic-obra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Contas da Obra</strong><span class="lig"><a href="img/imprensa/icone-contas-da-obra-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/contas-da-obra-1.jpg" download>1</a> <a href="img/imprensa/contas-da-obra-2.jpg" download>2</a></span></div></li>
-          <li><img src="img/ic-bancapro.webp" alt="" width="44" height="44" loading="lazy"><div><strong>BancaPro</strong><span class="lig"><a href="img/imprensa/icone-bancapro-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/bancapro-1.jpg" data-en="img/imprensa/en/bancapro-1.jpg" download>1</a> <a href="img/imprensa/bancapro-2.jpg" data-en="img/imprensa/en/bancapro-2.jpg" download>2</a></span></div></li>
+          <li data-sem-br><img src="img/ic-bancapro.webp" alt="" width="44" height="44" loading="lazy"><div><strong>BancaPro</strong><span class="lig"><a href="img/imprensa/icone-bancapro-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/bancapro-1.jpg" data-en="img/imprensa/en/bancapro-1.jpg" download>1</a> <a href="img/imprensa/bancapro-2.jpg" data-en="img/imprensa/en/bancapro-2.jpg" download>2</a></span></div></li>
           <li><img src="img/ic-sueca.webp" alt="" width="44" height="44" loading="lazy"><div><strong data-i>Sueca &amp; Bisca</strong><span class="lig"><a href="img/imprensa/icone-sueca-bisca-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/sueca-bisca-1.jpg" data-en="img/imprensa/en/sueca-bisca-1.jpg" download>1</a> <a href="img/imprensa/sueca-bisca-2.jpg" data-en="img/imprensa/en/sueca-bisca-2.jpg" download>2</a></span></div></li>
           <li><img src="img/ic-terra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Terra a Terra</strong><span class="lig"><a href="img/imprensa/icone-terra-a-terra-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/terra-a-terra-1.jpg" download>1</a> <a href="img/imprensa/terra-a-terra-2.jpg" download>2</a></span></div></li>
         </ul>
-        <a class="zip" href="img/imprensa/lfsa-apps-imprensa.zip" data-en="img/imprensa/lfsa-apps-press-en.zip" download><span data-i>Descarregar tudo (ZIP)</span></a>
+        <a class="zip" data-sem-br href="img/imprensa/lfsa-apps-imprensa.zip" data-en="img/imprensa/lfsa-apps-press-en.zip" download><span data-i>Descarregar tudo (ZIP)</span></a>
       </div>
     </div>
   </div>
@@ -413,7 +415,7 @@
       <li><a href="petcare/">PetCare</a></li>
       <li><a href="medistock/">MediStock</a></li>
       <li><a href="contasdaobra/">Contas da Obra</a></li>
-      <li><a href="bancaplus/">BancaPro</a></li>
+      <li data-sem-br><a href="bancaplus/">BancaPro</a></li>
       <li><a href="cartas/" data-i>Sueca &amp; Bisca</a></li>
       <li><a href="terraaterra/">Terra a Terra</a></li>
     </ul>
@@ -426,10 +428,50 @@
 
 <script>
 (function () {
-  var LINGUAS = ["pt", "en", "es", "fr", "de", "it"], HTMLLANG = { pt: "pt-PT", en: "en", es: "es", fr: "fr", de: "de", it: "it" };
-  var TITULOS = {"pt":"LFSA Apps · Aplicações para telemóvel","en":"LFSA Apps · Mobile apps","es":"LFSA Apps · Aplicaciones para el móvil","fr":"LFSA Apps · Applications mobiles","de":"LFSA Apps · Handy-Apps","it":"LFSA Apps · App per smartphone"};
+  var LINGUAS = ["pt", "en", "es", "fr", "de", "it"], HTMLLANG = { pt: "pt-PT", br: "pt-BR", en: "en", es: "es", fr: "fr", de: "de", it: "it" };
+  var TITULOS = {"pt":"LFSA Apps · Aplicações para telemóvel","br":"LFSA Apps · Aplicativos para celular","en":"LFSA Apps · Mobile apps","es":"LFSA Apps · Aplicaciones para el móvil","fr":"LFSA Apps · Applications mobiles","de":"LFSA Apps · Handy-Apps","it":"LFSA Apps · App per smartphone"};
   // Textos: a chave é o texto em português (o que está no HTML). Falta de tradução → inglês → português.
   var T = {
+ // Português do Brasil: só os textos que diferem do de Portugal; os outros ficam os do HTML.
+ "br": {
+  "Programador independente · Portugal": "Desenvolvedor independente · Portugal",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "Aplicativos para celular criados por uma só pessoa: para cuidar da saúde do seu pet, tomar os remédios na hora certa, fazer orçamentos de obras e jogar cartas ou brincar com palavras. Grátis para baixar, com anúncios discretos e, em alguns, Premium opcional.",
+  "Ver as apps": "Ver os apps",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Dois apps para quem cuida de quem ama: o seu pet e os seus remédios.",
+  "Vacinas do Cão e Gato": "Carteira de Vacinação",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "A carteirinha de vacinação do seu pet, sempre no bolso: vacinas, vermífugo e antipulgas com lembrete no dia certo.",
+  "Para cães, gatos e mais de 20 outros animais": "Para cachorros, gatos e mais de 20 outros animais",
+  "Alarme com som, mesmo com a app fechada": "Alarme com som, mesmo com o app fechado",
+  "Cartaz «Animal perdido» pronto a partilhar": "Cartaz “Pet perdido” pronto para compartilhar",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "Sem cadastro: os dados ficam criptografados no seu celular. Não substitui o médico-veterinário.",
+  "Descarregar na": "Baixar na",
+  "Página completa da app →": "Página completa do app →",
+  "Lembrete Medicação": "Lembrete de Remédio",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "Alarme de remédios na hora certa, com voz, e o estoque das caixas sempre à vista. Simples, com letras grandes.",
+  "Alarme a sério, como um despertador": "Alarme de verdade, como um despertador",
+  "Aviso quando a caixa está a acabar": "Aviso quando a caixa está acabando",
+  "Consultas e exames num só sítio": "Consultas e exames em um só lugar",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Cuidar à distância: a família vê se a dose foi tomada (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "Sem cadastro: os dados de saúde ficam criptografados no seu celular. Não é um dispositivo médico.",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "Uma ferramenta para quem trabalha em obras e jogos para passar o tempo.",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "Para pintores, pedreiros, eletricistas e quem faz reformas: orçamentos em PDF, gastos, horas e quanto você ganhou de verdade em cada obra.",
+  "Orçamento em PDF enviado por WhatsApp": "Orçamento em PDF enviado pelo WhatsApp",
+  "Gastos com foto do talão e horas por obra": "Gastos com foto da nota e horas por obra",
+  "Calculadoras de tinta, azulejo e mais": "Calculadoras de tinta, piso e mais",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "Os jogos de cartas clássicos em um só app, contra o computador, com cartas grandes e fáceis de ler.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca para 4 e Bisca de 3, 7 ou 9 cartas",
+  "Tutorial em 4 passos e pista": "Tutorial em 4 passos e dicas",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "Uma viagem por Portugal jogando com palavras: cada município é uma etapa e rende um selo ilustrado.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 municípios, do Minho ao Algarve, com os Açores e a Madeira",
+  "Caderneta de selos em estilo azulejo": "Álbum de selos em estilo azulejo",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "Para entrevistas, imagens ou mais informações sobre qualquer um dos apps.",
+  "Quem faz as apps": "Quem faz os apps",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "Os apps são criados e mantidos por Luís Almeida, desenvolvedor independente em Portugal, sob o nome LFSA Apps.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "O MediStock não é um dispositivo médico e o PetCare não substitui o médico-veterinário.",
+  "Imagens para imprensa": "Imagens para a imprensa",
+  "Capturas": "Capturas de tela",
+  "Descarregar tudo (ZIP)": "Baixar tudo (ZIP)"
+ },
  "en": {
   "Apps": "Apps",
   "Imprensa": "Press",
@@ -742,38 +784,47 @@
  }
 };
   // Línguas com capturas próprias (das fichas das lojas); senão inglês; senão português.
-  var CAPTURAS = { petcare: "en es fr de it", medistock: "en es fr de", sueca: "en es fr de", bancapro: "en es fr de", obra: "es" };
+  var CAPTURAS = { petcare: "br en es fr de it", medistock: "br en es fr de", sueca: "br en es fr de", bancapro: "en es fr de", obra: "br es" }, PASTA = { br: "pt-BR" };
 
   var html = document.documentElement;
   document.querySelectorAll("[data-i]").forEach(function (e) { e.dataset.k = e.textContent.trim(); });
   function tem(app, l) { return (CAPTURAS[app] || "").split(" ").indexOf(l) >= 0; }
   function captura(l, nome) {
     var app = nome.split("-")[0];
-    if (l !== "pt") { if (tem(app, l)) return "img/" + l + "/" + nome + ".webp"; if (tem(app, "en")) return "img/en/" + nome + ".webp"; }
+    if (l !== "pt") { if (tem(app, l)) return "img/" + (PASTA[l] || l) + "/" + nome + ".webp"; if (l !== "br" && tem(app, "en")) return "img/en/" + nome + ".webp"; }
     return "img/" + nome + ".webp";
   }
   function pôr(l) {
+    var br = l === "br", pt = l === "pt" || br;
     html.lang = HTMLLANG[l]; document.title = TITULOS[l];
-    document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === l ? "true" : "false"); });
+    document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (br ? "pt" : l) ? "true" : "false"); });
     document.querySelectorAll("[data-i]").forEach(function (e) {
-      var k = e.dataset.k; e.textContent = l === "pt" ? k : ((T[l] && T[l][k]) || T.en[k] || k);
+      var k = e.dataset.k; e.textContent = pt ? ((br && T.br[k]) || k) : ((T[l] && T[l][k]) || T.en[k] || k);
     });
     document.querySelectorAll("img[data-img]").forEach(function (i) { i.src = captura(l, i.dataset.img); });
     // ficheiros de imprensa: fora do português, a versão inglesa (quando existe)
     document.querySelectorAll("[data-en]").forEach(function (e) {
       var a = e.tagName === "IMG" ? "src" : "href";
       if (!e.dataset.pt) e.dataset.pt = e.getAttribute(a);
-      e.setAttribute(a, l === "pt" ? e.dataset.pt : e.dataset.en);
+      e.setAttribute(a, pt ? e.dataset.pt : e.dataset.en);
     });
+    // Brasil: a BancaPro não está disponível (nem o ZIP de imprensa, que a inclui)
+    document.querySelectorAll("[data-sem-br]").forEach(function (e) { e.hidden = br; });
   }
-  function escolher(s) { s = (s || "").toLowerCase().slice(0, 2); return LINGUAS.indexOf(s) >= 0 ? s : null; }
+  // «pt-BR» (ou pt com região BR, ex. pt-Latn-BR) é a variante do Brasil: mesmo botão PT, textos e capturas do Brasil.
+  function escolher(s) { s = (s || "").toLowerCase(); if (/^pt([-_][a-z0-9]+)*[-_]br\b/.test(s)) return "br"; s = s.slice(0, 2); return LINGUAS.indexOf(s) >= 0 ? s : null; }
 
-  // Língua: ?lang=xx força; senão a do navegador (pt, es, fr, de, it); qualquer outra fica em inglês.
-  var q = new URLSearchParams(location.search), l = escolher(q.get("lang"));
-  if (!l) { var lista = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]; for (var i = 0; i < lista.length && !l; i++) l = escolher(lista[i]); }
+  // Língua: ?lang=xx força (?lang=pt-BR ou ?lang=br = Brasil; ?lang=pt = Portugal); senão a do navegador (pt, es, fr, de, it); qualquer outra fica em inglês.
+  var q = new URLSearchParams(location.search), ql = (q.get("lang") || "").toLowerCase(), l = ql === "br" ? "br" : escolher(ql);
+  var lista = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+  for (var i = 0; i < lista.length && !l; i++) l = escolher(lista[i]);
   l = l || "en";
-  document.querySelectorAll("#lingua button").forEach(function (b) { b.onclick = function () { pôr(b.dataset.l); }; });
-  if (l !== "pt") pôr(l); else pôr("pt");
+  // Variante do botão PT: a pedida em ?lang=; senão a primeira língua portuguesa do navegador; senão Portugal.
+  var varPT = l === "br" || l === "pt" ? l : null;
+  for (var j = 0; j < lista.length && !varPT; j++) { var v = escolher(lista[j]); if (v === "br" || v === "pt") varPT = v; }
+  varPT = varPT || "pt";
+  document.querySelectorAll("#lingua button").forEach(function (b) { b.onclick = function () { pôr(b.dataset.l === "pt" ? varPT : b.dataset.l); }; });
+  pôr(l);
 
   // ?c=<canal> segue para as lojas (Google Play: referrer; App Store: ct); sem ?c= fica «site».
   var c = (q.get("c") || "site").replace(/[^a-z0-9_-]/gi, "").slice(0, 40) || "site";
