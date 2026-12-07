@@ -937,7 +937,7 @@
    ],
    "evento": "12-31",
    "fim": "01-01",
-   "diasAntes": 3,
+   "diasAntes": 5,
    "nome": {
     "pt-PT": "Passagem de ano",
     "pt-BR": "Virada do ano",
