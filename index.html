@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LFSA Apps · Aplicações para telemóvel</title>
-<meta name="description" content="LFSA Apps: aplicações para telemóvel de um programador independente em Portugal. PetCare, MediStock, Sueca &amp; Bisca, Contas da Obra, Terra a Terra e BancaPro. Mobile apps by an independent developer in Portugal.">
+<meta name="description" content="LFSA Apps: aplicações para telemóvel de um programador independente em Portugal. PetCare, MediStock, Sueca &amp; Bisca, Contas da Obra, Terra a Terra e BancaPro. Mobile apps by an independent developer.">
 <meta property="og:title" content="LFSA Apps">
 <meta property="og:description" content="Aplicações para telemóvel de um programador independente em Portugal: PetCare, MediStock, jogos e contas de obra.">
 <meta property="og:type" content="website">
@@ -25,10 +25,6 @@
   ul { list-style: none; }
   .faixa { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 
-  /* língua: só uma das versões aparece */
-  html[lang="en"] .pt { display: none !important; }
-  html:not([lang="en"]) .en { display: none !important; }
-
   /* cabeçalho */
   .topo { position: sticky; top: 0; z-index: 20; background: rgba(246,243,236,.88); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--linha); }
   .barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
@@ -39,7 +35,7 @@
   .menu a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 8px 12px; border-radius: 999px; }
   .menu a:hover { background: rgba(23,32,51,.07); }
   .lingua { display: inline-flex; border: 1px solid var(--linha); background: #fff; border-radius: 999px; padding: 2px; margin-left: 6px; }
-  .lingua button { border: 0; background: transparent; color: var(--tinta); font: inherit; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  .lingua button { border: 0; background: transparent; color: var(--tinta); font: inherit; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 6px 9px; cursor: pointer; }
   .lingua button[aria-pressed="true"] { background: var(--tinta); color: #fff; cursor: default; }
   .lingua button:not([aria-pressed="true"]):hover { background: rgba(23,32,51,.08); }
 
@@ -158,10 +154,8 @@
     .mais-apps .corpo { padding: 20px; }
     .mais-apps .nome h3 { font-size: 20px; }
   }
-  @media (max-width: 420px) {
-    .menu a.ocultavel { display: none; }
-    .faixa { padding: 0 16px; }
-  }
+  @media (max-width: 600px) { .menu a { display: none; } }
+  @media (max-width: 420px) { .faixa { padding: 0 16px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .icones img { transition: none; } }
 </style>
 </head>
@@ -171,9 +165,9 @@
   <div class="faixa barra">
     <a class="marca" href="#"><b>LFSA</b><span>Apps</span></a>
     <nav class="menu" aria-label="Navegação">
-      <a href="#apps" class="ocultavel"><span class="pt">Apps</span><span class="en">Apps</span></a>
-      <a href="#imprensa"><span class="pt">Imprensa</span><span class="en">Press</span></a>
-      <div class="lingua" id="lingua" role="group" aria-label="Português / English"><button type="button" data-l="pt" lang="pt" aria-label="Português">PT</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
+      <a href="#apps" class="ocultavel"><span data-i>Apps</span></a>
+      <a href="#imprensa"><span data-i>Imprensa</span></a>
+      <div class="lingua" id="lingua" role="group" aria-label="Língua / Language / Idioma / Langue / Sprache / Lingua"><button type="button" data-l="pt" lang="pt" aria-label="Português">PT</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button><button type="button" data-l="es" lang="es" aria-label="Español">ES</button><button type="button" data-l="fr" lang="fr" aria-label="Français">FR</button><button type="button" data-l="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-l="it" lang="it" aria-label="Italiano">IT</button></div>
     </nav>
   </div>
 </header>
@@ -182,12 +176,12 @@
 <div class="heroi">
   <div class="faixa">
     <div>
-      <span class="etiqueta"><span class="pt">Programador independente · Portugal</span><span class="en">Independent developer · Portugal</span></span>
-      <h1><span class="pt">Apps simples, para o dia a dia.</span><span class="en">Simple apps for everyday life.</span></h1>
-      <p class="sub"><span class="pt">Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.</span><span class="en">Mobile apps made by one person: to look after your pet’s health, take your medicines on time, write quotes for building jobs and play card and word games. Free to download, with discreet ads and, in some of them, an optional Premium.</span></p>
+      <span class="etiqueta"><span data-i>Programador independente · Portugal</span></span>
+      <h1><span data-i>Apps simples, para o dia a dia.</span></h1>
+      <p class="sub"><span data-i>Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.</span></p>
       <div class="acoes">
-        <a class="botao" href="#apps"><span class="pt">Ver as apps</span><span class="en">See the apps</span></a>
-        <a class="botao claro" href="#imprensa"><span class="pt">Imprensa</span><span class="en">Press</span></a>
+        <a class="botao" href="#apps"><span data-i>Ver as apps</span></a>
+        <a class="botao claro" href="#imprensa"><span data-i>Imprensa</span></a>
       </div>
     </div>
     <nav class="icones" aria-label="Apps">
@@ -195,7 +189,7 @@
       <a href="#medistock"><img src="img/ic-medistock.webp" alt="" width="92" height="92">MediStock</a>
       <a href="#obra"><img src="img/ic-obra.webp" alt="" width="92" height="92">Contas da Obra</a>
       <a href="#bancapro"><img src="img/ic-bancapro.webp" alt="" width="92" height="92">BancaPro</a>
-      <a href="#sueca"><img src="img/ic-sueca.webp" alt="" width="92" height="92">Sueca &amp; Bisca</a>
+      <a href="#sueca"><img src="img/ic-sueca.webp" alt="" width="92" height="92"><span data-i>Sueca &amp; Bisca</span></a>
       <a href="#terra"><img src="img/ic-terra.webp" alt="" width="92" height="92">Terra a Terra</a>
     </nav>
   </div>
@@ -204,67 +198,67 @@
 <section id="apps">
   <div class="faixa">
     <div class="cab">
-      <h2><span class="pt">Em destaque</span><span class="en">Featured</span></h2>
-      <p><span class="pt">Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.</span><span class="en">Two apps for looking after the ones you love: your pet and your medication.</span></p>
+      <h2><span data-i>Em destaque</span></h2>
+      <p><span data-i>Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.</span></p>
     </div>
     <div class="destaque">
 
       <!-- PetCare -->
       <article class="cartao petcare" id="petcare">
         <div class="vitrine" aria-hidden="true">
-          <img src="img/petcare-1.webp" data-en="img/en/petcare-1.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/petcare-2.webp" data-en="img/en/petcare-2.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/petcare-3.webp" data-en="img/en/petcare-3.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/petcare-1.webp" data-img="petcare-1" alt="" width="360" height="640" loading="lazy">
+          <img src="img/petcare-2.webp" data-img="petcare-2" alt="" width="360" height="640" loading="lazy">
+          <img src="img/petcare-3.webp" data-img="petcare-3" alt="" width="360" height="640" loading="lazy">
         </div>
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-petcare.webp" alt="" width="64" height="64">
-            <div><h3>PetCare</h3><small><span class="pt">Vacinas do Cão e Gato</span><span class="en">Dog &amp; Cat Health</span></small></div>
+            <div><h3>PetCare</h3><small><span data-i>Vacinas do Cão e Gato</span></small></div>
           </div>
-          <p class="frase"><span class="pt">A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.</span><span class="en">Your pet's health record, always in your pocket: vaccines and parasite treatments with a reminder on the right day.</span></p>
+          <p class="frase"><span data-i>A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.</span></p>
           <ul class="lista">
-            <li><span class="pt">Para cães, gatos e mais de 20 outros animais</span><span class="en">For dogs, cats and 20+ other animals</span></li>
-            <li><span class="pt">Alarme com som, mesmo com a app fechada</span><span class="en">Alarm sound, even with the app closed</span></li>
-            <li><span class="pt">Cartaz «Animal perdido» pronto a partilhar</span><span class="en">“Lost pet” poster ready to share</span></li>
-            <li><span class="pt">Ficha em PDF para levar ao veterinário</span><span class="en">PDF record to take to the vet</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>Para cães, gatos e mais de 20 outros animais</span></li>
+            <li><span data-i>Alarme com som, mesmo com a app fechada</span></li>
+            <li><span data-i>Cartaz «Animal perdido» pronto a partilhar</span></li>
+            <li><span data-i>Ficha em PDF para levar ao veterinário</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
-          <p class="nota"><span class="pt">Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.</span><span class="en">No account: your data stays encrypted on your phone. It does not replace your vet.</span></p>
+          <p class="nota"><span data-i>Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.</span></p>
           <div class="lojas">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
-            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829416820"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829416820"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
-          <a class="ver" hidden data-pagina href="petcare/app/"><span class="pt">Página completa da app →</span><span class="en">Full app page →</span></a>
+          <a class="ver" hidden data-pagina href="petcare/app/"><span data-i>Página completa da app →</span></a>
         </div>
       </article>
 
       <!-- MediStock -->
       <article class="cartao medistock" id="medistock">
         <div class="vitrine" aria-hidden="true">
-          <img src="img/medistock-1.webp" data-en="img/en/medistock-1.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/medistock-2.webp" data-en="img/en/medistock-2.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/medistock-4.webp" data-en="img/en/medistock-4.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/medistock-1.webp" data-img="medistock-1" alt="" width="360" height="640" loading="lazy">
+          <img src="img/medistock-2.webp" data-img="medistock-2" alt="" width="360" height="640" loading="lazy">
+          <img src="img/medistock-4.webp" data-img="medistock-4" alt="" width="360" height="640" loading="lazy">
         </div>
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-medistock.webp" alt="" width="64" height="64">
-            <div><h3>MediStock</h3><small><span class="pt">Lembrete Medicação</span><span class="en">Medication Reminder</span></small></div>
+            <div><h3>MediStock</h3><small><span data-i>Lembrete Medicação</span></small></div>
           </div>
-          <p class="frase"><span class="pt">Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.</span><span class="en">A medication alarm at the right time, with a voice that says the name, and your pill stock always in view. Simple, with large text.</span></p>
+          <p class="frase"><span data-i>Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.</span></p>
           <ul class="lista">
-            <li><span class="pt">Alarme a sério, como um despertador</span><span class="en">A real alarm, like an alarm clock</span></li>
-            <li><span class="pt">Aviso quando a caixa está a acabar</span><span class="en">A warning when a pack is running out</span></li>
-            <li><span class="pt">Consultas e exames num só sítio</span><span class="en">Appointments and tests in one place</span></li>
-            <li><span class="pt">Relatório em PDF para levar ao médico</span><span class="en">PDF report to take to your doctor</span></li>
-            <li><span class="pt">Cuidar à distância: a família vê se a toma foi feita (Premium)</span><span class="en">Care from a distance: family can see if a dose was taken (Premium)</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>Alarme a sério, como um despertador</span></li>
+            <li><span data-i>Aviso quando a caixa está a acabar</span></li>
+            <li><span data-i>Consultas e exames num só sítio</span></li>
+            <li><span data-i>Relatório em PDF para levar ao médico</span></li>
+            <li><span data-i>Cuidar à distância: a família vê se a toma foi feita (Premium)</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
-          <p class="nota"><span class="pt">Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.</span><span class="en">No account: your health data stays encrypted on your phone. It is not a medical device.</span></p>
+          <p class="nota"><span data-i>Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.</span></p>
           <div class="lojas">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.medistock.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
-            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833540416"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.medistock.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833540416"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
-          <a class="ver" hidden data-pagina href="medistock/app/"><span class="pt">Página completa da app →</span><span class="en">Full app page →</span></a>
+          <a class="ver" hidden data-pagina href="medistock/app/"><span data-i>Página completa da app →</span></a>
         </div>
       </article>
     </div>
@@ -274,32 +268,32 @@
 <section style="padding-top:8px">
   <div class="faixa">
     <div class="cab">
-      <h2><span class="pt">Mais apps</span><span class="en">More apps</span></h2>
-      <p><span class="pt">Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.</span><span class="en">A tool for people who work on building jobs, a notebook for your betting bankroll and games to pass the time.</span></p>
+      <h2><span data-i>Mais apps</span></h2>
+      <p><span data-i>Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.</span></p>
     </div>
     <div class="mais-apps">
 
       <!-- Contas da Obra -->
       <article class="cartao obra" id="obra">
         <div class="vitrine dois" aria-hidden="true">
-          <img src="img/obra-1.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/obra-2.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/obra-1.webp" data-img="obra-1" alt="" width="360" height="640" loading="lazy">
+          <img src="img/obra-2.webp" data-img="obra-2" alt="" width="360" height="640" loading="lazy">
         </div>
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-obra.webp" alt="" width="64" height="64">
-            <div><h3>Contas da Obra</h3><small><span class="pt">Orçamentos</span><span class="en">Quotes &amp; job costing</span></small></div>
+            <div><h3>Contas da Obra</h3><small><span data-i>Orçamentos</span></small></div>
           </div>
-          <p class="frase"><span class="pt">Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.</span><span class="en">For painters, builders, electricians and renovations: PDF quotes, expenses, hours and what each job really earned.</span></p>
+          <p class="frase"><span data-i>Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.</span></p>
           <ul class="lista">
-            <li><span class="pt">Orçamento em PDF enviado por WhatsApp</span><span class="en">PDF quote sent by WhatsApp</span></li>
-            <li><span class="pt">Gastos com foto do talão e horas por obra</span><span class="en">Expenses with a photo of the receipt, and hours per job</span></li>
-            <li><span class="pt">Calculadoras de tinta, azulejo e mais</span><span class="en">Paint, tile and other material calculators</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>Orçamento em PDF enviado por WhatsApp</span></li>
+            <li><span data-i>Gastos com foto do talão e horas por obra</span></li>
+            <li><span data-i>Calculadoras de tinta, azulejo e mais</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
           <div class="lojas coluna">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
-            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833074391"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833074391"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
         </div>
       </article>
@@ -307,24 +301,24 @@
       <!-- BancaPro (só Android) -->
       <article class="cartao bancapro" id="bancapro">
         <div class="vitrine dois" aria-hidden="true">
-          <img src="img/bancapro-1.webp" data-en="img/en/bancapro-1.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/bancapro-2.webp" data-en="img/en/bancapro-2.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/bancapro-1.webp" data-img="bancapro-1" alt="" width="360" height="640" loading="lazy">
+          <img src="img/bancapro-2.webp" data-img="bancapro-2" alt="" width="360" height="640" loading="lazy">
         </div>
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-bancapro.webp" alt="" width="64" height="64">
-            <div><h3>BancaPro</h3><small><span class="pt">Gestão de Banca</span><span class="en">Bankroll tracker</span></small></div>
+            <div><h3>BancaPro</h3><small><span data-i>Gestão de Banca</span></small></div>
           </div>
-          <p class="frase"><span class="pt">Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.</span><span class="en">A notebook to log sports bets and follow your bankroll. It is not a betting site: you cannot place bets in the app.</span></p>
+          <p class="frase"><span data-i>Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.</span></p>
           <ul class="lista">
-            <li><span class="pt">Estatísticas por desporto, liga e clube</span><span class="en">Stats by sport, league and club</span></li>
-            <li><span class="pt">Limites de gasto e pausa voluntária</span><span class="en">Spending limits and voluntary break</span></li>
-            <li><span class="pt">Dados cifrados no telemóvel, sem conta</span><span class="en">Data encrypted on your phone, no account</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>Estatísticas por desporto, liga e clube</span></li>
+            <li><span data-i>Limites de gasto e pausa voluntária</span></li>
+            <li><span data-i>Dados cifrados no telemóvel, sem conta</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
-          <p class="nota"><span class="selo">18+</span><span class="pt">Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt</span><span class="en">Adults only (18+). Play responsibly. Help in Portugal: Linha Vida (SICAD) 1414 · jogoresponsavel.pt</span></p>
+          <p class="nota"><span class="selo">18+</span><span data-i>Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt</span></p>
           <div class="lojas coluna">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.bancapro.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.bancapro.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
           </div>
         </div>
       </article>
@@ -332,24 +326,24 @@
       <!-- Sueca & Bisca -->
       <article class="cartao sueca" id="sueca">
         <div class="vitrine dois" aria-hidden="true">
-          <img src="img/sueca-1.webp" data-en="img/en/sueca-1.webp" alt="" width="360" height="640" loading="lazy">
-          <img src="img/sueca-2.webp" data-en="img/en/sueca-2.webp" alt="" width="360" height="640" loading="lazy">
+          <img src="img/sueca-1.webp" data-img="sueca-1" alt="" width="360" height="640" loading="lazy">
+          <img src="img/sueca-2.webp" data-img="sueca-2" alt="" width="360" height="640" loading="lazy">
         </div>
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-sueca.webp" alt="" width="64" height="64">
-            <div><h3>Sueca &amp; Bisca</h3><small><span class="pt">Jogos de Cartas</span><span class="en">Card games</span></small></div>
+            <div><h3 data-i>Sueca &amp; Bisca</h3><small><span data-i>Jogos de Cartas</span></small></div>
           </div>
-          <p class="frase"><span class="pt">Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.</span><span class="en">Classic Portuguese card games in one app, against the computer, with large, easy-to-read cards.</span></p>
+          <p class="frase"><span data-i>Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.</span></p>
           <ul class="lista">
-            <li><span class="pt">Sueca a 4 e Bisca de 3, 7 ou 9 cartas</span><span class="en">Sueca for 4 and Bisca with 3, 7 or 9 cards</span></li>
-            <li><span class="pt">Copas, Dominó, Oito Maluco e mais</span><span class="en">Hearts, Dominoes, Crazy Eights and more</span></li>
-            <li><span class="pt">Tutorial em 4 passos e pista</span><span class="en">4-step tutorial and hints</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>Sueca a 4 e Bisca de 3, 7 ou 9 cartas</span></li>
+            <li><span data-i>Copas, Dominó, Oito Maluco e mais</span></li>
+            <li><span data-i>Tutorial em 4 passos e pista</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
           <div class="lojas coluna">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
-            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829889489"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829889489"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
         </div>
       </article>
@@ -363,18 +357,18 @@
         <div class="corpo">
           <div class="nome">
             <img src="img/ic-terra.webp" alt="" width="64" height="64">
-            <div><h3>Terra a Terra</h3><small><span class="pt">Jogo de palavras</span><span class="en">Word game</span></small></div>
+            <div><h3>Terra a Terra</h3><small><span data-i>Jogo de palavras</span></small></div>
           </div>
-          <p class="frase"><span class="pt">Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.</span><span class="en">A trip around Portugal playing with words: every municipality is a stage and earns an illustrated stamp.</span></p>
+          <p class="frase"><span data-i>Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.</span></p>
           <ul class="lista">
-            <li><span class="pt">308 concelhos, do Minho ao Algarve, com os Açores e a Madeira</span><span class="en">308 municipalities, from Minho to the Algarve, plus the Azores and Madeira</span></li>
-            <li><span class="pt">Caderneta de selos em estilo azulejo</span><span class="en">A sticker album in azulejo-tile style</span></li>
-            <li><span class="pt">Desafio novo todos os dias</span><span class="en">A new challenge every day</span></li>
-            <li class="mais"><span class="pt">e muito mais</span><span class="en">and much more</span></li>
+            <li><span data-i>308 concelhos, do Minho ao Algarve, com os Açores e a Madeira</span></li>
+            <li><span data-i>Caderneta de selos em estilo azulejo</span></li>
+            <li><span data-i>Desafio novo todos os dias</span></li>
+            <li class="mais"><span data-i>e muito mais</span></li>
           </ul>
           <div class="lojas coluna">
-            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.terraaterra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small class="pt">Disponível no</small><small class="en">Get it on</small><b>Google Play</b></span></a>
-            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6835124256"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small class="pt">Descarregar na</small><small class="en">Download on the</small><b>App Store</b></span></a>
+            <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.terraaterra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
+            <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6835124256"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
         </div>
       </article>
@@ -385,27 +379,27 @@
 <section class="imprensa" id="imprensa">
   <div class="faixa">
     <div class="cab">
-      <h2><span class="pt">Imprensa</span><span class="en">Press</span></h2>
-      <p><span class="pt">Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.</span><span class="en">For interviews, images or more information about any of the apps.</span></p>
+      <h2><span data-i>Imprensa</span></h2>
+      <p><span data-i>Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.</span></p>
     </div>
     <div class="duas">
       <div class="quem">
-        <h3><span class="pt">Quem faz as apps</span><span class="en">Who makes the apps</span></h3>
-        <p><span class="pt">As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.</span><span class="en">The apps are designed and maintained by Luís Almeida, an independent developer in Portugal, under the name LFSA Apps.</span></p>
-        <p><span class="pt">A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.</span><span class="en">MediStock is not a medical device and PetCare does not replace a vet.</span></p>
+        <h3><span data-i>Quem faz as apps</span></h3>
+        <p><span data-i>As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.</span></p>
+        <p><span data-i>A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.</span></p>
         <a class="contacto" href="mailto:lfsaapps@gmail.com?subject=Imprensa%20%2F%20Press">lfsaapps@gmail.com</a>
       </div>
       <div class="kit">
-        <h3><span class="pt">Imagens para imprensa</span><span class="en">Images for press</span></h3>
+        <h3><span data-i>Imagens para imprensa</span></h3>
         <ul>
-          <li><img src="img/ic-petcare.webp" alt="" width="44" height="44" loading="lazy"><div><strong>PetCare</strong><span class="lig"><a href="img/imprensa/icone-petcare-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/petcare-1-alarme.jpg" data-en="img/imprensa/en/petcare-1-alarme.jpg" download>1</a> <a href="img/imprensa/petcare-2-cartaz.jpg" data-en="img/imprensa/en/petcare-2-cartaz.jpg" download>2</a> <a href="img/imprensa/petcare-3-ficha.jpg" data-en="img/imprensa/en/petcare-3-ficha.jpg" download>3</a> <a href="img/imprensa/petcare-4-diario.jpg" data-en="img/imprensa/en/petcare-4-diario.jpg" download>4</a></span></div></li>
-          <li><img src="img/ic-medistock.webp" alt="" width="44" height="44" loading="lazy"><div><strong>MediStock</strong><span class="lig"><a href="img/imprensa/icone-medistock-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/medistock-1-alarme.jpg" data-en="img/imprensa/en/medistock-1-alarme.jpg" download>1</a> <a href="img/imprensa/medistock-2-caixas.jpg" data-en="img/imprensa/en/medistock-2-caixas.jpg" download>2</a> <a href="img/imprensa/medistock-3-consultas.jpg" data-en="img/imprensa/en/medistock-3-consultas.jpg" download>3</a> <a href="img/imprensa/medistock-4-relatorio.jpg" data-en="img/imprensa/en/medistock-4-relatorio.jpg" download>4</a></span></div></li>
-          <li><img src="img/ic-obra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Contas da Obra</strong><span class="lig"><a href="img/imprensa/icone-contas-da-obra-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/contas-da-obra-1.jpg" download>1</a> <a href="img/imprensa/contas-da-obra-2.jpg" download>2</a></span></div></li>
-          <li><img src="img/ic-bancapro.webp" alt="" width="44" height="44" loading="lazy"><div><strong>BancaPro</strong><span class="lig"><a href="img/imprensa/icone-bancapro-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/bancapro-1.jpg" data-en="img/imprensa/en/bancapro-1.jpg" download>1</a> <a href="img/imprensa/bancapro-2.jpg" data-en="img/imprensa/en/bancapro-2.jpg" download>2</a></span></div></li>
-          <li><img src="img/ic-sueca.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Sueca &amp; Bisca</strong><span class="lig"><a href="img/imprensa/icone-sueca-bisca-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/sueca-bisca-1.jpg" data-en="img/imprensa/en/sueca-bisca-1.jpg" download>1</a> <a href="img/imprensa/sueca-bisca-2.jpg" data-en="img/imprensa/en/sueca-bisca-2.jpg" download>2</a></span></div></li>
-          <li><img src="img/ic-terra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Terra a Terra</strong><span class="lig"><a href="img/imprensa/icone-terra-a-terra-512.png" download><span class="pt">Ícone</span><span class="en">Icon</span></a> · <span class="pt">Capturas</span><span class="en">Screenshots</span>: <a href="img/imprensa/terra-a-terra-1.jpg" download>1</a> <a href="img/imprensa/terra-a-terra-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-petcare.webp" alt="" width="44" height="44" loading="lazy"><div><strong>PetCare</strong><span class="lig"><a href="img/imprensa/icone-petcare-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/petcare-1-alarme.jpg" data-en="img/imprensa/en/petcare-1-alarme.jpg" download>1</a> <a href="img/imprensa/petcare-2-cartaz.jpg" data-en="img/imprensa/en/petcare-2-cartaz.jpg" download>2</a> <a href="img/imprensa/petcare-3-ficha.jpg" data-en="img/imprensa/en/petcare-3-ficha.jpg" download>3</a> <a href="img/imprensa/petcare-4-diario.jpg" data-en="img/imprensa/en/petcare-4-diario.jpg" download>4</a></span></div></li>
+          <li><img src="img/ic-medistock.webp" alt="" width="44" height="44" loading="lazy"><div><strong>MediStock</strong><span class="lig"><a href="img/imprensa/icone-medistock-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/medistock-1-alarme.jpg" data-en="img/imprensa/en/medistock-1-alarme.jpg" download>1</a> <a href="img/imprensa/medistock-2-caixas.jpg" data-en="img/imprensa/en/medistock-2-caixas.jpg" download>2</a> <a href="img/imprensa/medistock-3-consultas.jpg" data-en="img/imprensa/en/medistock-3-consultas.jpg" download>3</a> <a href="img/imprensa/medistock-4-relatorio.jpg" data-en="img/imprensa/en/medistock-4-relatorio.jpg" download>4</a></span></div></li>
+          <li><img src="img/ic-obra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Contas da Obra</strong><span class="lig"><a href="img/imprensa/icone-contas-da-obra-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/contas-da-obra-1.jpg" download>1</a> <a href="img/imprensa/contas-da-obra-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-bancapro.webp" alt="" width="44" height="44" loading="lazy"><div><strong>BancaPro</strong><span class="lig"><a href="img/imprensa/icone-bancapro-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/bancapro-1.jpg" data-en="img/imprensa/en/bancapro-1.jpg" download>1</a> <a href="img/imprensa/bancapro-2.jpg" data-en="img/imprensa/en/bancapro-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-sueca.webp" alt="" width="44" height="44" loading="lazy"><div><strong data-i>Sueca &amp; Bisca</strong><span class="lig"><a href="img/imprensa/icone-sueca-bisca-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/sueca-bisca-1.jpg" data-en="img/imprensa/en/sueca-bisca-1.jpg" download>1</a> <a href="img/imprensa/sueca-bisca-2.jpg" data-en="img/imprensa/en/sueca-bisca-2.jpg" download>2</a></span></div></li>
+          <li><img src="img/ic-terra.webp" alt="" width="44" height="44" loading="lazy"><div><strong>Terra a Terra</strong><span class="lig"><a href="img/imprensa/icone-terra-a-terra-512.png" download><span data-i>Ícone</span></a> · <span data-i>Capturas</span>: <a href="img/imprensa/terra-a-terra-1.jpg" download>1</a> <a href="img/imprensa/terra-a-terra-2.jpg" download>2</a></span></div></li>
         </ul>
-        <a class="zip" href="img/imprensa/lfsa-apps-imprensa.zip" data-en="img/imprensa/lfsa-apps-press-en.zip" download><span class="pt">Descarregar tudo (ZIP)</span><span class="en">Download everything (ZIP)</span></a>
+        <a class="zip" href="img/imprensa/lfsa-apps-imprensa.zip" data-en="img/imprensa/lfsa-apps-press-en.zip" download><span data-i>Descarregar tudo (ZIP)</span></a>
       </div>
     </div>
   </div>
@@ -414,13 +408,13 @@
 
 <footer>
   <div class="faixa">
-    <h4><span class="pt">Políticas de privacidade</span><span class="en">Privacy policies</span></h4>
+    <h4><span data-i>Políticas de privacidade</span></h4>
     <ul>
       <li><a href="petcare/">PetCare</a></li>
       <li><a href="medistock/">MediStock</a></li>
       <li><a href="contasdaobra/">Contas da Obra</a></li>
       <li><a href="bancaplus/">BancaPro</a></li>
-      <li><a href="cartas/">Sueca &amp; Bisca</a></li>
+      <li><a href="cartas/" data-i>Sueca &amp; Bisca</a></li>
       <li><a href="terraaterra/">Terra a Terra</a></li>
     </ul>
     <div class="fim">
@@ -432,22 +426,354 @@
 
 <script>
 (function () {
-  // Língua: ?lang=pt|en força; senão segue o navegador (português → PT, restantes → EN).
-  var html = document.documentElement, titulos = { pt: "LFSA Apps · Aplicações para telemóvel", en: "LFSA Apps · Mobile apps" };
+  var LINGUAS = ["pt", "en", "es", "fr", "de", "it"], HTMLLANG = { pt: "pt-PT", en: "en", es: "es", fr: "fr", de: "de", it: "it" };
+  var TITULOS = {"pt":"LFSA Apps · Aplicações para telemóvel","en":"LFSA Apps · Mobile apps","es":"LFSA Apps · Aplicaciones para el móvil","fr":"LFSA Apps · Applications mobiles","de":"LFSA Apps · Handy-Apps","it":"LFSA Apps · App per smartphone"};
+  // Textos: a chave é o texto em português (o que está no HTML). Falta de tradução → inglês → português.
+  var T = {
+ "en": {
+  "Apps": "Apps",
+  "Imprensa": "Press",
+  "Programador independente · Portugal": "Independent developer",
+  "Apps simples, para o dia a dia.": "Simple apps for everyday life.",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "Mobile apps made by one person: to look after your pet’s health, take your medicines on time, write quotes for building jobs and play card and word games. Free to download, with discreet ads and, in some of them, an optional Premium.",
+  "Ver as apps": "See the apps",
+  "Em destaque": "Featured",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Two apps for looking after the ones you love: your pet and your medication.",
+  "Vacinas do Cão e Gato": "Pet Vaccine Tracker",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "Your pet's health record, always in your pocket: vaccines and parasite treatments with a reminder on the right day.",
+  "Para cães, gatos e mais de 20 outros animais": "For dogs, cats and 20+ other animals",
+  "Alarme com som, mesmo com a app fechada": "Alarm sound, even with the app closed",
+  "Cartaz «Animal perdido» pronto a partilhar": "“Lost pet” poster ready to share",
+  "Ficha em PDF para levar ao veterinário": "PDF record to take to the vet",
+  "e muito mais": "and much more",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "No account: your data stays encrypted on your phone. It does not replace your vet.",
+  "Disponível no": "Get it on",
+  "Descarregar na": "Download on the",
+  "Página completa da app →": "Full app page →",
+  "Lembrete Medicação": "Pill & Med Reminder",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "A medication alarm at the right time, with a voice that says the name, and your pill stock always in view. Simple, with large text.",
+  "Alarme a sério, como um despertador": "A real alarm, like an alarm clock",
+  "Aviso quando a caixa está a acabar": "A warning when a pack is running out",
+  "Consultas e exames num só sítio": "Appointments and tests in one place",
+  "Relatório em PDF para levar ao médico": "PDF report to take to your doctor",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Care from a distance: family can see if a dose was taken (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "No account: your health data stays encrypted on your phone. It is not a medical device.",
+  "Mais apps": "More apps",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "A tool for people who work on building jobs, a notebook for your betting bankroll and games to pass the time.",
+  "Orçamentos": "Quotes & job costing",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "For painters, builders, electricians and renovations: PDF quotes, expenses, hours and what each job really earned.",
+  "Orçamento em PDF enviado por WhatsApp": "PDF quote sent by WhatsApp",
+  "Gastos com foto do talão e horas por obra": "Expenses with a photo of the receipt, and hours per job",
+  "Calculadoras de tinta, azulejo e mais": "Paint, tile and other material calculators",
+  "Gestão de Banca": "Bet Tracker & Stats",
+  "Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.": "A notebook to log sports bets and follow your bankroll. It is not a betting site: you cannot place bets in the app.",
+  "Estatísticas por desporto, liga e clube": "Stats by sport, league and club",
+  "Limites de gasto e pausa voluntária": "Spending limits and voluntary break",
+  "Dados cifrados no telemóvel, sem conta": "Data encrypted on your phone, no account",
+  "Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt": "Adults only (18+). Please play responsibly: if gambling stops being a pastime, talk to someone or contact a support service in your country.",
+  "Jogos de Cartas": "Portuguese Card Games",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "Classic Portuguese card games in one app, against the computer, with large, easy-to-read cards.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca for 4 and Bisca with 3, 7 or 9 cards",
+  "Copas, Dominó, Oito Maluco e mais": "Hearts, Dominoes, Crazy Eights and more",
+  "Tutorial em 4 passos e pista": "4-step tutorial and hints",
+  "Jogo de palavras": "Word game",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "A trip around Portugal playing with words: every municipality is a stage and earns an illustrated stamp.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 municipalities, from Minho to the Algarve, plus the Azores and Madeira",
+  "Caderneta de selos em estilo azulejo": "A sticker album in azulejo-tile style",
+  "Desafio novo todos os dias": "A new challenge every day",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "For interviews, images or more information about any of the apps.",
+  "Quem faz as apps": "Who makes the apps",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "The apps are designed and maintained by Luís Almeida, an independent developer, under the name LFSA Apps.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "MediStock is not a medical device and PetCare does not replace a vet.",
+  "Imagens para imprensa": "Images for press",
+  "Ícone": "Icon",
+  "Capturas": "Screenshots",
+  "Descarregar tudo (ZIP)": "Download everything (ZIP)",
+  "Políticas de privacidade": "Privacy policies",
+  "Sueca & Bisca": "Sueca"
+ },
+ "es": {
+  "Apps": "Apps",
+  "Imprensa": "Prensa",
+  "Programador independente · Portugal": "Desarrollador independiente",
+  "Apps simples, para o dia a dia.": "Apps sencillas, para el día a día.",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "Aplicaciones para el móvil creadas por una sola persona: para cuidar la salud de tus mascotas, tomar tus medicamentos a su hora, hacer presupuestos de obras y jugar a las cartas o con palabras. Gratis para descargar, con anuncios discretos y, en algunas, un Premium opcional.",
+  "Ver as apps": "Ver las apps",
+  "Em destaque": "Destacadas",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Dos apps para cuidar de los tuyos: tu mascota y tus medicamentos.",
+  "Vacinas do Cão e Gato": "Cartilla Perro y Gato",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "La cartilla de salud de tu mascota, siempre en el bolsillo: vacunas y desparasitaciones con aviso el día que toca.",
+  "Para cães, gatos e mais de 20 outros animais": "Para perros, gatos y más de 20 animales más",
+  "Alarme com som, mesmo com a app fechada": "Alarma con sonido, incluso con la app cerrada",
+  "Cartaz «Animal perdido» pronto a partilhar": "Cartel de «Animal perdido» listo para compartir",
+  "Ficha em PDF para levar ao veterinário": "Ficha en PDF para llevar al veterinario",
+  "e muito mais": "y mucho más",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "Sin cuenta: los datos se quedan cifrados en tu móvil. No sustituye al veterinario.",
+  "Disponível no": "Disponible en",
+  "Descarregar na": "Consíguelo en el",
+  "Página completa da app →": "Página completa de la app →",
+  "Lembrete Medicação": "Alarma Medicamentos",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "Alarma de medicamentos a su hora, con voz, y el stock de las cajas siempre a la vista. Sencilla, con letra grande.",
+  "Alarme a sério, como um despertador": "Una alarma de verdad, como un despertador",
+  "Aviso quando a caixa está a acabar": "Aviso cuando la caja se está acabando",
+  "Consultas e exames num só sítio": "Citas y pruebas en un solo sitio",
+  "Relatório em PDF para levar ao médico": "Informe en PDF para llevar al médico",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Cuidar a distancia: la familia ve si se ha tomado la dosis (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "Sin cuenta: los datos de salud se quedan cifrados en tu móvil. No es un producto sanitario.",
+  "Mais apps": "Más apps",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "Una herramienta para quien trabaja en obras, un cuaderno para el bankroll de las apuestas y juegos para pasar el rato.",
+  "Orçamentos": "Presupuestos",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "Para pintores, albañiles, electricistas y reformas: presupuestos en PDF, gastos, horas y cuánto se ha ganado en cada obra.",
+  "Orçamento em PDF enviado por WhatsApp": "Presupuesto en PDF enviado por WhatsApp",
+  "Gastos com foto do talão e horas por obra": "Gastos con foto del ticket y horas por obra",
+  "Calculadoras de tinta, azulejo e mais": "Calculadoras de pintura, azulejo y más",
+  "Gestão de Banca": "Registro de Apuestas",
+  "Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.": "Un cuaderno para registrar apuestas deportivas y seguir tu bankroll. No es una casa de apuestas: en la app no se apuesta.",
+  "Estatísticas por desporto, liga e clube": "Estadísticas por deporte, liga y equipo",
+  "Limites de gasto e pausa voluntária": "Límites de gasto y pausa voluntaria",
+  "Dados cifrados no telemóvel, sem conta": "Datos cifrados en tu móvil, sin cuenta",
+  "Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt": "Solo para mayores de 18 años. Juega con responsabilidad: si el juego deja de ser un pasatiempo, habla con alguien o busca ayuda profesional.",
+  "Sueca & Bisca": "Brisca, Sueca y Corazones",
+  "Jogos de Cartas": "Juegos de cartas",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "Los juegos de cartas clásicos en una sola app, contra la máquina, con cartas grandes y fáciles de leer.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca para 4 y Brisca de 3, 7 o 9 cartas",
+  "Copas, Dominó, Oito Maluco e mais": "Corazones, Dominó, Ocho Loco y más",
+  "Tutorial em 4 passos e pista": "Tutorial en 4 pasos y pistas",
+  "Jogo de palavras": "Juego de palabras",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "Un viaje por Portugal jugando con palabras: cada municipio es una etapa y te da un sello ilustrado.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 municipios, del Miño al Algarve, con las Azores y Madeira",
+  "Caderneta de selos em estilo azulejo": "Álbum de sellos al estilo azulejo",
+  "Desafio novo todos os dias": "Un reto nuevo cada día",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "Para entrevistas, imágenes o más información sobre cualquiera de las apps.",
+  "Quem faz as apps": "Quién hace las apps",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "Las apps las crea y mantiene Luís Almeida, desarrollador independiente, bajo el nombre LFSA Apps.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "MediStock no es un producto sanitario y PetCare no sustituye al veterinario.",
+  "Imagens para imprensa": "Imágenes para prensa",
+  "Ícone": "Icono",
+  "Capturas": "Capturas",
+  "Descarregar tudo (ZIP)": "Descargar todo (ZIP)",
+  "Políticas de privacidade": "Políticas de privacidad"
+ },
+ "fr": {
+  "Apps": "Applis",
+  "Imprensa": "Presse",
+  "Programador independente · Portugal": "Développeur indépendant",
+  "Apps simples, para o dia a dia.": "Des applis simples, pour le quotidien.",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "Des applications mobiles créées par une seule personne : pour veiller sur la santé de vos animaux, prendre vos médicaments à l’heure, établir des devis de chantier et jouer aux cartes ou avec des mots. Gratuites à télécharger, avec des publicités discrètes et, pour certaines, un Premium en option.",
+  "Ver as apps": "Voir les applis",
+  "Em destaque": "À la une",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Deux applis pour prendre soin de ceux que vous aimez : votre animal et vos médicaments.",
+  "Vacinas do Cão e Gato": "Carnet Chien et Chat",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "Le carnet de santé de votre animal, toujours dans la poche : vaccins et vermifuges avec un rappel le bon jour.",
+  "Para cães, gatos e mais de 20 outros animais": "Pour chiens, chats et plus de 20 autres animaux",
+  "Alarme com som, mesmo com a app fechada": "Alarme sonore, même application fermée",
+  "Cartaz «Animal perdido» pronto a partilhar": "Affiche « Animal perdu » prête à partager",
+  "Ficha em PDF para levar ao veterinário": "Fiche PDF à apporter chez le vétérinaire",
+  "e muito mais": "et bien plus encore",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "Sans compte : vos données restent chiffrées sur votre téléphone. Ne remplace pas le vétérinaire.",
+  "Disponível no": "Disponible sur",
+  "Descarregar na": "Télécharger dans l’",
+  "Página completa da app →": "Page complète de l’appli →",
+  "Lembrete Medicação": "Rappel Médicament",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "Une alarme pour prendre vos médicaments à l’heure, avec une voix, et le stock des boîtes toujours sous les yeux. Simple, en gros caractères.",
+  "Alarme a sério, como um despertador": "Une vraie alarme, comme un réveil",
+  "Aviso quando a caixa está a acabar": "Une alerte quand la boîte est presque vide",
+  "Consultas e exames num só sítio": "Rendez-vous et examens au même endroit",
+  "Relatório em PDF para levar ao médico": "Rapport PDF à apporter chez le médecin",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Veiller à distance : la famille voit si la prise a été faite (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "Sans compte : vos données de santé restent chiffrées sur votre téléphone. Ce n’est pas un dispositif médical.",
+  "Mais apps": "Plus d’applis",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "Un outil pour ceux qui travaillent sur les chantiers, un carnet pour suivre sa bankroll de paris et des jeux pour passer le temps.",
+  "Orçamentos": "Devis et suivi de chantier",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "Pour peintres, maçons, électriciens et rénovations : devis en PDF, dépenses, heures et ce que chaque chantier a vraiment rapporté.",
+  "Orçamento em PDF enviado por WhatsApp": "Devis en PDF envoyé par WhatsApp",
+  "Gastos com foto do talão e horas por obra": "Dépenses avec photo du ticket et heures par chantier",
+  "Calculadoras de tinta, azulejo e mais": "Calculateurs de peinture, de carrelage et plus encore",
+  "Gestão de Banca": "Suivi Paris Sportifs",
+  "Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.": "Un carnet pour noter vos paris sportifs et suivre votre bankroll. Ce n’est pas un site de paris : on ne parie pas dans l’appli.",
+  "Estatísticas por desporto, liga e clube": "Statistiques par sport, ligue et club",
+  "Limites de gasto e pausa voluntária": "Limites de dépenses et pause volontaire",
+  "Dados cifrados no telemóvel, sem conta": "Données chiffrées sur votre téléphone, sans compte",
+  "Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt": "Réservé aux plus de 18 ans. Jouez de façon responsable : si le jeu cesse d’être un loisir, parlez-en à quelqu’un ou contactez un service d’aide.",
+  "Sueca & Bisca": "Sueca & Cie",
+  "Jogos de Cartas": "Jeux de cartes",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "Les jeux de cartes classiques réunis dans une seule appli, contre l’ordinateur, avec de grandes cartes faciles à lire.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca à 4 et Bisca à 3, 7 ou 9 cartes",
+  "Copas, Dominó, Oito Maluco e mais": "Dame de pique, Dominos, Huit américain et d’autres",
+  "Tutorial em 4 passos e pista": "Tutoriel en 4 étapes et indices",
+  "Jogo de palavras": "Jeu de lettres",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "Un voyage à travers le Portugal en jouant avec les mots : chaque commune est une étape et rapporte un timbre illustré.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 communes, du Minho à l’Algarve, avec les Açores et Madère",
+  "Caderneta de selos em estilo azulejo": "Un album de timbres façon azulejo",
+  "Desafio novo todos os dias": "Un nouveau défi chaque jour",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "Pour des interviews, des images ou plus d’informations sur l’une des applis.",
+  "Quem faz as apps": "Qui fait les applis",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "Les applis sont créées et mises à jour par Luís Almeida, développeur indépendant, sous le nom LFSA Apps.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "MediStock n’est pas un dispositif médical et PetCare ne remplace pas le vétérinaire.",
+  "Imagens para imprensa": "Images pour la presse",
+  "Ícone": "Icône",
+  "Capturas": "Captures",
+  "Descarregar tudo (ZIP)": "Tout télécharger (ZIP)",
+  "Políticas de privacidade": "Politiques de confidentialité"
+ },
+ "de": {
+  "Apps": "Apps",
+  "Imprensa": "Presse",
+  "Programador independente · Portugal": "Unabhängiger Entwickler",
+  "Apps simples, para o dia a dia.": "Einfache Apps für den Alltag.",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "Handy-Apps, die von einer einzigen Person entwickelt werden: um die Gesundheit deiner Haustiere im Blick zu behalten, deine Medikamente pünktlich zu nehmen, Kostenvoranschläge für Bauarbeiten zu schreiben und Karten- oder Wortspiele zu spielen. Kostenlos herunterladen, mit dezenter Werbung und in einigen Apps mit optionalem Premium.",
+  "Ver as apps": "Apps ansehen",
+  "Em destaque": "Im Fokus",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Zwei Apps, um dich um deine Liebsten zu kümmern: dein Haustier und deine Medikamente.",
+  "Vacinas do Cão e Gato": "Impfpass Hund & Katze",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "Der Gesundheitspass deines Tieres, immer in der Tasche: Impfungen und Wurmkuren mit Erinnerung am richtigen Tag.",
+  "Para cães, gatos e mais de 20 outros animais": "Für Hunde, Katzen und über 20 weitere Tiere",
+  "Alarme com som, mesmo com a app fechada": "Alarmton, auch bei geschlossener App",
+  "Cartaz «Animal perdido» pronto a partilhar": "Suchplakat „Tier vermisst“, fertig zum Teilen",
+  "Ficha em PDF para levar ao veterinário": "PDF-Akte für den Tierarzttermin",
+  "e muito mais": "und vieles mehr",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "Kein Konto: Deine Daten bleiben verschlüsselt auf deinem Handy. Ersetzt nicht den Tierarzt.",
+  "Disponível no": "Jetzt bei",
+  "Descarregar na": "Laden im",
+  "Página completa da app →": "Komplette App-Seite →",
+  "Lembrete Medicação": "Tabletten-Erinnerung",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "Ein Medikamentenalarm zur richtigen Zeit, mit Stimme, und der Packungsbestand immer im Blick. Einfach, mit großer Schrift.",
+  "Alarme a sério, como um despertador": "Ein echter Alarm, wie ein Wecker",
+  "Aviso quando a caixa está a acabar": "Warnung, wenn eine Packung zur Neige geht",
+  "Consultas e exames num só sítio": "Termine und Untersuchungen an einem Ort",
+  "Relatório em PDF para levar ao médico": "PDF-Bericht für den Arztbesuch",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Fürsorge aus der Ferne: Die Familie sieht, ob die Einnahme erfolgt ist (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "Kein Konto: Deine Gesundheitsdaten bleiben verschlüsselt auf deinem Handy. Kein Medizinprodukt.",
+  "Mais apps": "Weitere Apps",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "Ein Werkzeug für alle, die auf Baustellen arbeiten, ein Notizbuch für die Wett-Bankroll und Spiele zum Zeitvertreib.",
+  "Orçamentos": "Angebote & Baukosten",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "Für Maler, Maurer, Elektriker und Renovierungen: Angebote als PDF, Ausgaben, Stunden und was jede Baustelle wirklich eingebracht hat.",
+  "Orçamento em PDF enviado por WhatsApp": "Angebot als PDF, per WhatsApp verschickt",
+  "Gastos com foto do talão e horas por obra": "Ausgaben mit Foto vom Beleg und Stunden pro Baustelle",
+  "Calculadoras de tinta, azulejo e mais": "Rechner für Farbe, Fliesen und mehr",
+  "Gestão de Banca": "Sportwetten Tracker",
+  "Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.": "Ein Notizbuch, um Sportwetten zu erfassen und deine Bankroll im Blick zu behalten. Keine Wettseite: In der App kann man nicht wetten.",
+  "Estatísticas por desporto, liga e clube": "Statistiken nach Sportart, Liga und Verein",
+  "Limites de gasto e pausa voluntária": "Ausgabenlimits und freiwillige Pause",
+  "Dados cifrados no telemóvel, sem conta": "Verschlüsselte Daten auf deinem Handy, kein Konto",
+  "Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt": "Nur für Personen ab 18 Jahren. Spiele verantwortungsvoll: Wenn Glücksspiel kein Zeitvertreib mehr ist, sprich mit jemandem oder wende dich an eine Beratungsstelle.",
+  "Sueca & Bisca": "Sueca & Briscola",
+  "Jogos de Cartas": "Kartenspiele",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "Klassische Kartenspiele in einer App, gegen den Computer, mit großen, gut lesbaren Karten.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca zu viert und Bisca mit 3, 7 oder 9 Karten",
+  "Copas, Dominó, Oito Maluco e mais": "Hearts, Domino, Mau-Mau und mehr",
+  "Tutorial em 4 passos e pista": "Tutorial in 4 Schritten und Tipps",
+  "Jogo de palavras": "Wortspiel",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "Eine Reise durch Portugal, bei der du mit Wörtern spielst: Jede Gemeinde ist eine Etappe und bringt eine illustrierte Briefmarke.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 Gemeinden, vom Minho bis zur Algarve, mit den Azoren und Madeira",
+  "Caderneta de selos em estilo azulejo": "Ein Briefmarkenalbum im Azulejo-Stil",
+  "Desafio novo todos os dias": "Jeden Tag eine neue Herausforderung",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "Für Interviews, Bilder oder weitere Informationen zu einer der Apps.",
+  "Quem faz as apps": "Wer die Apps macht",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "Die Apps werden von Luís Almeida, einem unabhängigen Entwickler, unter dem Namen LFSA Apps entwickelt und betreut.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "MediStock ist kein Medizinprodukt und PetCare ersetzt nicht den Tierarzt.",
+  "Imagens para imprensa": "Bilder für die Presse",
+  "Ícone": "Icon",
+  "Capturas": "Screenshots",
+  "Descarregar tudo (ZIP)": "Alles herunterladen (ZIP)",
+  "Políticas de privacidade": "Datenschutzerklärungen"
+ },
+ "it": {
+  "Apps": "App",
+  "Imprensa": "Stampa",
+  "Programador independente · Portugal": "Sviluppatore indipendente",
+  "Apps simples, para o dia a dia.": "App semplici, per tutti i giorni.",
+  "Aplicações para telemóvel criadas por uma só pessoa: para cuidar da saúde dos animais, tomar os medicamentos a horas, fazer orçamentos de obras e jogar às cartas ou com palavras. Grátis para descarregar, com anúncios discretos e, em algumas, Premium opcional.": "App per smartphone create da una sola persona: per prenderti cura della salute dei tuoi animali, prendere le medicine all’ora giusta, preparare preventivi per i lavori edili e giocare a carte o con le parole. Gratis da scaricare, con pubblicità discreta e, in alcune, un Premium facoltativo.",
+  "Ver as apps": "Scopri le app",
+  "Em destaque": "In primo piano",
+  "Duas apps para quem cuida de quem ama: o seu animal e os seus medicamentos.": "Due app per prenderti cura di chi ami: il tuo animale e le tue medicine.",
+  "Vacinas do Cão e Gato": "Libretto Cane e Gatto",
+  "A caderneta de saúde do seu animal, sempre no bolso: vacinas e desparasitações com lembrete no dia certo.": "Il libretto sanitario del tuo animale, sempre in tasca: vaccini e sverminazioni con un promemoria nel giorno giusto.",
+  "Para cães, gatos e mais de 20 outros animais": "Per cani, gatti e più di 20 altri animali",
+  "Alarme com som, mesmo com a app fechada": "Sveglia sonora, anche con l’app chiusa",
+  "Cartaz «Animal perdido» pronto a partilhar": "Volantino «Animale smarrito» pronto da condividere",
+  "Ficha em PDF para levar ao veterinário": "Scheda PDF da portare dal veterinario",
+  "e muito mais": "e molto altro",
+  "Sem conta: os dados ficam cifrados no telemóvel. Não substitui o médico veterinário.": "Nessun account: i dati restano cifrati sul tuo telefono. Non sostituisce il veterinario.",
+  "Disponível no": "Disponibile su",
+  "Descarregar na": "Scarica su",
+  "Página completa da app →": "Pagina completa dell’app →",
+  "Lembrete Medicação": "Promemoria farmaci",
+  "Alarme de medicamentos à hora certa, com voz, e o stock das caixas sempre à vista. Simples, com letras grandes.": "Una sveglia per i tuoi farmaci all’ora giusta, con la voce, e la scorta delle confezioni sempre sotto controllo. Semplice, con caratteri grandi.",
+  "Alarme a sério, como um despertador": "Una vera sveglia, come quella del mattino",
+  "Aviso quando a caixa está a acabar": "Un avviso quando la confezione sta per finire",
+  "Consultas e exames num só sítio": "Visite ed esami in un unico posto",
+  "Relatório em PDF para levar ao médico": "Report in PDF da portare al medico",
+  "Cuidar à distância: a família vê se a toma foi feita (Premium)": "Assistenza a distanza: la famiglia vede se la dose è stata presa (Premium)",
+  "Sem conta: os dados de saúde ficam cifrados no telemóvel. Não é um dispositivo médico.": "Nessun account: i tuoi dati sanitari restano cifrati sul telefono. Non è un dispositivo medico.",
+  "Mais apps": "Altre app",
+  "Uma ferramenta para quem trabalha em obras, um caderno para a banca de apostas e jogos para passar o tempo.": "Uno strumento per chi lavora nei cantieri, un quaderno per il bankroll delle scommesse e giochi per passare il tempo.",
+  "Orçamentos": "Preventivi e conti di cantiere",
+  "Para pintores, pedreiros, eletricistas e remodelações: orçamentos em PDF, gastos, horas e quanto se ganhou em cada obra.": "Per imbianchini, muratori, elettricisti e ristrutturazioni: preventivi in PDF, spese, ore e quanto ha reso davvero ogni lavoro.",
+  "Orçamento em PDF enviado por WhatsApp": "Preventivo in PDF inviato con WhatsApp",
+  "Gastos com foto do talão e horas por obra": "Spese con foto dello scontrino e ore per cantiere",
+  "Calculadoras de tinta, azulejo e mais": "Calcolatori per vernice, piastrelle e altro",
+  "Gestão de Banca": "Registro scommesse",
+  "Um caderno para registar apostas desportivas e acompanhar a banca. Não é uma casa de apostas: na app não se aposta.": "Un quaderno per annotare le scommesse sportive e seguire il tuo bankroll. Non è un sito di scommesse: nell’app non si scommette.",
+  "Estatísticas por desporto, liga e clube": "Statistiche per sport, campionato e club",
+  "Limites de gasto e pausa voluntária": "Limiti di spesa e pausa volontaria",
+  "Dados cifrados no telemóvel, sem conta": "Dati cifrati sul tuo telefono, senza account",
+  "Só para maiores de 18 anos. Jogue com responsabilidade: Linha Vida (SICAD) 1414 · jogoresponsavel.pt": "Solo per maggiorenni (18+). Gioca in modo responsabile: se il gioco smette di essere un passatempo, parlane con qualcuno o rivolgiti a un servizio di aiuto.",
+  "Sueca & Bisca": "Sueca & Bisca",
+  "Jogos de Cartas": "Giochi di carte",
+  "Os jogos de cartas portugueses numa só app, contra o computador, com cartas grandes e fáceis de ler.": "I giochi di carte classici in un’unica app, contro il computer, con carte grandi e facili da leggere.",
+  "Sueca a 4 e Bisca de 3, 7 ou 9 cartas": "Sueca a 4 e Bisca con 3, 7 o 9 carte",
+  "Copas, Dominó, Oito Maluco e mais": "Cuori, Domino, Crazy Eights e altro",
+  "Tutorial em 4 passos e pista": "Tutorial in 4 passaggi e suggerimenti",
+  "Jogo de palavras": "Gioco con le parole",
+  "Uma viagem por Portugal a jogar com palavras: cada concelho é uma etapa e dá um selo ilustrado.": "Un viaggio in Portogallo giocando con le parole: ogni comune è una tappa e regala un francobollo illustrato.",
+  "308 concelhos, do Minho ao Algarve, com os Açores e a Madeira": "308 comuni, dal Minho all’Algarve, con le Azzorre e Madeira",
+  "Caderneta de selos em estilo azulejo": "Un album di francobolli in stile azulejo",
+  "Desafio novo todos os dias": "Una nuova sfida ogni giorno",
+  "Para entrevistas, imagens ou mais informação sobre qualquer uma das apps.": "Per interviste, immagini o maggiori informazioni su una qualsiasi delle app.",
+  "Quem faz as apps": "Chi fa le app",
+  "As apps são criadas e mantidas por Luís Almeida, programador independente em Portugal, sob o nome LFSA Apps.": "Le app sono create e curate da Luís Almeida, sviluppatore indipendente, con il nome LFSA Apps.",
+  "A MediStock não é um dispositivo médico e a PetCare não substitui o médico veterinário.": "MediStock non è un dispositivo medico e PetCare non sostituisce il veterinario.",
+  "Imagens para imprensa": "Immagini per la stampa",
+  "Ícone": "Icona",
+  "Capturas": "Screenshot",
+  "Descarregar tudo (ZIP)": "Scarica tutto (ZIP)",
+  "Políticas de privacidade": "Informative sulla privacy"
+ }
+};
+  // Línguas com capturas próprias (das fichas das lojas); senão inglês; senão português.
+  var CAPTURAS = { petcare: "en es fr de it", medistock: "en es fr de", sueca: "en es fr de", bancapro: "en es fr de", obra: "es" };
+
+  var html = document.documentElement;
+  document.querySelectorAll("[data-i]").forEach(function (e) { e.dataset.k = e.textContent.trim(); });
+  function tem(app, l) { return (CAPTURAS[app] || "").split(" ").indexOf(l) >= 0; }
+  function captura(l, nome) {
+    var app = nome.split("-")[0];
+    if (l !== "pt") { if (tem(app, l)) return "img/" + l + "/" + nome + ".webp"; if (tem(app, "en")) return "img/en/" + nome + ".webp"; }
+    return "img/" + nome + ".webp";
+  }
   function pôr(l) {
-    var en = l === "en"; html.lang = en ? "en" : "pt-PT"; document.title = titulos[en ? "en" : "pt"];
-    document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (en ? "en" : "pt") ? "true" : "false"); });
-    // capturas e ficheiros de imprensa: versão inglesa quando existe (senão fica a portuguesa)
+    html.lang = HTMLLANG[l]; document.title = TITULOS[l];
+    document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === l ? "true" : "false"); });
+    document.querySelectorAll("[data-i]").forEach(function (e) {
+      var k = e.dataset.k; e.textContent = l === "pt" ? k : ((T[l] && T[l][k]) || T.en[k] || k);
+    });
+    document.querySelectorAll("img[data-img]").forEach(function (i) { i.src = captura(l, i.dataset.img); });
+    // ficheiros de imprensa: fora do português, a versão inglesa (quando existe)
     document.querySelectorAll("[data-en]").forEach(function (e) {
       var a = e.tagName === "IMG" ? "src" : "href";
       if (!e.dataset.pt) e.dataset.pt = e.getAttribute(a);
-      e.setAttribute(a, en ? e.dataset.en : e.dataset.pt);
+      e.setAttribute(a, l === "pt" ? e.dataset.pt : e.dataset.en);
     });
   }
-  var q = new URLSearchParams(location.search), f = (q.get("lang") || "").toLowerCase();
-  var nav = (navigator.language || "pt").toLowerCase();
-  pôr(f ? (f.indexOf("en") === 0 ? "en" : "pt") : (nav.indexOf("pt") === 0 ? "pt" : "en"));
+  function escolher(s) { s = (s || "").toLowerCase().slice(0, 2); return LINGUAS.indexOf(s) >= 0 ? s : null; }
+
+  // Língua: ?lang=xx força; senão a do navegador (pt, es, fr, de, it); qualquer outra fica em inglês.
+  var q = new URLSearchParams(location.search), l = escolher(q.get("lang"));
+  if (!l) { var lista = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]; for (var i = 0; i < lista.length && !l; i++) l = escolher(lista[i]); }
+  l = l || "en";
   document.querySelectorAll("#lingua button").forEach(function (b) { b.onclick = function () { pôr(b.dataset.l); }; });
+  if (l !== "pt") pôr(l); else pôr("pt");
 
   // ?c=<canal> segue para as lojas (Google Play: referrer; App Store: ct); sem ?c= fica «site».
   var c = (q.get("c") || "site").replace(/[^a-z0-9_-]/gi, "").slice(0, 40) || "site";
