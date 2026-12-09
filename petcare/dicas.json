@@ -987,7 +987,7 @@
       "en-US": "A few days before: check that the collar tag and the microchip registration show your current contact details, and take a recent photo of your pet.",
       "en-GB": "A few days before: check that the collar tag and the microchip registration show your current contact details, and take a recent photo of your pet.",
       "es": "Unos días antes: comprueba que la chapa del collar y el registro del microchip tienen tu contacto actual, y hazle una foto reciente a tu animal.",
-      "fr": "Quelques jours avant : vérifiez que la médaille du collier et l'enregistrement de la puce indiquent vos coordonnées actuelles, et prenez une photo récente de votre animal.",
+      "fr": "Quelques jours avant : vérifiez que la médaille du collier et l’enregistrement de la puce indiquent vos coordonnées actuelles, et prenez une photo récente de votre animal.",
       "de": "Einige Tage vorher: Prüfe, ob Halsbandmarke und Chip-Registrierung deine aktuellen Kontaktdaten enthalten, und mach ein aktuelles Foto von deinem Tier.",
       "it": "Qualche giorno prima: controlla che la medaglietta del collare e la registrazione del microchip abbiano i tuoi contatti aggiornati, e scatta una foto recente del tuo animale."
      }
@@ -1000,7 +1000,7 @@
       "en-US": "On the 31st: walk and feed your pet earlier, before the noise starts. Always leave fresh water out.",
       "en-GB": "On the 31st: walk and feed your pet earlier, before the noise starts. Always leave fresh water out.",
       "es": "El día 31: adelanta el paseo y la comida, antes de que empiece el ruido. Deja siempre agua fresca.",
-      "fr": "Le 31 : avancez la promenade et le repas, avant que le bruit commence. Laissez toujours de l'eau fraîche.",
+      "fr": "Le 31 : avancez la promenade et le repas, avant que le bruit commence. Laissez toujours de l’eau fraîche.",
       "de": "Am 31.: Erledige Spaziergang und Fütterung früher, bevor der Lärm beginnt. Stell immer frisches Wasser bereit.",
       "it": "Il 31: anticipa la passeggiata e il pasto, prima che inizi il rumore. Lascia sempre acqua fresca."
      }
@@ -1013,7 +1013,7 @@
       "en-US": "During the night: keep your pet indoors, with doors and windows closed. Never leave it tied up or alone outside or on the balcony.",
       "en-GB": "During the night: keep your pet indoors, with doors and windows closed. Never leave it tied up or alone outside or on the balcony.",
       "es": "Durante la noche: mantenlo dentro de casa, con puertas y ventanas cerradas. Nunca lo dejes atado ni solo en el balcón o en el patio.",
-      "fr": "Pendant la nuit : gardez-le à l'intérieur, portes et fenêtres fermées. Ne le laissez jamais attaché ni seul sur le balcon ou dans le jardin.",
+      "fr": "Pendant la nuit : gardez-le à l’intérieur, portes et fenêtres fermées. Ne le laissez jamais attaché ni seul sur le balcon ou dans le jardin.",
       "de": "In der Nacht: Lass dein Tier im Haus, bei geschlossenen Türen und Fenstern. Lass es nie angebunden oder allein auf dem Balkon oder im Garten.",
       "it": "Durante la notte: tienilo in casa, con porte e finestre chiuse. Non lasciarlo mai legato o da solo sul balcone o in giardino."
      }
@@ -1039,7 +1039,7 @@
       "en-US": "Stay close and stay calm: you can comfort your pet if it seeks you out. Don't scold it or force it out of its hiding place, especially if it's a cat.",
       "en-GB": "Stay close and stay calm: you can comfort your pet if it seeks you out. Don't scold it or force it out of its hiding place, especially if it's a cat.",
       "es": "Quédate cerca y mantén la calma: puedes acariciarlo si te busca. No lo castigues ni lo obligues a salir de su escondite, sobre todo si es un gato.",
-      "fr": "Restez près de lui et gardez votre calme : vous pouvez le caresser s'il le cherche. Ne le grondez pas et ne le forcez pas à sortir de sa cachette, surtout s'il s'agit d'un chat.",
+      "fr": "Restez près de lui et gardez votre calme : vous pouvez le caresser s’il le cherche. Ne le grondez pas et ne le forcez pas à sortir de sa cachette, surtout s’il s’agit d’un chat.",
       "de": "Bleib in der Nähe und ruhig: Du darfst dein Tier streicheln, wenn es deine Nähe sucht. Schimpf nicht und hol es nicht aus seinem Versteck, besonders bei Katzen.",
       "it": "Resta vicino e mantieni la calma: puoi accarezzarlo se ti cerca. Non sgridarlo e non costringerlo a uscire dal nascondiglio, soprattutto se è un gatto."
      }
@@ -1051,7 +1051,7 @@
     "en-US": "General advice. If your pet is very afraid of noise, talk to your vet in advance; calming products only on your vet's advice, never human medicines.",
     "en-GB": "General advice. If your pet is very afraid of noise, talk to your vet in advance; calming products only on your vet's advice, never human medicines.",
     "es": "Consejos generales. Si tu animal tiene mucho miedo al ruido, habla con el veterinario con antelación; tranquilizantes solo con su indicación, nunca medicamentos de personas.",
-    "fr": "Conseils généraux. Si votre animal a très peur du bruit, parlez-en à votre vétérinaire à l'avance ; calmants uniquement sur son conseil, jamais de médicaments pour humains.",
+    "fr": "Conseils généraux. Si votre animal a très peur du bruit, parlez-en à votre vétérinaire à l’avance ; calmants uniquement sur son conseil, jamais de médicaments pour humains.",
     "de": "Allgemeine Tipps. Wenn dein Tier große Angst vor Lärm hat, sprich rechtzeitig mit deiner Tierarztpraxis; Beruhigungsmittel nur nach tierärztlichem Rat, niemals Medikamente für Menschen.",
     "it": "Consigli generali. Se il tuo animale ha molta paura dei rumori, parlane per tempo con il veterinario; calmanti solo su sua indicazione, mai farmaci per persone."
    },
@@ -1095,7 +1095,7 @@
  ],
  "guia": {
   "app": [
-   "0.8.7"
+   "0.8.8"
   ],
   "seccoes": [
    {
@@ -1836,7 +1836,7 @@
          "en-US": "Recorded by mistake? Tap “Delete the entry”.",
          "en-GB": "Recorded by mistake? Tap “Delete the entry”.",
          "es": "¿Lo registraste por error? Toca «Borrar el registro».",
-         "fr": "Enregistré par erreur ? Touchez « Supprimer l'enregistrement ».",
+         "fr": "Enregistré par erreur ? Touchez « Supprimer l’enregistrement ».",
          "de": "Aus Versehen eingetragen? Tippe auf „Eintrag löschen“.",
          "it": "Registrato per errore? Tocca «Elimina la registrazione»."
         }
@@ -1934,7 +1934,7 @@
          "en-US": "Bought more? Tap “＋ I added doses” and enter how many you added.",
          "en-GB": "Bought more? Tap “＋ I added doses” and enter how many you added.",
          "es": "¿Has comprado más? Toca «＋ He añadido dosis» y escribe cuántas has añadido.",
-         "fr": "Vous en avez racheté ? Touchez « ＋ J'ai ajouté des doses » et indiquez combien vous en avez ajouté.",
+         "fr": "Vous en avez racheté ? Touchez « ＋ J’ai ajouté des doses » et indiquez combien vous en avez ajouté.",
          "de": "Mehr gekauft? Tippe auf „＋ Dosen hinzugefügt“ und gib ein, wie viele dazugekommen sind.",
          "it": "Ne hai comprate altre? Tocca «＋ Ho aggiunto dosi» e scrivi quante ne hai aggiunte."
         }
@@ -2373,7 +2373,7 @@
          "en-US": "Opened another bag? Tap “I opened a new bag”.",
          "en-GB": "Opened another bag? Tap “I opened a new bag”.",
          "es": "¿Has abierto otro saco? Toca «He abierto un saco nuevo».",
-         "fr": "Vous avez ouvert un autre sac ? Touchez « J'ai ouvert un nouveau sac ».",
+         "fr": "Vous avez ouvert un autre sac ? Touchez « J’ai ouvert un nouveau sac ».",
          "de": "Einen neuen Sack geöffnet? Tippe auf „Neuen Sack geöffnet“.",
          "it": "Hai aperto un altro sacco? Tocca «Ho aperto un sacco nuovo»."
         }
