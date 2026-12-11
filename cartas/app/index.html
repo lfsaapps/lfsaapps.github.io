@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sueca &amp; Bisca</title>
+<meta name="robots" content="noindex">
+<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f6efdc;color:#2b2418;text-align:center}main{max-width:420px;margin:0 auto;padding:40px 16px}h1{font-size:26px}a{display:block;margin:12px 0;padding:14px;border-radius:14px;background:#2b2418;color:#fff;text-decoration:none;font-weight:700}p{color:#6b5d45}</style>
+</head>
+<body>
+<main>
+  <h1>Sueca &amp; Bisca</h1>
+  <p id="aviso">Grátis para Android e iPhone.</p>
+  <a id="google" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas">Google Play (Android)</a>
+  <a id="apple" href="https://apps.apple.com/app/id6829889489">App Store (iPhone)</a>
+</main>
+<script>
+// Ligação única das publicações: Android vai para a Google Play, iPhone para a App Store; no computador mostra os 2 botões.
+// ?c=<canal> segue para as lojas para saber de onde vêm as instalações (Google Play: referrer UTM; App Store: ct).
+(function () {
+  var c = (new URLSearchParams(location.search).get("c") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 40);
+  var g = document.getElementById("google"), a = document.getElementById("apple");
+  if (c) {
+    g.href += "&referrer=" + encodeURIComponent("utm_source=" + c + "&utm_medium=social&utm_campaign=pagina");
+    a.href += "?ct=" + encodeURIComponent(c);
+  }
+  var ua = navigator.userAgent || "";
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  if (android || ios) {
+    document.getElementById("aviso").textContent = "A abrir a loja…";
+    setTimeout(function () { location.replace((android ? g : a).href); }, 300);
+  }
+})();
+</script>
+</body>
+</html>
