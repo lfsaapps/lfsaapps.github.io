@@ -796,10 +796,12 @@
     if (l !== "pt") { if (tem(app, l)) return "img/" + (PASTA[l] || l) + "/" + nome + ".webp"; if (l !== "br" && tem(app, "en")) return "img/en/" + nome + ".webp"; }
     return "img/" + nome + ".webp";
   }
+  // Página de apresentação da PetCare: uma versão por língua (en = EUA; o site não separa en-GB).
+  var APRES = { pt: ["petcare/apresentacao/", "Conhecer a PetCare em detalhe →"], br: ["petcare/apresentacao/pt-br/", "Conhecer o PetCare em detalhe →"], en: ["petcare/apresentacao/en/", "Discover PetCare in detail →"], es: ["petcare/apresentacao/es/", "Conocer PetCare en detalle →"], fr: ["petcare/apresentacao/fr/", "Découvrir PetCare en détail →"], de: ["petcare/apresentacao/de/", "PetCare im Detail kennenlernen →"], it: ["petcare/apresentacao/it/", "Scopri PetCare nel dettaglio →"] };
   function pôr(l) {
     var br = l === "br", pt = l === "pt" || br;
     html.lang = HTMLLANG[l]; document.title = TITULOS[l];
-    var ap = document.querySelector("a[data-apres]"); if (ap) { ap.hidden = l !== "pt"; var vp = ap.previousElementSibling; if (vp) vp.dataset.escondida = l === "pt" ? "1" : ""; if (l === "pt") vp.hidden = true; else if (window.__movel === false) vp.hidden = false; }
+    var ap = document.querySelector("a[data-apres]"); if (ap) { var A = APRES[l] || APRES.en; var gb = l === "en" && (navigator.languages || [navigator.language]).some(function (x) { return /^en[-_](gb|ie)\b/i.test(x || ""); }); ap.href = gb ? "petcare/apresentacao/en-gb/" : A[0]; ap.textContent = A[1]; ap.hidden = false; var vp = ap.previousElementSibling; if (vp) { vp.dataset.escondida = "1"; vp.hidden = true; } }
     document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (br ? "pt" : l) ? "true" : "false"); });
     document.querySelectorAll("[data-i]").forEach(function (e) {
       var k = e.dataset.k; e.textContent = pt ? ((br && T.br[k]) || k) : ((T[l] && T[l][k]) || T.en[k] || k);

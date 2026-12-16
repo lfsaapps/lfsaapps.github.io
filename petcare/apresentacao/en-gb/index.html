@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetCare: dog and cat vaccines and health on your phone</title>
+<link rel="canonical" href="https://lfsaapps.github.io/petcare/apresentacao/en-gb/">
+<link rel="alternate" hreflang="pt-PT" href="https://lfsaapps.github.io/petcare/apresentacao/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfsaapps.github.io/petcare/apresentacao/pt-br/">
+<link rel="alternate" hreflang="en-US" href="https://lfsaapps.github.io/petcare/apresentacao/en/">
+<link rel="alternate" hreflang="en-GB" href="https://lfsaapps.github.io/petcare/apresentacao/en-gb/">
+<link rel="alternate" hreflang="es" href="https://lfsaapps.github.io/petcare/apresentacao/es/">
+<link rel="alternate" hreflang="fr" href="https://lfsaapps.github.io/petcare/apresentacao/fr/">
+<link rel="alternate" hreflang="de" href="https://lfsaapps.github.io/petcare/apresentacao/de/">
+<link rel="alternate" hreflang="it" href="https://lfsaapps.github.io/petcare/apresentacao/it/">
+<link rel="alternate" hreflang="x-default" href="https://lfsaapps.github.io/petcare/apresentacao/en/">
+<meta name="description" content="PetCare: vaccinations, worming, flea and tick treatments, medication, weight, vet visits and a “Lost pet” poster on your phone. Free for Android and iPhone, with optional Premium.">
+<meta property="og:title" content="PetCare: your pet’s health, organised on your phone">
+<meta property="og:description" content="Vaccines and medication with reminders on the right day, weight, a record for your vet and a “Lost pet” poster. Free, with optional Premium.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lfsaapps.github.io/petcare/apresentacao/en-gb/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="PetCare">
+<meta property="og:image" content="https://lfsaapps.github.io/petcare/apresentacao/en-gb/img/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PetCare: your pet’s health, organised on your phone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ec">
+<link rel="icon" href="../img/icone.webp">
+<style>
+  :root {
+    --tinta: #172033; --mudo: #5a6578; --fundo: #f6f3ec; --cartao: #ffffff; --linha: #e7e1d3;
+    --noite: #131c33; --ouro: #ffc233; --raio: 24px;
+    --sombra: 0 1px 2px rgba(23,32,51,.06), 0 12px 32px rgba(23,32,51,.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fundo); line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  ul { list-style: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #2b64f0; outline-offset: 2px; }
+  .saltar { position: absolute; left: -9999px; top: 8px; z-index: 50; background: #fff; padding: 8px 14px; border-radius: 10px; }
+  .saltar:focus { left: 12px; }
+  .tambem { margin-top: 36px; }
+  .tambem h3 { font-size: 22px; margin-bottom: 14px; }
+  .tambem ul { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .tambem li { display: flex; gap: 12px; background: var(--cartao); border: 1px solid var(--linha); border-radius: 18px; padding: 14px 16px; }
+  .tambem li > span { font-size: 24px; line-height: 1.2; }
+  .tambem li p { color: var(--mudo); font-size: 15px; margin-top: 2px; }
+  @media (min-width: 720px) { .desliza { display: none; } }
+  @media (max-width: 719px) { .passo img { width: 52%; max-height: 260px; object-fit: cover; object-position: top; margin-left: auto; margin-right: auto; } }
+  .faixa { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+  /* cabeçalho */
+  .topo { position: sticky; top: 0; z-index: 20; background: rgba(246,243,236,.9); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--linha); }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 20px; font-weight: 900; letter-spacing: -.02em; }
+  .marca img { width: 34px; height: 34px; border-radius: 22%; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .marca small { font-weight: 500; color: var(--mudo); font-size: 14px; }
+  .menu { display: flex; align-items: center; gap: 4px; }
+  .menu a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 8px 12px; border-radius: 999px; }
+  .menu a:hover { background: rgba(23,32,51,.07); }
+  .menu a.cta { background: var(--tinta); color: #fff; }
+
+  /* herói */
+  .heroi { padding: 40px 0 44px; background:
+      radial-gradient(900px 380px at 85% -10%, rgba(255,194,51,.4), transparent 60%),
+      radial-gradient(700px 360px at 0% 10%, rgba(43,100,240,.12), transparent 60%); }
+  .heroi .faixa { display: grid; gap: 30px; align-items: center; }
+  .etiqueta { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7a5a00; background: #fff1c9; border-radius: 999px; padding: 5px 12px; }
+  h1 { font-size: clamp(34px, 8.6vw, 58px); line-height: 1.05; letter-spacing: -.035em; font-weight: 900; margin-top: 14px; }
+  .sub { font-size: clamp(17px, 4.2vw, 20px); color: var(--mudo); margin-top: 16px; max-width: 52ch; }
+  .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  a.loja { display: inline-block; text-decoration: none; background: var(--tinta); color: #fff; border-radius: 14px; padding: 11px 22px; font-weight: 800; font-size: 17px; min-width: 168px; text-align: center; line-height: 1.25; }
+  a.loja small { display: block; font-weight: 600; font-size: 12px; opacity: .8; }
+  a.loja:hover { filter: brightness(1.15); }
+  .gratis { margin-top: 12px; font-weight: 800; font-size: 15px; }
+  .gratis span { color: var(--mudo); font-weight: 600; }
+  .telemovel { justify-self: center; width: min(78%, 300px); }
+  .telemovel img { border-radius: 26px; box-shadow: 0 22px 50px rgba(23,32,51,.28); }
+
+  /* secções */
+  section { padding: 52px 0; }
+  .cab { margin-bottom: 28px; max-width: 62ch; }
+  h2 { font-size: clamp(27px, 6vw, 38px); line-height: 1.1; letter-spacing: -.03em; font-weight: 900; }
+  .cab p { color: var(--mudo); margin-top: 10px; font-size: 17px; }
+
+  /* cartões de funções */
+  .funcoes { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  .funcao { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: 20px; box-shadow: var(--sombra); padding: 20px 20px 22px; display: flex; gap: 16px; align-items: flex-start; }
+  .ico { flex: none; width: 48px; height: 48px; border-radius: 15px; background: #fff1c9; display: grid; place-items: center; font-size: 25px; line-height: 1; }
+  .funcao h3 { font-size: 18px; line-height: 1.25; letter-spacing: -.01em; }
+  .funcao p { color: var(--mudo); font-size: 15px; margin-top: 4px; }
+  .selo { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #7a5a00; background: #ffe69a; border-radius: 999px; padding: 2px 8px; vertical-align: 2px; margin-left: 4px; }
+  .e-mais { margin-top: 22px; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+
+  /* galeria */
+  .galeria { margin-top: 38px; }
+  .galeria h3 { font-size: 20px; letter-spacing: -.02em; margin-bottom: 14px; }
+  .tira { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; -webkit-overflow-scrolling: touch; }
+  .tira figure { flex: none; width: 210px; scroll-snap-align: start; }
+  .tira img { border-radius: 18px; box-shadow: var(--sombra); }
+  .tira figcaption { font-size: 13.5px; font-weight: 700; color: var(--mudo); margin-top: 8px; text-align: center; }
+
+  /* passos */
+  .passos { display: grid; gap: 22px; grid-template-columns: 1fr; counter-reset: p; }
+  .passo { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: var(--raio); box-shadow: var(--sombra); padding: 24px 22px 0; overflow: hidden; display: flex; flex-direction: column; }
+  .passo .num { width: 38px; height: 38px; border-radius: 50%; background: var(--ouro); display: grid; place-items: center; font-weight: 900; font-size: 18px; }
+  .passo h3 { font-size: 21px; letter-spacing: -.02em; margin-top: 12px; }
+  .passo p { color: var(--mudo); margin-top: 6px; font-size: 15.5px; }
+  .passo img { width: 70%; max-width: 230px; margin: 20px auto 0; border-radius: 16px 16px 0 0; box-shadow: 0 -4px 24px rgba(23,32,51,.12); }
+
+  /* confiança */
+  .noite { background: var(--noite); color: #eef1f8; border-radius: 32px; margin: 0 12px; }
+  .noite .faixa { display: grid; gap: 30px; align-items: center; }
+  .noite h2 { color: #fff; }
+  .noite .cab p { color: #aab4cb; }
+  .confianca { display: grid; gap: 14px; margin-top: 4px; }
+  .confianca li { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.13); border-radius: 18px; padding: 16px 18px; }
+  .confianca b { display: block; font-size: 17px; color: var(--ouro); }
+  .confianca span { color: #d3daea; font-size: 15px; }
+  .noite .telemovel { width: min(70%, 250px); }
+  .noite .telemovel img { box-shadow: 0 22px 50px rgba(0,0,0,.45); }
+
+  /* história */
+  .historia { background: var(--cartao); border-radius: var(--raio); box-shadow: var(--sombra); padding: 28px 24px; max-width: 760px; border: 1px solid rgba(23,32,51,.05); }
+  .historia h2 { font-size: clamp(24px, 5.4vw, 32px); }
+  .historia p { margin-top: 14px; font-size: 17px; }
+  .retrato { margin-top: 18px; max-width: 320px; }
+  .retrato img { border-radius: 18px; }
+  .retrato figcaption { margin-top: 6px; font-size: 13px; color: var(--mudo); }
+  @media (min-width: 720px) { .historia { display: grid; grid-template-columns: 1fr 260px; column-gap: 28px; grid-template-rows: auto 1fr; } .historia p { align-self: start; } .historia h2, .historia p { grid-column: 1; } .retrato { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; } }
+  .provisorio { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 800; color: #8a2b00; background: #ffe3d3; border: 1px dashed #d9763f; border-radius: 10px; padding: 6px 10px; }
+
+  /* imprensa */
+  .imprensa-lista { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .imprensa-lista li { background: var(--cartao); border: 1px solid var(--linha); border-radius: 999px; padding: 9px 18px; font-weight: 800; }
+  .imprensa-lista small { font-weight: 600; color: var(--mudo); }
+  .mais-imp { margin-top: 18px; }
+  .mais-imp a { font-weight: 800; }
+
+  /* perguntas */
+  .perguntas { display: grid; gap: 10px; max-width: 820px; }
+  details { background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px; }
+  summary { cursor: pointer; list-style: none; padding: 16px 48px 16px 18px; font-weight: 800; font-size: 16.5px; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 500; color: var(--mudo); }
+  details[open] summary::after { content: "–"; }
+  details p { padding: 0 18px 18px; color: #2c374b; font-size: 15.5px; }
+
+  /* chamada final */
+  .final { text-align: center; padding: 56px 0 64px; }
+  .final .lojas { justify-content: center; }
+  .final p.n { color: var(--mudo); margin-top: 14px; font-size: 14.5px; }
+
+  /* rodapé */
+  footer { background: var(--tinta); color: #d7dceb; padding: 30px 0 36px; font-size: 14.5px; }
+  footer .faixa { display: grid; gap: 14px; }
+  footer a { color: #fff; font-weight: 700; }
+  .redes { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .aviso-vet { opacity: .85; }
+
+  @media (min-width: 720px) {
+    .funcoes { grid-template-columns: 1fr 1fr; }
+    .passos { grid-template-columns: repeat(3, 1fr); }
+    .tira { padding: 4px 0 18px; margin: 0; overflow: visible; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .tira figure { width: auto; }
+  }
+  @media (min-width: 960px) {
+    .heroi { padding: 64px 0 72px; }
+    .heroi .faixa { grid-template-columns: 1.1fr .9fr; gap: 56px; }
+    .funcoes { grid-template-columns: repeat(4, 1fr); }
+    .funcao { flex-direction: column; gap: 14px; }
+    .noite { margin: 0 auto; max-width: 1136px; }
+    .noite .faixa { grid-template-columns: 1.15fr .85fr; gap: 48px; }
+    .noite { padding: 20px 0; }
+  }
+  @media (max-width: 560px) { .menu a:not(.cta) { display: none; } .marca small { display: none; } }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PetCare","operatingSystem":"Android, iOS","applicationCategory":"LifestyleApplication","inLanguage":"en-GB","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"installUrl":["https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare","https://apps.apple.com/app/id6829416820?ct=site"],"author":{"@type":"Organization","name":"LFSA Apps","url":"https://lfsaapps.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does PetCare replace the vet?","acceptedAnswer":{"@type":"Answer","text":"No. PetCare is a personal record with reminders. It doesn’t diagnose or give treatment advice: always confirm vaccines, doses and products with your vet."}},{"@type":"Question","name":"Where is my data stored?","acceptedAnswer":{"@type":"Answer","text":"Your pet’s records stay on your phone, encrypted, and PetCare has no accounts. They only leave your phone when you decide, for example when you save a backup or share a record."}},{"@type":"Question","name":"Do I need to create an account?","acceptedAnswer":{"@type":"Answer","text":"No. It doesn’t ask for an email, sign-up or password to get started."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Vaccines, reminders and the “Lost pet” poster are always free. The free version has ads. If you like, you can subscribe to the optional PetCare Premium, which removes the ads and adds unlimited PDF records, an expense report and a pet-sitter sheet. Premium also includes an emergency QR code for the collar."}},{"@type":"Question","name":"Does it work on iPhone and Android?","acceptedAnswer":{"@type":"Answer","text":"Yes, on both. On Android, reminders ring with an alarm sound and there is a home-screen widget; on iPhone they arrive as regular notifications."}},{"@type":"Question","name":"How much does Premium cost?","acceptedAnswer":{"@type":"Answer","text":"The price is shown in the store before you subscribe, and you can cancel whenever you like. Vaccines, reminders and the “Lost pet” poster stay free."}},{"@type":"Question","name":"Which animals can I add?","acceptedAnswer":{"@type":"Answer","text":"Dogs, cats and 20+ other animals, such as rabbits, hamsters, birds, reptiles and fish. You can have several pets in the same app."}},{"@type":"Question","name":"How do I send the record to my vet?","acceptedAnswer":{"@type":"Answer","text":"The app generates the PDF record with vaccines, treatments and weight. Then you share it like any other file, for example by email or WhatsApp, or show it at the appointment."}},{"@type":"Question","name":"What if I change phones?","acceptedAnswer":{"@type":"Answer","text":"Save a password-protected backup, install PetCare on the new phone and restore the backup. Keep the password safe: without it the backup can’t be opened."}},{"@type":"Question","name":"Which languages is PetCare available in?","acceptedAnswer":{"@type":"Answer","text":"Portuguese (Portugal and Brazil), English (US and UK), Spanish, French, German and Italian, with each country’s dates and units."}}]}</script>
+</head>
+<body>
+
+<header class="topo">
+  <div class="faixa barra">
+    <a class="marca" href="#topo"><img src="../img/icone.webp" alt="" width="34" height="34">PetCare <small>by LFSA Apps</small></a>
+    <nav class="menu" aria-label="Sections">
+      <a href="#funcoes">Features</a>
+      <a href="#passos">How it works</a>
+      <a href="#perguntas">FAQ</a>
+      <a class="cta" href="#instalar">Install</a>
+    </nav>
+  </div>
+</header>
+
+<a class="saltar" href="#funcoes">Skip to content</a>
+<main id="topo">
+
+<!-- 1. Topo -->
+<div class="heroi">
+  <div class="faixa">
+    <div>
+      <span class="etiqueta">For dogs, cats and other pets</span>
+      <h1>Your pet’s health, organised on your phone</h1>
+      <p class="sub">Vaccinations, worming and medication with a reminder on the right day, weight, vet visits and a “Lost pet” poster ready to share. All in one place, for anyone who looks after them every day.</p>
+      <div class="lojas" id="instalar">
+        <a class="loja" aria-label="Install PetCare on Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare&amp;hl=en-GB&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao-en-gb">Google Play<small>Android</small></a>
+        <a class="loja" aria-label="Install PetCare on the App Store (iPhone)" href="https://apps.apple.com/app/id6829416820?ct=site">App Store<small>iPhone</small></a>
+      </div>
+      <p class="gratis">Free, with optional Premium <span>· the free version has ads</span></p>
+    </div>
+    <div class="telemovel">
+      <img src="img/alarme.webp" width="560" height="996" alt="Phone lock screen with the notification “Now: Bravecto for Lucky” and the “Done” button (Android)" fetchpriority="high">
+    </div>
+  </div>
+</div>
+
+<!-- 2. O que faz -->
+<section id="funcoes">
+  <div class="faixa">
+    <div class="cab">
+      <h2>What PetCare does for you</h2>
+      <p>Less paperwork, fewer forgotten doses. The essentials are always at hand.</p>
+    </div>
+    <ul class="funcoes">
+      <li class="funcao"><div class="ico" aria-hidden="true">💉</div><div><h3>Vaccines and worming</h3><p>A reminder on the right day, even with the app closed (on Android, with an alarm sound). If a dose is overdue, it reminds you again.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">💊</div><div><h3>Medication with set times</h3><p>Pick the times and, once you give the dose, tap “Given”. The next one is scheduled right away.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">⚖️</div><div><h3>Weight and chart</h3><p>Log your pet’s weight from time to time and see the trend on a simple chart.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🩺</div><div><h3>Vet visits, your vet and expenses</h3><p>A schedule for vet visits and grooming, your vet’s number one tap away and a log of what you spend. <span class="selo">Premium</span> full expense report.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">📄</div><div><h3>PDF record for your vet</h3><p>Vaccines, treatments and weight in a record ready to bring to the appointment or send. <span class="selo">Premium</span> unlimited records.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🏡</div><div><h3>Pet-sitter sheet <span class="selo">Premium</span></h3><p>Going on holiday? A sheet with feeding, medication, times and contacts for whoever looks after your pet.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🔎</div><div><h3>“Lost pet” poster</h3><p>Photo, markings and contact on a poster ready to share, free.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🐾</div><div><h3>Several pets</h3><p>Dogs, cats and 20+ other kinds of pet, each with its own profile and dates.</p></div></li>
+      <!-- SALA 0.9: cartão -->
+    </ul>
+    <div class="tambem"><h3>Also included</h3><ul><li><span aria-hidden="true">🥣</span><div><b>The right amount of food</b><p>The app estimates how many grams to feed per day, based on weight, age, size and activity, and alerts you when the bag is running low.</p></div></li><li><span aria-hidden="true">📓</span><div><b>Health journal</b><p>Limping, a sore, not eating? Log what you see, with photos, and show your vet how it developed.</p></div></li><li><span aria-hidden="true">📦</span><div><b>Doses at home</b><p>Tell the app how many spot-ons or tablets you have at home and it warns you before they run out.</p></div></li><li><span aria-hidden="true">🚑</span><div><b>Emergency vet and services nearby</b><p>One tap calls your vet or opens the map with emergency vets, groomers and boarding near you.</p></div></li><li><span aria-hidden="true">📎</span><div><b>Documents and photos</b><p>Vaccination record, lab results and prescriptions kept with your pet, in PDF too.</p></div></li><li><span aria-hidden="true">🗓️</span><div><b>Suggested vaccine plan</b><p>For dogs and cats, a vaccine plan to go over with your vet and add to the schedule.</p></div></li><li><span aria-hidden="true">🛁</span><div><b>Vet visits and grooming</b><p>All in the schedule, with a reminder, for every pet.</p></div></li><li><span aria-hidden="true">⚖️</span><div><b>Ideal weight</b><p>Save the ideal weight your vet recommends and see right away how far the current weight is from it.</p></div></li><li><span aria-hidden="true">📱</span><div><b>Home-screen widget</b><p>On Android, upcoming treatments at a glance without opening the app.</p></div></li></ul></div>
+
+    <div class="galeria">
+      <h3>Take a look inside<span class="desliza"> (swipe →)</span></h3>
+      <div class="tira">
+        <figure><img src="img/cartaz.webp" width="560" height="996" loading="lazy" decoding="async" alt="“Lost dog” poster generated by the app"><figcaption>“Lost pet” poster</figcaption></figure>
+        <figure><img src="img/pdf.webp" width="560" height="996" loading="lazy" decoding="async" alt="PDF health record for the vet"><figcaption>Record for your vet</figcaption></figure>
+        <figure><img src="img/plano.webp" width="560" height="996" loading="lazy" decoding="async" alt="Suggested vaccine plan for the pet"><figcaption>Suggested vaccine plan</figcaption></figure>
+        <figure><img src="img/despesas.webp" width="560" height="996" loading="lazy" decoding="async" alt="Yearly expense report, by category"><figcaption>Expenses (Premium report)</figcaption></figure>
+        <figure><img src="img/cuidador.webp" width="560" height="996" loading="lazy" decoding="async" alt="Pet-sitter sheet"><figcaption>Pet-sitter sheet (Premium)</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Como funciona -->
+<section id="passos" style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab">
+      <h2>How it works, in 3 steps</h2>
+      <p>Everything is ready in a few minutes.</p>
+    </div>
+    <div class="passos">
+      <div class="passo">
+        <div class="num">1</div>
+        <h3>Install the app</h3>
+        <p>On Google Play or the App Store. It opens right away, no account or sign-up.</p>
+        <img src="img/lista.webp" width="560" height="996" loading="lazy" decoding="async" alt="Pet list in PetCare">
+      </div>
+      <div class="passo">
+        <div class="num">2</div>
+        <h3>Add your pet</h3>
+        <p>Start with a name and species. Breed, birth date, photo and microchip can be added whenever you like.</p>
+        <img src="img/perfil.webp" width="560" height="996" loading="lazy" decoding="async" alt="A pet’s profile in PetCare">
+      </div>
+      <div class="passo">
+        <div class="num">3</div>
+        <h3>Get the reminders</h3>
+        <p>Add vaccines and treatments and the app alerts you on the right day. Gave the dose? One tap on “Given”.</p>
+        <img src="img/doses.webp" width="560" height="996" loading="lazy" decoding="async" alt="Upcoming treatments with the “Given” button">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SALA 0.9: bloco próprio -->
+<!-- 4. Porque é diferente / confiança -->
+<section style="padding:0 0 52px">
+  <div class="noite" style="padding:48px 0">
+    <div class="faixa">
+      <div>
+        <div class="cab">
+          <h2>Why it’s different</h2>
+          <p>Built to be simple and to respect your privacy.</p>
+        </div>
+        <ul class="confianca">
+          <li><b>No account or password</b><span>No email, no sign-up. Install and go.</span></li>
+          <li><b>Your pet’s records stay on your phone, encrypted</b><span>They only leave it when you decide: a backup, a record you share.</span></li>
+          <li><b>Password-protected backup</b><span>Save a backup with a password and switch phones without losing anything.</span></li>
+          <li><b>Doesn’t replace your vet</b><span>PetCare organises records and reminders. Always confirm vaccines, doses and products with your vet.</span></li>
+        </ul>
+      </div>
+      <div class="telemovel">
+        <img src="img/dados.webp" width="560" height="996" loading="lazy" decoding="async" alt="Password-protected backup screen">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. A história -->
+<section style="padding-top:8px">
+  <div class="faixa">
+    <div class="historia">
+      <h2>Why PetCare was born</h2>
+      <p>I’m Luís, and PetCare was born because of Lucky, my Pinscher. I wanted his vaccines and medication in order, in one place. I built the app for the two of us; today it’s in the stores to help your pet too.</p>
+      <figure class="retrato"><img src="../img/luis-lucky.webp" width="480" height="640" loading="lazy" decoding="async" alt="Luís and Lucky, black-and-white portrait"><figcaption>Luís and Lucky · portrait created with AI</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Na imprensa -->
+<section style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab" style="margin-bottom:16px">
+      <h2>In the press</h2>
+      <p>They’ve written about PetCare:</p>
+    </div>
+    <ul class="imprensa-lista">
+      <li><a href="https://pit.nit.pt/animais/sabe-a-data-da-proxima-vacina-do-seu-animal-esta-app-vai-ajuda-lo" target="_blank" rel="noopener">Pets in Town <small>(Portugal)</small></a></li>
+      <li><a href="https://www.jornalpetmania.com/guias/comportamento-e-bem-estar/tecnologia-na-prote%C3%A7%C3%A3o-animal-aplicativos-e-mapas-colaborativos-podem-ajudar-pets-desaparecidos-a-voltar-para-casa" target="_blank" rel="noopener">Pet Mania <small>(Brazil)</small></a></li>
+    </ul>
+    <p class="mais-imp">Images and a contact for journalists in the LFSA Apps <a href="../../../#imprensa">press section</a>.</p>
+  </div>
+</section>
+
+<!-- 7. Perguntas frequentes -->
+<section id="perguntas" style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab">
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="perguntas">
+      <details><summary>Does PetCare replace the vet?</summary><p>No. PetCare is a personal record with reminders. It doesn’t diagnose or give treatment advice: always confirm vaccines, doses and products with your vet.</p></details>
+      <details><summary>Where is my data stored?</summary><p>Your pet’s records stay on your phone, encrypted, and PetCare has no accounts. They only leave your phone when you decide, for example when you save a backup or share a record.</p></details>
+      <details><summary>Do I need to create an account?</summary><p>No. It doesn’t ask for an email, sign-up or password to get started.</p></details>
+      <details><summary>Is it free?</summary><p>Yes. Vaccines, reminders and the “Lost pet” poster are always free. The free version has ads. If you like, you can subscribe to the optional PetCare Premium, which removes the ads and adds unlimited PDF records, an expense report and a pet-sitter sheet. Premium also includes an emergency QR code for the collar.</p></details>
+      <details><summary>Does it work on iPhone and Android?</summary><p>Yes, on both. On Android, reminders ring with an alarm sound and there is a home-screen widget; on iPhone they arrive as regular notifications.</p></details>
+      <details><summary>How much does Premium cost?</summary><p>The price is shown in the store before you subscribe, and you can cancel whenever you like. Vaccines, reminders and the “Lost pet” poster stay free.</p></details>
+      <!-- SALA 0.9: pergunta -->
+      <details><summary>Which animals can I add?</summary><p>Dogs, cats and 20+ other animals, such as rabbits, hamsters, birds, reptiles and fish. You can have several pets in the same app.</p></details>
+      <details><summary>How do I send the record to my vet?</summary><p>The app generates the PDF record with vaccines, treatments and weight. Then you share it like any other file, for example by email or WhatsApp, or show it at the appointment.</p></details>
+      <details><summary>What if I change phones?</summary><p>Save a password-protected backup, install PetCare on the new phone and restore the backup. Keep the password safe: without it the backup can’t be opened.</p></details>
+      <details><summary>Which languages is PetCare available in?</summary><p>Portuguese (Portugal and Brazil), English (US and UK), Spanish, French, German and Italian, with each country’s dates and units.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- chamada final -->
+<div class="final">
+  <div class="faixa">
+    <h2>Start today: it’s free to install</h2>
+    <div class="lojas">
+      <a class="loja" aria-label="Install PetCare on Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare&amp;hl=en-GB&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao-en-gb">Google Play<small>Android</small></a>
+      <a class="loja" aria-label="Install PetCare on the App Store (iPhone)" href="https://apps.apple.com/app/id6829416820?ct=site">App Store<small>iPhone</small></a>
+    </div>
+    <p class="n">Suggestions and criticism are welcome: <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p>
+  </div>
+</div>
+
+</main>
+
+<!-- 8. Rodapé -->
+<footer>
+  <div class="faixa">
+    <div class="redes">
+      <span>Follow PetCare:</span>
+      <a href="https://www.instagram.com/petcare.lfsa">Instagram</a>
+      <a href="https://www.facebook.com/petcare.lfsa">Facebook</a>
+      <a href="https://www.tiktok.com/@petcare.lfsa">TikTok</a>
+    </div>
+    <p>Developer: Luís Almeida (LFSA Apps) · <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p>
+    <p><a href="../../">PetCare privacy policy</a> · <a href="../../../">LFSA Apps</a></p>
+    <p class="aviso-vet">PetCare does not replace your veterinarian. © 2026 LFSA Apps</p>
+  </div>
+</footer>
+
+</body>
+</html>
