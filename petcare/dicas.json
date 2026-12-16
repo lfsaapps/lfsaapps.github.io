@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-16",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -4835,7 +4835,7 @@
  ],
  "guia": {
   "app": [
-   "0.8.9"
+   "0.9.0"
   ],
   "seccoes": [
    {
@@ -4877,75 +4877,74 @@
       "r": [
        {
         "texto": {
-         "pt-PT": "«📦 Doses em casa»: diga quantas pipetas, comprimidos ou coleiras tem em casa. Cada dose dada desconta e a app avisa quando acabarem.",
-         "pt-BR": "«📦 Doses em casa»: informe quantas pipetas, comprimidos ou coleiras você tem em casa. Cada dose aplicada é descontada e o app avisa quando acabarem.",
-         "en-US": "“📦 Doses at home”: enter how many spot-on pipettes, pills or collars you have at home. Each dose given is subtracted, and the app lets you know when they run out.",
-         "en-GB": "“📦 Doses at home”: enter how many spot-on pipettes, pills or collars you have at home. Each dose given is subtracted, and the app lets you know when they run out.",
-         "es": "«📦 Dosis en casa»: indica cuántas pipetas, pastillas o collares tienes en casa. Cada dosis dada se descuenta y la app te avisa cuando se acaben.",
-         "fr": "« 📦 Doses à la maison » : indiquez combien de pipettes, comprimés ou colliers vous avez à la maison. Chaque dose donnée est décomptée et l’app vous prévient quand il n’y en a plus.",
-         "de": "„📦 Dosen zu Hause“: Gib an, wie viele Pipetten, Tabletten oder Halsbänder du zu Hause hast. Jede gegebene Dosis wird abgezogen, und die App sagt Bescheid, wenn sie aufgebraucht sind.",
-         "it": "«📦 Dosi in casa»: indica quante pipette, compresse o collari hai in casa. Ogni dose data viene scalata e l'app ti avvisa quando finiscono."
+         "pt-PT": "«Como correu o dia?», no «Diário de saúde»: um toque por dia numa cara. Em «Ver como tem andado» vê o gráfico.",
+         "pt-BR": "«Como foi o dia?», no «Diário de saúde»: um toque por dia em uma carinha. Em «Ver como tem andado» você vê o gráfico.",
+         "en-US": "“How was their day?”, in the “Health journal”: one tap a day on a face. In “See how things have been” you see the chart.",
+         "en-GB": "“How was their day?”, in the “Health journal”: one tap a day on a face. In “See how things have been” you see the chart.",
+         "es": "«¿Qué tal ha ido el día?», en el «Diario de salud»: un toque al día en una carita. En «Ver cómo ha estado» ves el gráfico.",
+         "fr": "« Comment s’est passée la journée ? », dans le « Journal de santé » : un toucher par jour sur un visage. Dans « Voir l’évolution », vous voyez le graphique.",
+         "de": "„Wie war der Tag?“ im „Gesundheitstagebuch“: einmal am Tag auf ein Gesicht tippen. Unter „Verlauf ansehen“ siehst du die Grafik.",
+         "it": "«Com’è andata la giornata?», nel «Diario della salute»: un tocco al giorno su una faccina. In «Vedi come è andata» vedi il grafico."
         }
        },
        {
         "texto": {
-         "pt-PT": "«📔 Diário de saúde», no separador «Saúde»: aponte uma otite, uma cirurgia ou uma alergia, com notas e fotos por data.",
-         "pt-BR": "«📔 Diário de saúde», na aba «Saúde»: anote uma otite, uma cirurgia ou uma alergia, com anotações e fotos por data.",
-         "en-US": "“📔 Health journal”, in the “Health” tab: note an ear infection, a surgery or an allergy, with notes and photos by date.",
-         "en-GB": "“📔 Health journal”, in the “Health” tab: note an ear infection, a surgery or an allergy, with notes and photos by date.",
-         "es": "«📔 Diario de salud», en la pestaña «Salud»: apunta una otitis, una cirugía o una alergia, con notas y fotos por fecha.",
-         "fr": "« 📔 Journal de santé », dans l’onglet « Santé » : notez une otite, une opération ou une allergie, avec des notes et des photos par date.",
-         "de": "„📔 Gesundheitstagebuch“ im Tab „Gesundheit“: Notiere eine Ohrenentzündung, eine OP oder eine Allergie, mit Notizen und Fotos nach Datum.",
-         "it": "«📔 Diario della salute», nella sezione «Salute»: annota un'otite, un intervento o un'allergia, con note e foto per data."
+         "pt-PT": "«Quanto custou?»: ao registar uma vacina ou uma consulta já dada, escreva o valor. Fica logo nas «Despesas».",
+         "pt-BR": "«Quanto custou?»: ao registrar uma vacina ou uma consulta já realizada, escreva o valor. Ele vai direto para as «Despesas».",
+         "en-US": "“How much did it cost?”: when you log a vaccine or a visit that has already happened, type the amount. It goes straight into “Expenses”.",
+         "en-GB": "“How much did it cost?”: when you log a vaccine or a visit that has already happened, type the amount. It goes straight into “Expenses”.",
+         "es": "«¿Cuánto costó?»: al registrar una vacuna o una consulta ya realizada, escribe el importe. Pasa enseguida a «Gastos».",
+         "fr": "« Combien cela a coûté ? » : en enregistrant un vaccin ou une consultation déjà faite, saisissez le montant. Il apparaît aussitôt dans « Dépenses ».",
+         "de": "„Was hat es gekostet?“: Wenn du eine Impfung oder einen schon erledigten Besuch einträgst, schreibe den Betrag. Er erscheint sofort unter „Ausgaben“.",
+         "it": "«Quanto è costato?»: quando registri un vaccino o una visita già fatta, scrivi l’importo. Compare subito nelle «Spese»."
         }
        },
        {
         "texto": {
-         "pt-PT": "A ficha do animal está mais curta: «A seguir» mostra o próximo tratamento, e «Veterinário de urgência» e «Animal perdido» ficam logo à vista.",
-         "pt-BR": "A ficha do pet está mais curta: «A seguir» mostra o próximo tratamento, e «Veterinário de emergência» e «Pet perdido» ficam logo à vista.",
-         "en-US": "The pet's profile is shorter: “Up next” shows the next treatment, and “Emergency vet” and “Lost pet” are right in view.",
-         "en-GB": "The pet's profile is shorter: “Up next” shows the next treatment, and “Emergency vet” and “Lost pet” are right in view.",
-         "es": "La ficha del animal es ahora más corta: «Lo siguiente» muestra el próximo tratamiento, y «Veterinario de urgencias» y «Animal perdido» quedan a la vista.",
-         "fr": "La fiche de l’animal est plus courte : « À suivre » affiche le prochain soin, et « Vétérinaire d’urgence » et « Animal perdu » sont tout de suite visibles.",
-         "de": "Der Steckbrief des Tieres ist kürzer: „Als Nächstes“ zeigt die nächste Behandlung, und „Tierärztlicher Notdienst“ und „Tier vermisst“ sind gleich sichtbar.",
-         "it": "La scheda dell'animale è più corta: «Prossimi» mostra il trattamento successivo, e «Pronto soccorso veterinario» e «Animale smarrito» sono subito in vista."
+         "pt-PT": "«Fotografia ou PDF»: junte a receita, o selo da vacina ou a fatura ao próprio registo.",
+         "pt-BR": "«Foto ou PDF»: anexe a receita, o selo da vacina ou a nota fiscal ao próprio registro.",
+         "en-US": "“Photo or PDF”: attach the prescription, the vaccine sticker or the invoice to the entry itself.",
+         "en-GB": "“Photo or PDF”: attach the prescription, the vaccine sticker or the invoice to the entry itself.",
+         "es": "«Foto o PDF»: adjunta la receta, la etiqueta de la vacuna o la factura al propio registro.",
+         "fr": "« Photo ou PDF » : joignez l’ordonnance, l’étiquette du vaccin ou la facture à l’entrée elle-même.",
+         "de": "„Foto oder PDF“: Hänge das Rezept, den Impfaufkleber oder die Rechnung an den Eintrag selbst.",
+         "it": "«Foto o PDF»: allega la ricetta, il bollino del vaccino o la fattura alla registrazione stessa."
         }
        },
        {
         "texto": {
-         "pt-PT": "Não sabe a data de nascimento exata? Escolha só o ano: fica guardada como data aproximada.",
-         "pt-BR": "Não sabe a data de nascimento exata? Escolha só o ano: fica salva como data aproximada.",
-         "en-US": "Don't know the exact birth date? Choose just the year: it is saved as an approximate date.",
-         "en-GB": "Don't know the exact birth date? Choose just the year: it is saved as an approximate date.",
-         "es": "¿No sabes la fecha de nacimiento exacta? Elige solo el año: se guarda como fecha aproximada.",
-         "fr": "Vous ne connaissez pas la date de naissance exacte ? Choisissez seulement l’année : elle sera enregistrée comme date approximative.",
-         "de": "Du kennst das genaue Geburtsdatum nicht? Wähle nur das Jahr: Es wird als ungefähres Datum gespeichert.",
-         "it": "Non conosci la data di nascita esatta? Scegli solo l'anno: viene salvata come data approssimativa."
+         "pt-PT": "Despesas que se repetem: o seguro ou a ração de todos os meses contam sozinhos. Escolha em «Repetir».",
+         "pt-BR": "Despesas que se repetem: o seguro ou a ração de todo mês são contados sozinhos. Escolha em «Repetir».",
+         "en-US": "Expenses that repeat: insurance or food every month count on their own. Choose it in “Repeat”.",
+         "en-GB": "Expenses that repeat: insurance or food every month count on their own. Choose it in “Repeat”.",
+         "es": "Gastos que se repiten: el seguro o el pienso de cada mes se cuentan solos. Elígelo en «Repetir».",
+         "fr": "Dépenses qui se répètent : l’assurance ou les croquettes de chaque mois sont comptées automatiquement. Choisissez dans « Répéter ».",
+         "de": "Wiederkehrende Ausgaben: Die Versicherung oder das Futter jeden Monat zählen von selbst. Wähle es unter „Wiederholen“.",
+         "it": "Spese che si ripetono: l’assicurazione o il cibo di ogni mese si contano da soli. Scegli in «Ripeti»."
         }
        },
        {
         "texto": {
-         "pt-PT": "As raças de cão mais comuns já aparecem com o nome em italiano.",
-         "pt-BR": "As raças de cachorro mais comuns já aparecem com o nome em italiano.",
-         "en-US": "The most common dog breeds now show their names in Italian.",
-         "en-GB": "The most common dog breeds now show their names in Italian.",
-         "es": "Las razas de perro más comunes ya aparecen con el nombre en italiano.",
-         "fr": "Les races de chien les plus courantes ont maintenant leur nom en italien.",
-         "de": "Die häufigsten Hunderassen erscheinen jetzt mit ihrem italienischen Namen.",
-         "it": "Le razze di cani più comuni ora compaiono con il nome in italiano."
-        },
-        "se": "it"
+         "pt-PT": "«Ficha em PDF»: escolha o «Período» e, em «Escolher o que entra», as partes que leva.",
+         "pt-BR": "«Ficha em PDF»: escolha o «Período» e, em «Escolher o que entra», as partes que você quer levar.",
+         "en-US": "“PDF record”: choose the “Period” and, in “Choose what to include”, the parts you want to take.",
+         "en-GB": "“PDF record”: choose the “Period” and, in “Choose what to include”, the parts you want to take.",
+         "es": "«Ficha en PDF»: elige el «Período» y, en «Elegir qué se incluye», las partes que quieres llevar.",
+         "fr": "« Fiche PDF » : choisissez la « Période » et, dans « Choisir ce qui est inclus », les parties à emporter.",
+         "de": "„PDF-Akte“: Wähle den „Zeitraum“ und unter „Auswählen, was hinein soll“ die Teile, die du mitnehmen willst.",
+         "it": "«Scheda sanitaria (PDF)»: scegli il «Periodo» e, in «Scegli cosa includere», le parti che vuoi portare."
+        }
        },
        {
         "texto": {
-         "pt-PT": "Este guia rápido: toque no «?» no topo de cada ecrã.",
-         "pt-BR": "Este guia rápido: toque no «?» no topo de cada tela.",
-         "en-US": "This quick guide: tap the “?” at the top of each screen.",
-         "en-GB": "This quick guide: tap the “?” at the top of each screen.",
-         "es": "Esta guía rápida: toca el «?» arriba en cada pantalla.",
-         "fr": "Ce guide rapide : touchez le « ? » en haut de chaque écran.",
-         "de": "Diese Kurzanleitung: Tippe oben auf jedem Bildschirm auf das „?“.",
-         "it": "Questa guida rapida: tocca il «?» in alto in ogni schermata."
+         "pt-PT": "O número do passaporte fica no perfil do animal, em «Editar perfil».",
+         "pt-BR": "O número do passaporte fica no perfil do pet, em «Editar perfil».",
+         "en-US": "The passport number is kept in the pet's profile, in “Edit profile”.",
+         "en-GB": "The passport number is kept in the pet's profile, in “Edit profile”.",
+         "es": "El número de pasaporte se guarda en el perfil del animal, en «Editar perfil».",
+         "fr": "Le numéro de passeport se trouve dans le profil de l’animal, dans « Modifier le profil ».",
+         "de": "Die Passnummer steht im Profil des Tieres, unter „Profil bearbeiten“.",
+         "it": "Il numero del passaporto sta nel profilo dell’animale, in «Modifica profilo»."
         }
        }
       ]
@@ -6358,6 +6357,18 @@
        },
        {
         "texto": {
+         "pt-PT": "Escolha o «Período»: «Tudo», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que não quer levar e toque em «Continuar».",
+         "pt-BR": "Escolha o «Período»: «Tudo», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que você não quer levar e toque em «Continuar».",
+         "en-US": "Choose the “Period”: “All”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
+         "en-GB": "Choose the “Period”: “All”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
+         "es": "Elige el «Período»: «Todo», «Últimos 12 meses» o «Últimos 2 años». En «Elegir qué se incluye», quita lo que no quieras llevar y toca «Continuar».",
+         "fr": "Choisissez la « Période » : « Tout », « 12 derniers mois » ou « 2 dernières années ». Dans « Choisir ce qui est inclus », retirez ce que vous ne voulez pas emporter et touchez « Continuer ».",
+         "de": "Wähle den „Zeitraum“: „Alles“, „Letzte 12 Monate“ oder „Letzte 2 Jahre“. Entferne unter „Auswählen, was hinein soll“, was du nicht mitnehmen willst, und tippe auf „Weiter“.",
+         "it": "Scegli il «Periodo»: «Tutto», «Ultimi 12 mesi» o «Ultimi 2 anni». In «Scegli cosa includere», togli ciò che non vuoi portare e tocca «Continua»."
+        }
+       },
+       {
+        "texto": {
          "pt-PT": "Na versão grátis, a app pede um vídeo curto: toque em «Ver vídeo». Fica desbloqueado durante 6 horas. Com o PetCare Premium não há vídeo.",
          "pt-BR": "Na versão grátis, o app pede um vídeo curto: toque em «Assistir vídeo». Fica desbloqueado por 6 horas. Com o PetCare Premium não há vídeo.",
          "en-US": "In the free version, the app asks you to watch a short video: tap “Watch video”. It stays unlocked for 6 hours. With PetCare Premium there's no video.",
@@ -6515,6 +6526,368 @@
          "fr": "L’application garde seulement ce que vous écrivez. C’est votre vétérinaire qui évalue.",
          "de": "Die App speichert nur, was du schreibst. Die Beurteilung übernimmt deine Tierarztpraxis.",
          "it": "L'app conserva solo ciò che scrivi. Chi valuta è il tuo veterinario."
+        }
+       }
+      ]
+     },
+     {
+      "id": "comohoje",
+      "abrir": "diario",
+      "sin": {
+       "pt-PT": "como está hoje disposição humor ânimo caras carinhas bem-estar triste gráfico",
+       "pt-BR": "como está hoje humor ânimo carinhas bem-estar triste gráfico",
+       "en-US": "how are they today mood feeling faces smileys wellbeing sad chart graph",
+       "en-GB": "how are they today mood feeling faces smileys wellbeing sad chart graph",
+       "es": "cómo está hoy estado de ánimo humor caras caritas bienestar triste gráfico",
+       "fr": "comment ça va aujourd’hui humeur moral visages bien-être triste graphique",
+       "de": "wie geht’s heute stimmung laune gesichter wohlbefinden traurig verlauf grafik",
+       "it": "come sta oggi umore stato d’animo faccine benessere triste grafico"
+      },
+      "p": {
+       "pt-PT": "Para que servem as caras de «Como correu o dia?»",
+       "pt-BR": "Para que servem as carinhas de «Como foi o dia?»",
+       "en-US": "What the faces in “How was their day?” are for",
+       "en-GB": "What the faces in “How was their day?” are for",
+       "es": "Para qué sirven las caritas de «¿Qué tal ha ido el día?»",
+       "fr": "À quoi servent les visages de « Comment s’est passée la journée ? »",
+       "de": "Wofür die Gesichter bei „Wie war der Tag?“ da sind",
+       "it": "A cosa servono le faccine di «Com’è andata la giornata?»"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Toque em «Saúde». No «Diário de saúde», toque na cara que mostra como o animal está hoje.",
+         "pt-BR": "Toque em «Saúde». No «Diário de saúde», toque na carinha que mostra como o pet está hoje.",
+         "en-US": "Tap “Health”. In the “Health journal”, tap the face that shows how your pet is today.",
+         "en-GB": "Tap “Health”. In the “Health journal”, tap the face that shows how your pet is today.",
+         "es": "Toca «Salud». En el «Diario de salud», toca la carita que muestra cómo está hoy el animal.",
+         "fr": "Touchez « Santé ». Dans le « Journal de santé », touchez le visage qui montre comment va l’animal aujourd’hui.",
+         "de": "Tippe auf „Gesundheit“. Tippe im „Gesundheitstagebuch“ auf das Gesicht, das zeigt, wie es dem Tier heute geht.",
+         "it": "Tocca «Salute». Nel «Diario della salute», tocca la faccina che mostra come sta oggi l’animale."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "É um toque por dia. Enganou-se? Toque noutra cara. Se tocar outra vez na mesma, o registo do dia sai.",
+         "pt-BR": "É um toque por dia. Errou? Toque em outra carinha. Se tocar de novo na mesma, o registro do dia some.",
+         "en-US": "It's one tap a day. Made a mistake? Tap another face. If you tap the same one again, that day's entry is removed.",
+         "en-GB": "It's one tap a day. Made a mistake? Tap another face. If you tap the same one again, that day's entry is removed.",
+         "es": "Es un toque al día. ¿Te has equivocado? Toca otra carita. Si vuelves a tocar la misma, el registro del día se quita.",
+         "fr": "C’est un toucher par jour. Une erreur ? Touchez un autre visage. Si vous touchez de nouveau le même, l’entrée du jour disparaît.",
+         "de": "Es ist ein Tipp pro Tag. Vertippt? Tippe auf ein anderes Gesicht. Tippst du noch einmal auf dasselbe, wird der Eintrag des Tages entfernt.",
+         "it": "È un tocco al giorno. Hai sbagliato? Tocca un’altra faccina. Se tocchi di nuovo la stessa, la registrazione del giorno sparisce."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "A partir de dois dias registados, toque em «Ver como tem andado» para ver o gráfico.",
+         "pt-BR": "A partir de dois dias registrados, toque em «Ver como tem andado» para ver o gráfico.",
+         "en-US": "Once you have two days logged, tap “See how things have been” to see the chart.",
+         "en-GB": "Once you have two days logged, tap “See how things have been” to see the chart.",
+         "es": "A partir de dos días registrados, toca «Ver cómo ha estado» para ver el gráfico.",
+         "fr": "À partir de deux jours enregistrés, touchez « Voir l’évolution » pour voir le graphique.",
+         "de": "Ab zwei erfassten Tagen tippe auf „Verlauf ansehen“, um die Grafik zu sehen.",
+         "it": "Dopo due giorni registrati, tocca «Vedi come è andata» per vedere il grafico."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Serve para se lembrar e para mostrar ao veterinário. A app não tira conclusões.",
+         "pt-BR": "Serve para você se lembrar e para mostrar ao veterinário. O app não tira conclusões.",
+         "en-US": "It's there to help you remember and to show the vet. The app doesn't draw conclusions.",
+         "en-GB": "It's there to help you remember and to show the vet. The app doesn't draw conclusions.",
+         "es": "Sirve para acordarte y para enseñárselo al veterinario. La app no saca conclusiones.",
+         "fr": "Cela sert à vous en souvenir et à le montrer au vétérinaire. L’app ne tire aucune conclusion.",
+         "de": "Das dient als Erinnerung und zum Zeigen beim Tierarzt. Die App zieht keine Schlüsse.",
+         "it": "Serve per ricordare e per mostrarlo al veterinario. L’app non trae conclusioni."
+        }
+       }
+      ]
+     },
+     {
+      "id": "anexos",
+      "abrir": "tratamentos",
+      "sin": {
+       "pt-PT": "anexo anexos anexar juntar receita fatura recibo selo foto fotografia pdf registo",
+       "pt-BR": "anexo anexos anexar juntar receita nota fiscal recibo selo foto pdf registro",
+       "en-US": "attachment attachments attach add prescription invoice receipt sticker photo picture pdf entry record",
+       "en-GB": "attachment attachments attach add prescription invoice receipt sticker photo picture pdf entry record",
+       "es": "adjunto adjuntos adjuntar añadir receta factura recibo etiqueta foto fotografía pdf registro",
+       "fr": "pièce jointe pièces jointes joindre ajouter ordonnance facture reçu étiquette photo pdf entrée",
+       "de": "anhang anhänge anhängen hinzufügen rezept rechnung beleg aufkleber foto bild pdf eintrag",
+       "it": "allegato allegati allegare aggiungere ricetta fattura ricevuta bollino foto immagine pdf registrazione"
+      },
+      "p": {
+       "pt-PT": "Como junto a receita ou a fatura a uma vacina ou consulta?",
+       "pt-BR": "Como anexo a receita ou a nota fiscal a uma vacina ou consulta?",
+       "en-US": "How do I attach a prescription or an invoice to a vaccine or a visit?",
+       "en-GB": "How do I attach a prescription or an invoice to a vaccine or a visit?",
+       "es": "¿Cómo adjunto la receta o la factura a una vacuna o consulta?",
+       "fr": "Comment joindre l’ordonnance ou la facture à un vaccin ou à une consultation ?",
+       "de": "Wie hänge ich das Rezept oder die Rechnung an eine Impfung oder einen Besuch?",
+       "it": "Come allego la ricetta o la fattura a un vaccino o a una visita?"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Registe a vacina, a consulta ou o tratamento com «Já foi dado».",
+         "pt-BR": "Registre a vacina, a consulta ou o tratamento com «Já foi aplicado».",
+         "en-US": "Log the vaccine, the visit or the treatment with “Already given”.",
+         "en-GB": "Log the vaccine, the visit or the treatment with “Already given”.",
+         "es": "Registra la vacuna, la consulta o el tratamiento con «Ya se ha dado».",
+         "fr": "Enregistrez le vaccin, la consultation ou le traitement avec « Déjà administré ».",
+         "de": "Trage die Impfung, den Besuch oder die Behandlung mit „Schon gegeben“ ein.",
+         "it": "Registra il vaccino, la visita o il trattamento con «Già somministrato»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Em «Fotografia ou PDF», toque em «Câmara», «Galeria» ou PDF.",
+         "pt-BR": "Em «Foto ou PDF», toque em «Câmera», «Galeria» ou PDF.",
+         "en-US": "In “Photo or PDF”, tap “Camera”, “Gallery” or PDF.",
+         "en-GB": "In “Photo or PDF”, tap “Camera”, “Gallery” or PDF.",
+         "es": "En «Foto o PDF», toca «Cámara», «Galería» o PDF.",
+         "fr": "Dans « Photo ou PDF », touchez « Appareil photo », « Galerie » ou PDF.",
+         "de": "Tippe bei „Foto oder PDF“ auf „Kamera“, „Galerie“ oder PDF.",
+         "it": "In «Foto o PDF», tocca «Fotocamera», «Galleria» o PDF."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Pode juntar até 10 por registo, e as fotos entram na «Ficha em PDF».",
+         "pt-BR": "Você pode anexar até 10 por registro, e as fotos entram na «Ficha em PDF».",
+         "en-US": "You can attach up to 10 per entry, and the photos go into the “PDF record”.",
+         "en-GB": "You can attach up to 10 per entry, and the photos go into the “PDF record”.",
+         "es": "Puedes adjuntar hasta 10 por registro, y las fotos van en la «Ficha en PDF».",
+         "fr": "Vous pouvez joindre jusqu’à 10 pièces par entrée, et les photos figurent dans la « Fiche PDF ».",
+         "de": "Du kannst bis zu 10 pro Eintrag anhängen, und die Fotos kommen in die „PDF-Akte“.",
+         "it": "Puoi allegarne fino a 10 per registrazione, e le foto entrano nella «Scheda sanitaria (PDF)»."
+        },
+        "se": "premium"
+       },
+       {
+        "texto": {
+         "pt-PT": "Pode juntar 2 por registo. Com o PetCare Premium, até 10, e as fotos entram na «Ficha em PDF».",
+         "pt-BR": "Você pode anexar 2 por registro. Com o PetCare Premium, até 10, e as fotos entram na «Ficha em PDF».",
+         "en-US": "You can attach 2 per entry. With PetCare Premium, up to 10, and the photos go into the “PDF record”.",
+         "en-GB": "You can attach 2 per entry. With PetCare Premium, up to 10, and the photos go into the “PDF record”.",
+         "es": "Puedes adjuntar 2 por registro. Con PetCare Premium, hasta 10, y las fotos van en la «Ficha en PDF».",
+         "fr": "Vous pouvez joindre 2 pièces par entrée. Avec PetCare Premium, jusqu’à 10, et les photos figurent dans la « Fiche PDF ».",
+         "de": "Du kannst 2 pro Eintrag anhängen. Mit PetCare Premium bis zu 10, und die Fotos kommen in die „PDF-Akte“.",
+         "it": "Puoi allegarne 2 per registrazione. Con PetCare Premium fino a 10, e le foto entrano nella «Scheda sanitaria (PDF)»."
+        },
+        "se": "gratis"
+       },
+       {
+        "texto": {
+         "pt-PT": "Toque em «Guardar». No histórico, o registo mostra 📎 e o número de anexos. Também ficam em «Documentos».",
+         "pt-BR": "Toque em «Salvar». No histórico, o registro mostra 📎 e o número de anexos. Eles também ficam em «Documentos».",
+         "en-US": "Tap “Save”. In the history, the entry shows 📎 and the number of attachments. They are also kept in “Documents”.",
+         "en-GB": "Tap “Save”. In the history, the entry shows 📎 and the number of attachments. They are also kept in “Documents”.",
+         "es": "Toca «Guardar». En el historial, el registro muestra 📎 y el número de adjuntos. También quedan en «Documentos».",
+         "fr": "Touchez « Enregistrer ». Dans l’historique, l’entrée affiche 📎 et le nombre de pièces jointes. Elles restent aussi dans « Documents ».",
+         "de": "Tippe auf „Speichern“. Im Verlauf zeigt der Eintrag 📎 und die Anzahl der Anhänge. Die Anhänge liegen auch unter „Dokumente“.",
+         "it": "Tocca «Salva». Nella cronologia, la registrazione mostra 📎 e il numero di allegati. Restano anche in «Documenti»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Para tirar um, abra o registo e toque no ✕ do anexo.",
+         "pt-BR": "Para remover um, abra o registro e toque no ✕ do anexo.",
+         "en-US": "To remove one, open the entry and tap the ✕ on the attachment.",
+         "en-GB": "To remove one, open the entry and tap the ✕ on the attachment.",
+         "es": "Para quitar uno, abre el registro y toca la ✕ del adjunto.",
+         "fr": "Pour en retirer une, ouvrez l’entrée et touchez le ✕ de la pièce jointe.",
+         "de": "Zum Entfernen öffne den Eintrag und tippe auf das ✕ am Anhang.",
+         "it": "Per toglierne uno, apri la registrazione e tocca la ✕ dell’allegato."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "despesas",
+    "titulo": {
+     "pt-PT": "Despesas",
+     "pt-BR": "Despesas",
+     "en-US": "Expenses",
+     "en-GB": "Expenses",
+     "es": "Gastos",
+     "fr": "Dépenses",
+     "de": "Ausgaben",
+     "it": "Spese"
+    },
+    "ico": "💰",
+    "perguntas": [
+     {
+      "id": "custo",
+      "abrir": "ficha",
+      "sin": {
+       "pt-PT": "custo custou preço valor gasto pagar paguei despesa fatura consulta vacina quanto",
+       "pt-BR": "custo custou preço valor gasto pagar paguei despesa nota fiscal consulta vacina quanto",
+       "en-US": "cost costs price amount spent pay paid expense expenses invoice visit vaccine how much",
+       "en-GB": "cost costs price amount spent pay paid expense expenses invoice visit vaccine how much",
+       "es": "coste costó precio importe gasto pagar pagué gastos factura consulta vacuna cuánto",
+       "fr": "coût a coûté prix montant dépense payer payé dépenses facture consultation vaccin combien",
+       "de": "kosten gekostet preis betrag ausgabe ausgaben zahlen bezahlt rechnung besuch Impfung wie viel",
+       "it": "costo è costato prezzo importo spesa spese pagare pagato fattura visita vaccino quanto"
+      },
+      "p": {
+       "pt-PT": "Como registo quanto paguei numa vacina ou consulta?",
+       "pt-BR": "Como registro quanto paguei em uma vacina ou consulta?",
+       "en-US": "How do I log how much I paid for a vaccine or a visit?",
+       "en-GB": "How do I log how much I paid for a vaccine or a visit?",
+       "es": "¿Cómo registro lo que he pagado por una vacuna o consulta?",
+       "fr": "Comment enregistrer combien j’ai payé pour un vaccin ou une consultation ?",
+       "de": "Wie trage ich ein, wie viel ich für eine Impfung oder einen Besuch bezahlt habe?",
+       "it": "Come registro quanto ho pagato per un vaccino o una visita?"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Ao registar com «Já foi dado», escreva o valor em «Quanto custou?».",
+         "pt-BR": "Ao registrar com «Já foi aplicado», escreva o valor em «Quanto custou?».",
+         "en-US": "When you log with “Already given”, type the amount in “How much did it cost?”.",
+         "en-GB": "When you log with “Already given”, type the amount in “How much did it cost?”.",
+         "es": "Al registrar con «Ya se ha dado», escribe el importe en «¿Cuánto costó?».",
+         "fr": "En enregistrant avec « Déjà administré », saisissez le montant dans « Combien cela a coûté ? ».",
+         "de": "Schreibe beim Eintragen mit „Schon gegeben“ den Betrag in „Was hat es gekostet?“.",
+         "it": "Quando registri con «Già somministrato», scrivi l’importo in «Quanto è costato?»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Toque em «Guardar». O valor fica nas «Despesas» do animal.",
+         "pt-BR": "Toque em «Salvar». O valor fica nas «Despesas» do pet.",
+         "en-US": "Tap “Save”. The amount appears in your pet's “Expenses”.",
+         "en-GB": "Tap “Save”. The amount appears in your pet's “Expenses”.",
+         "es": "Toca «Guardar». El importe queda en «Gastos» del animal.",
+         "fr": "Touchez « Enregistrer ». Le montant apparaît dans les « Dépenses » de l’animal.",
+         "de": "Tippe auf „Speichern“. Der Betrag steht dann unter den „Ausgaben“ des Tieres.",
+         "it": "Tocca «Salva». L’importo resta nelle «Spese» dell’animale."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Para mudar ou tirar o valor, abra o registo e mude o «Quanto custou?».",
+         "pt-BR": "Para mudar ou remover o valor, abra o registro e altere o «Quanto custou?».",
+         "en-US": "To change or remove the amount, open the entry and edit “How much did it cost?”.",
+         "en-GB": "To change or remove the amount, open the entry and edit “How much did it cost?”.",
+         "es": "Para cambiar o quitar el importe, abre el registro y cambia «¿Cuánto costó?».",
+         "fr": "Pour modifier ou retirer le montant, ouvrez l’entrée et modifiez « Combien cela a coûté ? ».",
+         "de": "Um den Betrag zu ändern oder zu entfernen, öffne den Eintrag und ändere „Was hat es gekostet?“.",
+         "it": "Per cambiare o togliere l’importo, apri la registrazione e modifica «Quanto è costato?»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Registou para vários animais de uma vez? O valor fica registado para cada um.",
+         "pt-BR": "Registrou para vários pets de uma vez? O valor fica registrado para cada um.",
+         "en-US": "Logged for several pets at once? The amount is saved for each one.",
+         "en-GB": "Logged for several pets at once? The amount is saved for each one.",
+         "es": "¿Has registrado para varios animales a la vez? El importe se guarda para cada uno.",
+         "fr": "Vous avez enregistré pour plusieurs animaux à la fois ? Le montant est enregistré pour chacun.",
+         "de": "Für mehrere Tiere auf einmal eingetragen? Der Betrag wird für jedes gespeichert.",
+         "it": "Hai registrato per più animali insieme? L’importo viene salvato per ciascuno."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Para ver os totais, abra a ficha do animal e toque no quadrado «Despesas».",
+         "pt-BR": "Para ver os totais, abra a ficha do pet e toque no quadrado «Despesas».",
+         "en-US": "To see the totals, open the pet's page and tap the “Expenses” square.",
+         "en-GB": "To see the totals, open the pet's page and tap the “Expenses” square.",
+         "es": "Para ver los totales, abre la ficha del animal y toca el cuadrado «Gastos».",
+         "fr": "Pour voir les totaux, ouvrez la fiche de l’animal et touchez le carré « Dépenses ».",
+         "de": "Um die Summen zu sehen, öffne das Profil des Tieres und tippe auf das Feld „Ausgaben“.",
+         "it": "Per vedere i totali, apri la scheda dell’animale e tocca il riquadro «Spese»."
+        }
+       }
+      ]
+     },
+     {
+      "id": "repete",
+      "abrir": "ficha",
+      "sin": {
+       "pt-PT": "repete repetir mensal todos os meses seguro ração plano mensalidade fixa anual deixei voltei",
+       "pt-BR": "repete repetir mensal todo mês seguro ração plano mensalidade fixa anual parei voltei",
+       "en-US": "repeat repeats monthly every month insurance food plan subscription fixed yearly stopped paying paying again",
+       "en-GB": "repeat repeats monthly every month insurance food plan subscription fixed yearly stopped paying paying again",
+       "es": "repite repetir mensual todos los meses seguro pienso plan cuota fija anual dejé volví",
+       "fr": "répète répéter mensuel tous les mois assurance croquettes plan abonnement fixe annuel arrêté repris",
+       "de": "wiederholen wiederholt monatlich jeden monat versicherung futter plan abo fest jährlich aufgehört wieder",
+       "it": "ripete ripetere mensile ogni mese assicurazione cibo piano abbonamento fisso annuale smesso ripreso"
+      },
+      "p": {
+       "pt-PT": "Pago o seguro todos os meses. Tenho de o registar sempre?",
+       "pt-BR": "Pago o seguro todo mês. Preciso registrar sempre?",
+       "en-US": "I pay for insurance every month. Do I have to log it every time?",
+       "en-GB": "I pay for insurance every month. Do I have to log it every time?",
+       "es": "Pago el seguro todos los meses. ¿Tengo que registrarlo siempre?",
+       "fr": "Je paie l’assurance tous les mois. Dois-je l’enregistrer à chaque fois ?",
+       "de": "Ich zahle die Versicherung jeden Monat. Muss ich sie jedes Mal eintragen?",
+       "it": "Pago l’assicurazione ogni mese. Devo registrarla ogni volta?"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Não. Abra a ficha do animal e toque no quadrado «Despesas».",
+         "pt-BR": "Não. Abra a ficha do pet e toque no quadrado «Despesas».",
+         "en-US": "No. Open the pet's page and tap the “Expenses” square.",
+         "en-GB": "No. Open the pet's page and tap the “Expenses” square.",
+         "es": "No. Abre la ficha del animal y toca el cuadrado «Gastos».",
+         "fr": "Non. Ouvrez la fiche de l’animal et touchez le carré « Dépenses ».",
+         "de": "Nein. Öffne das Profil des Tieres und tippe auf das Feld „Ausgaben“.",
+         "it": "No. Apri la scheda dell’animale e tocca il riquadro «Spese»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Toque em «Registar despesa», escreva o valor e, em «Repetir», escolha «Todos os meses», «De 3 em 3 meses», «De 6 em 6 meses» ou «Todos os anos».",
+         "pt-BR": "Toque em «Registrar despesa», escreva o valor e, em «Repetir», escolha «Todo mês», «A cada 3 meses», «A cada 6 meses» ou «Todo ano».",
+         "en-US": "Tap “Add expense”, type the amount and, in “Repeat”, choose “Every month”, “Every 3 months”, “Every 6 months” or “Every year”.",
+         "en-GB": "Tap “Add expense”, type the amount and, in “Repeat”, choose “Every month”, “Every 3 months”, “Every 6 months” or “Every year”.",
+         "es": "Toca «Registrar gasto», escribe el importe y, en «Repetir», elige «Todos los meses», «Cada 3 meses», «Cada 6 meses» o «Todos los años».",
+         "fr": "Touchez « Ajouter une dépense », saisissez le montant et, dans « Répéter », choisissez « Tous les mois », « Tous les 3 mois », « Tous les 6 mois » ou « Tous les ans ».",
+         "de": "Tippe auf „Ausgabe erfassen“, schreibe den Betrag und wähle unter „Wiederholen“ „Jeden Monat“, „Alle 3 Monate“, „Alle 6 Monate“ oder „Jedes Jahr“.",
+         "it": "Tocca «Aggiungi spesa», scrivi l’importo e, in «Ripeti», scegli «Ogni mese», «Ogni 3 mesi», «Ogni 6 mesi» o «Ogni anno»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Indique o «Primeiro pagamento» e toque em «Guardar». Cada pagamento passa a contar sozinho.",
+         "pt-BR": "Informe o «Primeiro pagamento» e toque em «Salvar». Cada pagamento passa a ser contado sozinho.",
+         "en-US": "Set the “First payment” and tap “Save”. Each payment is then counted on its own.",
+         "en-GB": "Set the “First payment” and tap “Save”. Each payment is then counted on its own.",
+         "es": "Indica el «Primer pago» y toca «Guardar». Cada pago pasa a contarse solo.",
+         "fr": "Indiquez le « Premier paiement » et touchez « Enregistrer ». Chaque paiement est ensuite compté automatiquement.",
+         "de": "Gib die „Erste Zahlung“ an und tippe auf „Speichern“. Jede Zahlung zählt danach von selbst.",
+         "it": "Indica il «Primo pagamento» e tocca «Salva». Ogni pagamento viene poi contato da solo."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Deixou de pagar? Abra a despesa e toque em «Deixei de pagar». Os pagamentos anteriores ficam.",
+         "pt-BR": "Parou de pagar? Abra a despesa e toque em «Parei de pagar». Os pagamentos anteriores continuam.",
+         "en-US": "Stopped paying? Open the expense and tap “I stopped paying”. Earlier payments stay.",
+         "en-GB": "Stopped paying? Open the expense and tap “I stopped paying”. Earlier payments stay.",
+         "es": "¿Has dejado de pagar? Abre el gasto y toca «Dejé de pagar». Los pagos anteriores se quedan.",
+         "fr": "Vous ne payez plus ? Ouvrez la dépense et touchez « J’ai arrêté de payer ». Les paiements précédents restent.",
+         "de": "Zahlst du nicht mehr? Öffne die Ausgabe und tippe auf „Ich zahle nicht mehr“. Frühere Zahlungen bleiben erhalten.",
+         "it": "Hai smesso di pagare? Apri la spesa e tocca «Ho smesso di pagare». I pagamenti precedenti restano."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Voltou a pagar? Abra a mesma despesa e toque em «Voltei a pagar».",
+         "pt-BR": "Voltou a pagar? Abra a mesma despesa e toque em «Voltei a pagar».",
+         "en-US": "Paying again? Open the same expense and tap “I'm paying again”.",
+         "en-GB": "Paying again? Open the same expense and tap “I'm paying again”.",
+         "es": "¿Has vuelto a pagar? Abre el mismo gasto y toca «He vuelto a pagar».",
+         "fr": "Vous payez de nouveau ? Ouvrez la même dépense et touchez « Je paie de nouveau ».",
+         "de": "Zahlst du wieder? Öffne dieselbe Ausgabe und tippe auf „Ich zahle wieder“.",
+         "it": "Hai ripreso a pagare? Apri la stessa spesa e tocca «Ho ripreso a pagare»."
         }
        }
       ]
@@ -7256,6 +7629,18 @@
        },
        {
         "texto": {
+         "pt-PT": "Guarde o número do passaporte em «Editar perfil», no campo «N.º do passaporte». Entra na «Ficha em PDF».",
+         "pt-BR": "Salve o número do passaporte em «Editar perfil», no campo «Nº do passaporte». Ele entra na «Ficha em PDF».",
+         "en-US": "Save the passport number in “Edit profile”, in the “Passport number” field. It goes into the “PDF record”.",
+         "en-GB": "Save the passport number in “Edit profile”, in the “Passport number” field. It goes into the “PDF record”.",
+         "es": "Guarda el número de pasaporte en «Editar perfil», en el campo «N.º de pasaporte». Va en la «Ficha en PDF».",
+         "fr": "Enregistrez le numéro de passeport dans « Modifier le profil », dans le champ « N° de passeport ». Il figure dans la « Fiche PDF ».",
+         "de": "Speichere die Passnummer unter „Profil bearbeiten“ im Feld „Heimtierausweis-Nr.“. Die Nummer kommt in die „PDF-Akte“.",
+         "it": "Salva il numero del passaporto in «Modifica profilo», nel campo «N. passaporto». Entra nella «Scheda sanitaria (PDF)»."
+        }
+       },
+       {
+        "texto": {
          "pt-PT": "Se o animal fica com alguém, use a «Ficha para quem cuida (PDF)» (PetCare Premium).",
          "pt-BR": "Se o pet vai ficar com alguém, use a «Ficha para quem cuida (PDF)» (PetCare Premium).",
          "en-US": "If your pet is staying with someone, use the “Pet-sitter sheet (PDF)” (PetCare Premium).",
@@ -7358,14 +7743,14 @@
        },
        {
         "texto": {
-         "pt-PT": "Dá também o «Relatório de despesas», a «Ficha para quem cuida», o «QR de emergência» e as fotos do diário no PDF.",
-         "pt-BR": "Também dá o «Relatório de despesas», a «Ficha para quem cuida», o «QR de emergência» e as fotos do diário no PDF.",
-         "en-US": "It also gives you the “Expense report”, the “Pet-sitter sheet”, the “Emergency QR code” and the journal photos in the PDF.",
-         "en-GB": "It also gives you the “Expense report”, the “Pet-sitter sheet”, the “Emergency QR code” and the journal photos in the PDF.",
-         "es": "También te da el «Informe de gastos», la «Ficha para quien lo cuida», el «QR de emergencia» y las fotos del diario en el PDF.",
-         "fr": "Il donne aussi le « Bilan des dépenses », la « Fiche de garde », le « QR d’urgence » et les photos du journal dans le PDF.",
-         "de": "Dazu kommen der „Ausgabenbericht“, das „Betreuungsblatt“, der „Notfall-QR-Code“ und die Tagebuchfotos im PDF.",
-         "it": "Include anche il «Resoconto delle spese», la «Scheda per chi lo accudisce», il «QR di emergenza» e le foto del diario nel PDF."
+         "pt-PT": "Dá também o «Relatório de despesas», a «Ficha para quem cuida», o «QR de emergência», as fotos do diário e dos registos no PDF e até 10 anexos em cada registo.",
+         "pt-BR": "Também inclui o «Relatório de despesas», a «Ficha para quem cuida», o «QR de emergência», as fotos do diário e dos registros no PDF e até 10 anexos em cada registro.",
+         "en-US": "It also includes the “Expense report”, the “Pet-sitter sheet”, the “Emergency QR code”, the diary and entry photos in the PDF, and up to 10 attachments per entry.",
+         "en-GB": "It also includes the “Expense report”, the “Pet-sitter sheet”, the “Emergency QR code”, the diary and entry photos in the PDF, and up to 10 attachments per entry.",
+         "es": "También incluye el «Informe de gastos», la «Ficha para quien lo cuida», el «QR de emergencia», las fotos del diario y de los registros en el PDF y hasta 10 adjuntos en cada registro.",
+         "fr": "Il comprend aussi le « Bilan des dépenses », la « Fiche de garde », le « QR d’urgence », les photos du journal et des entrées dans le PDF, et jusqu’à 10 pièces jointes par entrée.",
+         "de": "Enthalten sind außerdem: „Ausgabenbericht“, „Betreuungsblatt“, „Notfall-QR-Code“, die Fotos aus Tagebuch und Einträgen im PDF und bis zu 10 Anhänge pro Eintrag.",
+         "it": "Include anche «Resoconto delle spese», «Scheda per chi lo accudisce», «QR di emergenza», le foto del diario e delle registrazioni nel PDF e fino a 10 allegati per ogni registrazione."
         }
        },
        {
@@ -7391,6 +7776,108 @@
          "de": "Und vieles mehr.",
          "it": "E molto altro."
         }
+       }
+      ]
+     },
+     {
+      "id": "anuncios",
+      "abrir": "privacidade",
+      "sin": {
+       "pt-PT": "anúncios anuncio publicidade banner consentir consentimento recusar privacidade",
+       "pt-BR": "anúncios anuncio publicidade banner consentir consentimento recusar privacidade",
+       "en-US": "ads advertising advertisements banner consent refuse privacy",
+       "en-GB": "ads advertising advertisements banner consent refuse privacy",
+       "es": "anuncios publicidad banner consentir consentimiento rechazar privacidad",
+       "fr": "annonces publicité bannière consentir consentement refuser confidentialité",
+       "de": "werbung anzeigen banner einwilligen einwilligung ablehnen datenschutz",
+       "it": "pubblicità annunci banner acconsentire consenso rifiutare privacy"
+      },
+      "p": {
+       "pt-PT": "Porque vejo anúncios? Posso recusar?",
+       "pt-BR": "Por que vejo anúncios? Posso recusar?",
+       "en-US": "Why do I see ads? Can I refuse?",
+       "en-GB": "Why do I see ads? Can I refuse?",
+       "es": "¿Por qué veo anuncios? ¿Puedo rechazarlos?",
+       "fr": "Pourquoi vois-je des annonces ? Puis-je les refuser ?",
+       "de": "Warum sehe ich Werbung? Kann ich sie ablehnen?",
+       "it": "Perché vedo la pubblicità? Posso rifiutarla?"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Com o PetCare Premium não vê anúncios.",
+         "pt-BR": "Com o PetCare Premium você não vê anúncios.",
+         "en-US": "With PetCare Premium you don't see ads.",
+         "en-GB": "With PetCare Premium you don't see ads.",
+         "es": "Con PetCare Premium no ves anuncios.",
+         "fr": "Avec PetCare Premium, vous ne voyez pas de publicités.",
+         "de": "Mit PetCare Premium siehst du keine Werbung.",
+         "it": "Con PetCare Premium non vedi annunci."
+        },
+        "se": "premium"
+       },
+       {
+        "texto": {
+         "pt-PT": "Os anúncios pagam a versão grátis da PetCare.",
+         "pt-BR": "Os anúncios pagam a versão grátis do PetCare.",
+         "en-US": "Ads pay for the free version of PetCare.",
+         "en-GB": "Ads pay for the free version of PetCare.",
+         "es": "Los anuncios pagan la versión gratis de PetCare.",
+         "fr": "Les annonces financent la version gratuite de PetCare.",
+         "de": "Die Werbung bezahlt die kostenlose Version von PetCare.",
+         "it": "La pubblicità paga la versione gratuita di PetCare."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Pode mudar a sua escolha em Mais › Sobre e privacidade › «Opções de privacidade dos anúncios».",
+         "pt-BR": "Você pode mudar sua escolha em Mais › Sobre e privacidade › «Opções de privacidade dos anúncios».",
+         "en-US": "You can change your choice in More › About & privacy › “Ad privacy options”.",
+         "en-GB": "You can change your choice in More › About & privacy › “Ad privacy options”.",
+         "es": "Puedes cambiar tu elección en Más › Acerca de y privacidad › «Opciones de privacidad de los anuncios».",
+         "fr": "Vous pouvez modifier votre choix dans Plus › À propos et confidentialité › « Options de confidentialité des annonces ».",
+         "de": "Du kannst deine Wahl unter Mehr › Info und Datenschutz › „Datenschutzoptionen für Werbung“ ändern.",
+         "it": "Puoi cambiare la tua scelta in Altro › Info e privacy › «Opzioni privacy della pubblicità»."
+        },
+        "se": "gratis"
+       },
+       {
+        "texto": {
+         "pt-PT": "Se recusar, a app funciona na mesma. Os anúncios passam a ser limitados.",
+         "pt-BR": "Se você recusar, o app funciona do mesmo jeito. Os anúncios passam a ser limitados.",
+         "en-US": "If you refuse, the app still works the same. Ads become limited.",
+         "en-GB": "If you refuse, the app still works the same. Ads become limited.",
+         "es": "Si los rechazas, la app funciona igual. Los anuncios pasan a ser limitados.",
+         "fr": "Si vous refusez, l’app fonctionne quand même. Les annonces deviennent limitées.",
+         "de": "Wenn du ablehnst, funktioniert die App trotzdem. Die Werbung wird dann eingeschränkt.",
+         "it": "Se rifiuti, l’app funziona lo stesso. La pubblicità diventa limitata."
+        },
+        "se": "gratis"
+       },
+       {
+        "texto": {
+         "pt-PT": "Os anúncios nunca recebem os dados dos seus animais.",
+         "pt-BR": "Os anúncios nunca recebem os dados dos seus pets.",
+         "en-US": "Ads never receive your pets' data.",
+         "en-GB": "Ads never receive your pets' data.",
+         "es": "Los anuncios nunca reciben los datos de tus animales.",
+         "fr": "Les annonces ne reçoivent jamais les données de vos animaux.",
+         "de": "Die Werbung erhält nie die Daten deiner Tiere.",
+         "it": "La pubblicità non riceve mai i dati dei tuoi animali."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Para não ter anúncios nenhuns, toque em «PetCare Premium».",
+         "pt-BR": "Para não ter nenhum anúncio, toque em «PetCare Premium».",
+         "en-US": "To have no ads at all, tap “PetCare Premium”.",
+         "en-GB": "To have no ads at all, tap “PetCare Premium”.",
+         "es": "Para no tener ningún anuncio, toca «PetCare Premium».",
+         "fr": "Pour n’avoir aucune annonce, touchez « PetCare Premium ».",
+         "de": "Wenn du gar keine Werbung willst, tippe auf „PetCare Premium“.",
+         "it": "Per non avere nessuna pubblicità, tocca «PetCare Premium»."
+        },
+        "se": "gratis"
        }
       ]
      },
