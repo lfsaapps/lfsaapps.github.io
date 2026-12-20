@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-19",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -4835,7 +4835,7 @@
  ],
  "guia": {
   "app": [
-   "0.9.0"
+   "0.9.1"
   ],
   "seccoes": [
    {
@@ -4877,6 +4877,54 @@
       "r": [
        {
         "texto": {
+         "pt-PT": "Crises: em «Saúde», registe o dia, a hora e quanto tempo durou cada uma.",
+         "pt-BR": "Crises: em «Saúde», registre o dia, a hora e quanto tempo durou cada uma.",
+         "en-US": "Seizures and other attacks: in “Health”, log the day, the time and how long each one lasted.",
+         "en-GB": "Seizures and other attacks: in “Health”, log the day, the time and how long each one lasted.",
+         "es": "Crisis: en «Salud», registra el día, la hora y cuánto duró cada una.",
+         "fr": "Crises : dans « Santé », notez le jour, l’heure et la durée de chacune.",
+         "de": "Anfälle: Trag unter „Gesundheit“ Tag, Uhrzeit und Dauer ein.",
+         "it": "Crisi: in «Salute», registra il giorno, l’ora e quanto è durata ognuna."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "«Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
+         "pt-BR": "«Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
+         "en-US": "“Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
+         "en-GB": "“Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
+         "es": "«Resumen del mes para el veterinario»: un PDF con las crisis y el diario de los últimos 30 días.",
+         "fr": "« Résumé du mois pour le vétérinaire » : un PDF avec les crises et le journal des 30 derniers jours.",
+         "de": "„Monatsübersicht für den Tierarzt“: ein PDF mit den Anfällen und dem Tagebuch der letzten 30 Tage.",
+         "it": "«Riepilogo del mese per il veterinario»: un PDF con le crisi e il diario degli ultimi 30 giorni."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Com vários animais, cada cartão da «Agenda» mostra a foto e o nome do animal.",
+         "pt-BR": "Com vários pets, cada cartão da «Agenda» mostra a foto e o nome do pet.",
+         "en-US": "With several pets, every card in the “Schedule” shows the pet's photo and name.",
+         "en-GB": "With several pets, every card in the “Schedule” shows the pet's photo and name.",
+         "es": "Con varios animales, cada tarjeta de la «Agenda» muestra la foto y el nombre del animal.",
+         "fr": "Avec plusieurs animaux, chaque carte de l’« Agenda » affiche la photo et le nom de l’animal.",
+         "de": "Bei mehreren Tieren zeigt jede Karte unter „Termine“ Foto und Namen des Tieres.",
+         "it": "Con più animali, ogni scheda dell’«Agenda» mostra la foto e il nome dell’animale."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Em «Saúde», o histórico de aplicações: vacinas, desparasitações e consultas já feitas.",
+         "pt-BR": "Em «Saúde», o histórico de aplicações: vacinas, vermífugos e consultas já feitas.",
+         "en-US": "In “Health”, the treatment history: vaccines, deworming and vet visits already done.",
+         "en-GB": "In “Health”, the treatment history: vaccines, worming and vet visits already done.",
+         "es": "En «Salud», el historial de tratamientos: vacunas, desparasitaciones y consultas ya hechas.",
+         "fr": "Dans « Santé », l’historique des soins : vaccins, antiparasitaires et consultations déjà faits.",
+         "de": "Unter „Gesundheit“ der Behandlungsverlauf: erledigte Impfungen, Entwurmungen und Tierarztbesuche.",
+         "it": "In «Salute», lo storico dei trattamenti: vaccini, antiparassitari e visite già fatti."
+        }
+       },
+       {
+        "texto": {
          "pt-PT": "«Como correu o dia?», no «Diário de saúde»: um toque por dia numa cara. Em «Ver como tem andado» vê o gráfico.",
          "pt-BR": "«Como foi o dia?», no «Diário de saúde»: um toque por dia em uma carinha. Em «Ver como tem andado» você vê o gráfico.",
          "en-US": "“How was their day?”, in the “Health journal”: one tap a day on a face. In “See how things have been” you see the chart.",
@@ -4909,42 +4957,6 @@
          "fr": "« Photo ou PDF » : joignez l’ordonnance, l’étiquette du vaccin ou la facture à l’entrée elle-même.",
          "de": "„Foto oder PDF“: Hänge das Rezept, den Impfaufkleber oder die Rechnung an den Eintrag selbst.",
          "it": "«Foto o PDF»: allega la ricetta, il bollino del vaccino o la fattura alla registrazione stessa."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "Despesas que se repetem: o seguro ou a ração de todos os meses contam sozinhos. Escolha em «Repetir».",
-         "pt-BR": "Despesas que se repetem: o seguro ou a ração de todo mês são contados sozinhos. Escolha em «Repetir».",
-         "en-US": "Expenses that repeat: insurance or food every month count on their own. Choose it in “Repeat”.",
-         "en-GB": "Expenses that repeat: insurance or food every month count on their own. Choose it in “Repeat”.",
-         "es": "Gastos que se repiten: el seguro o el pienso de cada mes se cuentan solos. Elígelo en «Repetir».",
-         "fr": "Dépenses qui se répètent : l’assurance ou les croquettes de chaque mois sont comptées automatiquement. Choisissez dans « Répéter ».",
-         "de": "Wiederkehrende Ausgaben: Die Versicherung oder das Futter jeden Monat zählen von selbst. Wähle es unter „Wiederholen“.",
-         "it": "Spese che si ripetono: l’assicurazione o il cibo di ogni mese si contano da soli. Scegli in «Ripeti»."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "«Ficha em PDF»: escolha o «Período» e, em «Escolher o que entra», as partes que leva.",
-         "pt-BR": "«Ficha em PDF»: escolha o «Período» e, em «Escolher o que entra», as partes que você quer levar.",
-         "en-US": "“PDF record”: choose the “Period” and, in “Choose what to include”, the parts you want to take.",
-         "en-GB": "“PDF record”: choose the “Period” and, in “Choose what to include”, the parts you want to take.",
-         "es": "«Ficha en PDF»: elige el «Período» y, en «Elegir qué se incluye», las partes que quieres llevar.",
-         "fr": "« Fiche PDF » : choisissez la « Période » et, dans « Choisir ce qui est inclus », les parties à emporter.",
-         "de": "„PDF-Akte“: Wähle den „Zeitraum“ und unter „Auswählen, was hinein soll“ die Teile, die du mitnehmen willst.",
-         "it": "«Scheda sanitaria (PDF)»: scegli il «Periodo» e, in «Scegli cosa includere», le parti che vuoi portare."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "O número do passaporte fica no perfil do animal, em «Editar perfil».",
-         "pt-BR": "O número do passaporte fica no perfil do pet, em «Editar perfil».",
-         "en-US": "The passport number is kept in the pet's profile, in “Edit profile”.",
-         "en-GB": "The passport number is kept in the pet's profile, in “Edit profile”.",
-         "es": "El número de pasaporte se guarda en el perfil del animal, en «Editar perfil».",
-         "fr": "Le numéro de passeport se trouve dans le profil de l’animal, dans « Modifier le profil ».",
-         "de": "Die Passnummer steht im Profil des Tieres, unter „Profil bearbeiten“.",
-         "it": "Il numero del passaporto sta nel profilo dell’animale, in «Modifica profilo»."
         }
        }
       ]
@@ -6357,14 +6369,14 @@
        },
        {
         "texto": {
-         "pt-PT": "Escolha o «Período»: «Tudo», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que não quer levar e toque em «Continuar».",
-         "pt-BR": "Escolha o «Período»: «Tudo», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que você não quer levar e toque em «Continuar».",
-         "en-US": "Choose the “Period”: “All”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
-         "en-GB": "Choose the “Period”: “All”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
-         "es": "Elige el «Período»: «Todo», «Últimos 12 meses» o «Últimos 2 años». En «Elegir qué se incluye», quita lo que no quieras llevar y toca «Continuar».",
-         "fr": "Choisissez la « Période » : « Tout », « 12 derniers mois » ou « 2 dernières années ». Dans « Choisir ce qui est inclus », retirez ce que vous ne voulez pas emporter et touchez « Continuer ».",
-         "de": "Wähle den „Zeitraum“: „Alles“, „Letzte 12 Monate“ oder „Letzte 2 Jahre“. Entferne unter „Auswählen, was hinein soll“, was du nicht mitnehmen willst, und tippe auf „Weiter“.",
-         "it": "Scegli il «Periodo»: «Tutto», «Ultimi 12 mesi» o «Ultimi 2 anni». In «Scegli cosa includere», togli ciò che non vuoi portare e tocca «Continua»."
+         "pt-PT": "Escolha o «Período»: «Tudo», «Últimos 30 dias», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que não quer levar e toque em «Continuar».",
+         "pt-BR": "Escolha o «Período»: «Tudo», «Últimos 30 dias», «Últimos 12 meses» ou «Últimos 2 anos». Em «Escolher o que entra», tire o que você não quer levar e toque em «Continuar».",
+         "en-US": "Choose the “Period”: “All”, “Past 30 days”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
+         "en-GB": "Choose the “Period”: “All”, “Past 30 days”, “Past 12 months” or “Last 2 years”. In “Choose what to include”, remove what you don't want to take and tap “Continue”.",
+         "es": "Elige el «Período»: «Todo», «Últimos 30 días», «Últimos 12 meses» o «Últimos 2 años». En «Elegir qué se incluye», quita lo que no quieras llevar y toca «Continuar».",
+         "fr": "Choisissez la « Période » : « Tout », « 30 derniers jours », « 12 derniers mois » ou « 2 dernières années ». Dans « Choisir ce qui est inclus », retirez ce que vous ne voulez pas emporter et touchez « Continuer ».",
+         "de": "Wähle den „Zeitraum“: „Alles“, „Letzte 30 Tage“, „Letzte 12 Monate“ oder „Letzte 2 Jahre“. Entferne unter „Auswählen, was hinein soll“, was du nicht mitnehmen willst, und tippe auf „Weiter“.",
+         "it": "Scegli il «Periodo»: «Tutto», «Ultimi 30 giorni», «Ultimi 12 mesi» o «Ultimi 2 anni». In «Scegli cosa includere», togli ciò che non vuoi portare e tocca «Continua»."
         }
        },
        {
@@ -6526,6 +6538,92 @@
          "fr": "L’application garde seulement ce que vous écrivez. C’est votre vétérinaire qui évalue.",
          "de": "Die App speichert nur, was du schreibst. Die Beurteilung übernimmt deine Tierarztpraxis.",
          "it": "L'app conserva solo ciò che scrivi. Chi valuta è il tuo veterinario."
+        }
+       }
+      ]
+     },
+     {
+      "id": "crises",
+      "abrir": "diario",
+      "sin": {
+       "pt-PT": "crise crises epilepsia epilético convulsão convulsões ataque tosse desmaio resumo mês veterinário",
+       "pt-BR": "crise crises epilepsia epilético convulsão convulsões ataque tosse desmaio resumo mês veterinário",
+       "en-US": "attack attacks epilepsy epileptic seizure seizures fit convulsion cough fainting summary month vet",
+       "en-GB": "attack attacks epilepsy epileptic seizure seizures fit convulsion cough fainting summary month vet",
+       "es": "crisis epilepsia epiléptico convulsión convulsiones ataque tos desmayo resumen mes veterinario",
+       "fr": "crise crises épilepsie épileptique convulsion convulsions attaque toux évanouissement résumé mois vétérinaire",
+       "de": "Anfall Anfälle Epilepsie epileptisch Krampf Krampfanfall Husten Ohnmacht Übersicht Monat Tierarzt",
+       "it": "crisi epilessia epilettico convulsione convulsioni attacco tosse svenimento riepilogo mese veterinario"
+      },
+      "p": {
+       "pt-PT": "Como registo uma crise?",
+       "pt-BR": "Como registro uma crise?",
+       "en-US": "How do I log a seizure or another attack?",
+       "en-GB": "How do I log a seizure or another attack?",
+       "es": "¿Cómo registro una crisis?",
+       "fr": "Comment noter une crise ?",
+       "de": "Wie trage ich einen Anfall ein?",
+       "it": "Come registro una crisi?"
+      },
+      "r": [
+       {
+        "texto": {
+         "pt-PT": "Toque em «Saúde» e, em «📔 Diário de saúde», toque em «Registar uma crise».",
+         "pt-BR": "Toque em «Saúde» e, em «📔 Diário de saúde», toque em «Registrar uma crise».",
+         "en-US": "Tap “Health” and, in “📔 Health journal”, tap “Log a seizure or attack”.",
+         "en-GB": "Tap “Health” and, in “📔 Health journal”, tap “Log a seizure or attack”.",
+         "es": "Toca «Salud» y, en «📔 Diario de salud», toca «Registrar una crisis».",
+         "fr": "Touchez « Santé » puis, dans « 📔 Journal de santé », touchez « Noter une crise ».",
+         "de": "Tippe auf „Gesundheit“ und im „📔 Gesundheitstagebuch“ auf „Anfall eintragen“.",
+         "it": "Tocca «Salute» e, in «📔 Diario della salute», tocca «Registra una crisi»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Escreva de que foi e indique o dia, a hora, quanto tempo durou e como lhe pareceu. O que não souber fica em branco.",
+         "pt-BR": "Escreva de que foi e informe o dia, a hora, quanto tempo durou e como pareceu para você. O que você não souber fica em branco.",
+         "en-US": "Write what kind it was and add the day, the time, how long it lasted and how it seemed to you. Leave blank anything you don't know.",
+         "en-GB": "Write what kind it was and add the day, the time, how long it lasted and how it seemed to you. Leave blank anything you don't know.",
+         "es": "Escribe de qué fue e indica el día, la hora, cuánto duró y cómo te pareció. Lo que no sepas queda en blanco.",
+         "fr": "Écrivez de quelle crise il s’agit, puis indiquez le jour, l’heure, la durée et votre impression. Laissez vide ce que vous ne savez pas.",
+         "de": "Schreib, was für ein Anfall es war, und gib Tag, Uhrzeit, Dauer und deinen Eindruck an. Was du nicht weißt, bleibt leer.",
+         "it": "Scrivi di che crisi si tratta e indica il giorno, l’ora, quanto è durata e come ti è sembrata. Quello che non sai resta vuoto."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "As crises com o mesmo nome ficam juntas, por ordem. Enganou-se? Abra o episódio e toque no lápis.",
+         "pt-BR": "As crises com o mesmo nome ficam juntas, em ordem. Errou? Abra o episódio e toque no lápis.",
+         "en-US": "Attacks with the same name are kept together, in order. Made a mistake? Open the episode and tap the pencil.",
+         "en-GB": "Attacks with the same name are kept together, in order. Made a mistake? Open the episode and tap the pencil.",
+         "es": "Las crisis con el mismo nombre quedan juntas, por orden. ¿Te has equivocado? Abre el episodio y toca el lápiz.",
+         "fr": "Les crises du même nom restent ensemble, dans l’ordre. Une erreur ? Ouvrez l’épisode et touchez le crayon.",
+         "de": "Anfälle mit demselben Namen stehen der Reihe nach zusammen. Vertippt? Öffne die Episode und tippe auf den Stift.",
+         "it": "Le crisi con lo stesso nome restano insieme, in ordine. Hai sbagliato? Apri l’episodio e tocca la matita."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Para a consulta, toque em «Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
+         "pt-BR": "Para a consulta, toque em «Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
+         "en-US": "For the visit, tap “Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
+         "en-GB": "For the visit, tap “Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
+         "es": "Para la consulta, toca «Resumen del mes para el veterinario»: un PDF con las crisis y el diario de los últimos 30 días.",
+         "fr": "Pour la consultation, touchez « Résumé du mois pour le vétérinaire » : un PDF avec les crises et le journal des 30 derniers jours.",
+         "de": "Für den Termin tippe auf „Monatsübersicht für den Tierarzt“: ein PDF mit den Anfällen und dem Tagebuch der letzten 30 Tage.",
+         "it": "Per la visita, tocca «Riepilogo del mese per il veterinario»: un PDF con le crisi e il diario degli ultimi 30 giorni."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "A app só guarda o que escreve. Numa crise, fale com o seu veterinário.",
+         "pt-BR": "O app só guarda o que você escreve. Em uma crise, fale com o seu veterinário.",
+         "en-US": "The app only stores what you write. If your pet has an attack, talk to your vet.",
+         "en-GB": "The app only stores what you write. If your pet has an attack, talk to your vet.",
+         "es": "La app solo guarda lo que escribes. En una crisis, habla con tu veterinario.",
+         "fr": "L’appli conserve seulement ce que vous écrivez. En cas de crise, parlez-en à votre vétérinaire.",
+         "de": "Die App speichert nur, was du schreibst. Sprich bei einem Anfall mit deinem Tierarzt.",
+         "it": "L’app conserva solo ciò che scrivi. In caso di crisi, parla con il tuo veterinario."
         }
        }
       ]
