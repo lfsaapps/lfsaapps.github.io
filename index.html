@@ -354,6 +354,7 @@
             <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
             <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6829889489"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
+          <a class="ver" data-apres-sueca href="cartas/apresentacao/">Saber mais →</a>
         </div>
       </article>
 
@@ -826,10 +827,13 @@
   }
   // Página de apresentação da PetCare: uma versão por língua (en = EUA; o site não separa en-GB).
   var APRES = { pt: ["petcare/apresentacao/", "Conhecer a PetCare em detalhe →"], br: ["petcare/apresentacao/pt-br/", "Conhecer o PetCare em detalhe →"], en: ["petcare/apresentacao/en/", "Discover PetCare in detail →"], es: ["petcare/apresentacao/es/", "Conocer PetCare en detalle →"], fr: ["petcare/apresentacao/fr/", "Découvrir PetCare en détail →"], de: ["petcare/apresentacao/de/", "PetCare im Detail kennenlernen →"], it: ["petcare/apresentacao/it/", "Scopri PetCare nel dettaglio →"] };
+  // Página de apresentação da Sueca: uma versão por língua (sem italiano: vai para a inglesa).
+  var APRES_SUECA = { pt: ["cartas/apresentacao/", "Saber mais →"], br: ["cartas/apresentacao/pt-br/", "Saber mais →"], en: ["cartas/apresentacao/en/", "Learn more →"], es: ["cartas/apresentacao/es/", "Saber más →"], fr: ["cartas/apresentacao/fr/", "En savoir plus →"], de: ["cartas/apresentacao/de/", "Mehr erfahren →"], it: ["cartas/apresentacao/en/", "Scopri di più →"] };
   function pôr(l) {
     var br = l === "br", pt = l === "pt" || br;
     html.lang = HTMLLANG[l]; document.title = TITULOS[l];
     var ap = document.querySelector("a[data-apres]"); if (ap) { var A = APRES[l] || APRES.en; var gb = l === "en" && (navigator.languages || [navigator.language]).some(function (x) { return /^en[-_](gb|ie)\b/i.test(x || ""); }); ap.href = gb ? "petcare/apresentacao/en-gb/" : A[0]; ap.textContent = A[1]; ap.hidden = false; var vp = ap.previousElementSibling; if (vp) { vp.dataset.escondida = "1"; vp.hidden = true; } }
+    var as = document.querySelector("a[data-apres-sueca]"); if (as) { var S = APRES_SUECA[l] || APRES_SUECA.en; as.href = S[0]; as.textContent = S[1]; }
     document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (br ? "pt" : l) ? "true" : "false"); });
     document.querySelectorAll("[data-i]").forEach(function (e) {
       var k = e.dataset.k; e.textContent = pt ? ((br && T.br[k]) || k) : ((T[l] && T[l][k]) || T.en[k] || k);
