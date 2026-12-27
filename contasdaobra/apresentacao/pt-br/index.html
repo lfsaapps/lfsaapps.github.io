@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contas da Obra: orçamento em PDF e lucro de cada obra</title>
+<link rel="canonical" href="https://lfsaapps.github.io/contasdaobra/apresentacao/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://lfsaapps.github.io/contasdaobra/apresentacao/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfsaapps.github.io/contasdaobra/apresentacao/pt-br/">
+<link rel="alternate" hreflang="es" href="https://lfsaapps.github.io/contasdaobra/apresentacao/es/">
+<link rel="alternate" hreflang="x-default" href="https://lfsaapps.github.io/contasdaobra/apresentacao/">
+<meta name="description" content="Orçamento em PDF, gastos, horas, calculadoras de material e o lucro de cada obra. Para pintores, pedreiros e eletricistas. Grátis, com anúncios, Android e iPhone.">
+<meta property="og:title" content="Contas da Obra: orçamento em PDF e lucro de cada obra">
+<meta property="og:description" content="Orçamento em PDF, gastos, horas, calculadoras de material e o lucro de cada obra. Para pintores, pedreiros e eletricistas. Grátis, com anúncios, Android e iPhone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lfsaapps.github.io/contasdaobra/apresentacao/pt-br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Contas da Obra">
+<meta property="og:image" content="https://lfsaapps.github.io/contasdaobra/apresentacao/img/pt-br/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contas da Obra">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ec">
+<link rel="icon" href="../img/icone.webp">
+<style>
+  :root {
+    --tinta: #172033; --mudo: #5a6578; --fundo: #f6f3ec; --cartao: #ffffff; --linha: #e7e1d3;
+    --noite: #131c33; --ouro: #ffc233; --raio: 24px;
+    --sombra: 0 1px 2px rgba(23,32,51,.06), 0 12px 32px rgba(23,32,51,.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fundo); line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  ul { list-style: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #2b64f0; outline-offset: 2px; }
+  .saltar { position: absolute; left: -9999px; top: 8px; z-index: 50; background: #fff; padding: 8px 14px; border-radius: 10px; }
+  .saltar:focus { left: 12px; }
+  .tambem { margin-top: 36px; }
+  .tambem h3 { font-size: 22px; margin-bottom: 14px; }
+  .tambem ul { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .tambem li { display: flex; gap: 12px; background: var(--cartao); border: 1px solid var(--linha); border-radius: 18px; padding: 14px 16px; }
+  .tambem li > span { font-size: 24px; line-height: 1.2; }
+  .tambem li p { color: var(--mudo); font-size: 15px; margin-top: 2px; }
+  @media (min-width: 720px) { .desliza { display: none; } }
+  @media (max-width: 719px) { .passo img { width: 52%; max-height: 260px; object-fit: cover; object-position: top; margin-left: auto; margin-right: auto; } }
+  .faixa { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+  /* cabeçalho */
+  .topo { position: sticky; top: 0; z-index: 20; background: rgba(246,243,236,.9); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--linha); }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 20px; font-weight: 900; letter-spacing: -.02em; }
+  .marca img { width: 34px; height: 34px; border-radius: 22%; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .marca small { font-weight: 500; color: var(--mudo); font-size: 14px; }
+  .menu { display: flex; align-items: center; gap: 4px; }
+  .menu a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 8px 12px; border-radius: 999px; }
+  .menu a:hover { background: rgba(23,32,51,.07); }
+  .menu a.cta { background: var(--tinta); color: #fff; }
+
+  /* herói */
+  .heroi { padding: 40px 0 44px; background:
+      radial-gradient(900px 380px at 85% -10%, rgba(255,194,51,.4), transparent 60%),
+      radial-gradient(700px 360px at 0% 10%, rgba(43,100,240,.12), transparent 60%); }
+  .heroi .faixa { display: grid; gap: 30px; align-items: center; }
+  .etiqueta { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7a5a00; background: #fff1c9; border-radius: 999px; padding: 5px 12px; }
+  h1 { font-size: clamp(34px, 8.6vw, 58px); line-height: 1.05; letter-spacing: -.035em; font-weight: 900; margin-top: 14px; }
+  .sub { font-size: clamp(17px, 4.2vw, 20px); color: var(--mudo); margin-top: 16px; max-width: 52ch; }
+  .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  a.loja { display: inline-block; text-decoration: none; background: var(--tinta); color: #fff; border-radius: 14px; padding: 11px 22px; font-weight: 800; font-size: 17px; min-width: 168px; text-align: center; line-height: 1.25; }
+  a.loja small { display: block; font-weight: 600; font-size: 12px; opacity: .8; }
+  a.loja:hover { filter: brightness(1.15); }
+  .gratis { margin-top: 12px; font-weight: 800; font-size: 15px; }
+  .gratis span { color: var(--mudo); font-weight: 600; }
+  .telemovel { justify-self: center; width: min(78%, 300px); }
+  .telemovel img { border-radius: 26px; box-shadow: 0 22px 50px rgba(23,32,51,.28); }
+
+  /* secções */
+  section { padding: 52px 0; }
+  .cab { margin-bottom: 28px; max-width: 62ch; }
+  h2 { font-size: clamp(27px, 6vw, 38px); line-height: 1.1; letter-spacing: -.03em; font-weight: 900; }
+  .cab p { color: var(--mudo); margin-top: 10px; font-size: 17px; }
+
+  /* cartões de funções */
+  .funcoes { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  .funcao { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: 20px; box-shadow: var(--sombra); padding: 20px 20px 22px; display: flex; gap: 16px; align-items: flex-start; }
+  .ico { flex: none; width: 48px; height: 48px; border-radius: 15px; background: #fff1c9; display: grid; place-items: center; font-size: 25px; line-height: 1; }
+  .funcao h3 { font-size: 18px; line-height: 1.25; letter-spacing: -.01em; }
+  .funcao p { color: var(--mudo); font-size: 15px; margin-top: 4px; }
+  .selo { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #7a5a00; background: #ffe69a; border-radius: 999px; padding: 2px 8px; vertical-align: 2px; margin-left: 4px; }
+  .e-mais { margin-top: 22px; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+
+  /* galeria */
+  .galeria { margin-top: 38px; }
+  .galeria h3 { font-size: 20px; letter-spacing: -.02em; margin-bottom: 14px; }
+  .tira { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; -webkit-overflow-scrolling: touch; }
+  .tira figure { flex: none; width: 210px; scroll-snap-align: start; }
+  .tira img { border-radius: 18px; box-shadow: var(--sombra); }
+  .tira figcaption { font-size: 13.5px; font-weight: 700; color: var(--mudo); margin-top: 8px; text-align: center; }
+
+  /* passos */
+  .passos { display: grid; gap: 22px; grid-template-columns: 1fr; counter-reset: p; }
+  .passo { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: var(--raio); box-shadow: var(--sombra); padding: 24px 22px 0; overflow: hidden; display: flex; flex-direction: column; }
+  .passo .num { width: 38px; height: 38px; border-radius: 50%; background: var(--ouro); display: grid; place-items: center; font-weight: 900; font-size: 18px; }
+  .passo h3 { font-size: 21px; letter-spacing: -.02em; margin-top: 12px; }
+  .passo p { color: var(--mudo); margin-top: 6px; font-size: 15.5px; }
+  .passo img { width: 70%; max-width: 230px; margin: 20px auto 0; border-radius: 16px 16px 0 0; box-shadow: 0 -4px 24px rgba(23,32,51,.12); }
+
+  /* confiança */
+  .noite { background: var(--noite); color: #eef1f8; border-radius: 32px; margin: 0 12px; }
+  .noite .faixa { display: grid; gap: 30px; align-items: center; }
+  .noite h2 { color: #fff; }
+  .noite .cab p { color: #aab4cb; }
+  .confianca { display: grid; gap: 14px; margin-top: 4px; }
+  .confianca li { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.13); border-radius: 18px; padding: 16px 18px; }
+  .confianca b { display: block; font-size: 17px; color: var(--ouro); }
+  .confianca span { color: #d3daea; font-size: 15px; }
+  .noite .telemovel { width: min(70%, 250px); }
+  .noite .telemovel img { box-shadow: 0 22px 50px rgba(0,0,0,.45); }
+
+  /* história */
+  .historia { background: var(--cartao); border-radius: var(--raio); box-shadow: var(--sombra); padding: 28px 24px; max-width: 760px; border: 1px solid rgba(23,32,51,.05); }
+  .historia h2 { font-size: clamp(24px, 5.4vw, 32px); }
+  .historia p { margin-top: 14px; font-size: 17px; }
+  .retrato { margin-top: 18px; max-width: 320px; }
+  .retrato img { border-radius: 18px; }
+  .retrato figcaption { margin-top: 6px; font-size: 13px; color: var(--mudo); }
+  @media (min-width: 720px) { .historia { display: grid; grid-template-columns: 1fr 260px; column-gap: 28px; grid-template-rows: auto 1fr; } .historia p { align-self: start; } .historia h2, .historia p { grid-column: 1; } .retrato { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; } }
+  .provisorio { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 800; color: #8a2b00; background: #ffe3d3; border: 1px dashed #d9763f; border-radius: 10px; padding: 6px 10px; }
+
+  /* imprensa */
+  .imprensa-lista { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .imprensa-lista li { background: var(--cartao); border: 1px solid var(--linha); border-radius: 999px; padding: 9px 18px; font-weight: 800; }
+  .imprensa-lista small { font-weight: 600; color: var(--mudo); }
+  .mais-imp { margin-top: 18px; }
+  .mais-imp a { font-weight: 800; }
+
+  /* perguntas */
+  .perguntas { display: grid; gap: 10px; max-width: 820px; }
+  details { background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px; }
+  summary { cursor: pointer; list-style: none; padding: 16px 48px 16px 18px; font-weight: 800; font-size: 16.5px; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 500; color: var(--mudo); }
+  details[open] summary::after { content: "–"; }
+  details p { padding: 0 18px 18px; color: #2c374b; font-size: 15.5px; }
+
+  /* chamada final */
+  .final { text-align: center; padding: 56px 0 64px; }
+  .final .lojas { justify-content: center; }
+  .final p.n { color: var(--mudo); margin-top: 14px; font-size: 14.5px; }
+
+  /* rodapé */
+  footer { background: var(--tinta); color: #d7dceb; padding: 30px 0 36px; font-size: 14.5px; }
+  footer .faixa { display: grid; gap: 14px; }
+  footer a { color: #fff; font-weight: 700; }
+  .redes { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .aviso-vet { opacity: .85; }
+
+  @media (min-width: 720px) {
+    .funcoes { grid-template-columns: 1fr 1fr; }
+    .passos { grid-template-columns: repeat(3, 1fr); }
+    .tira { padding: 4px 0 18px; margin: 0; overflow: visible; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .tira figure { width: auto; }
+  }
+  @media (min-width: 960px) {
+    .heroi { padding: 64px 0 72px; }
+    .heroi .faixa { grid-template-columns: 1.1fr .9fr; gap: 56px; }
+    .funcoes { grid-template-columns: repeat(4, 1fr); }
+    .funcao { flex-direction: column; gap: 14px; }
+    .noite { margin: 0 auto; max-width: 1136px; }
+    .noite .faixa { grid-template-columns: 1.15fr .85fr; gap: 48px; }
+    .noite { padding: 20px 0; }
+  }
+  @media (max-width: 560px) { .menu a:not(.cta) { display: none; } .marca small { display: none; } }
+  .ico { background: #fff0c4; }
+  .heroi { background: radial-gradient(900px 380px at 85% -10%, rgba(240,154,0,.30), transparent 60%), radial-gradient(700px 360px at 0% 10%, rgba(255,201,51,.22), transparent 60%); }
+  h1 { overflow-wrap: break-word; hyphens: manual; }
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Contas da Obra","alternateName":"Contas da Obra: Orçamentos","description":"Orçamento em PDF, gastos, horas, calculadoras de material e o lucro de cada obra. Para pintores, pedreiros e eletricistas. Grátis, com anúncios, Android e iPhone.","url":"https://lfsaapps.github.io/contasdaobra/apresentacao/pt-br/","operatingSystem":"Android, iOS","applicationCategory":"BusinessApplication","inLanguage":"pt-BR","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"installUrl":["https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra","https://apps.apple.com/app/id6833074391"],"author":{"@type":"Organization","name":"LFSA Apps","url":"https://lfsaapps.github.io/","email":"lfsaapps@gmail.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"Como faço um orçamento de pintura em PDF no celular?","acceptedAnswer":{"@type":"Answer","text":"No Contas da Obra você escolhe o cliente, junta os itens (m², hora, diária, unidade ou valor fechado) e o app gera o PDF para enviar pelo WhatsApp. Na versão grátis são 4 orçamentos em PDF por mês; depois, cada vídeo curto libera mais um."}},{"@type":"Question","name":"Qual aplicativo mostra quanto lucrei de verdade em uma obra?","acceptedAnswer":{"@type":"Answer","text":"O Contas da Obra junta o valor orçado, os gastos e as horas, e mostra quanto você ganhou na obra e por hora."}},{"@type":"Question","name":"Como calculo quantos sacos de cimento ou galões de tinta preciso?","acceptedAnswer":{"@type":"Answer","text":"Em “Calcular material” você informa as medidas e o app calcula sacos de cimento e cal, tinta em latas, galões e quartos, piso, argamassa e rejunte, entre outros, com lista de compras. As calculadoras são grátis."}},{"@type":"Question","name":"Quanto devo cobrar por hora?","acceptedAnswer":{"@type":"Answer","text":"O app tem uma calculadora que parte dos seus custos (carro, seguro, ferramentas, contador, INSS) e dos ajudantes. Os valores são indicativos."}},{"@type":"Question","name":"O Contas da Obra emite nota fiscal?","acceptedAnswer":{"@type":"Answer","text":"Não. Ele faz orçamentos e contas; não emite nota fiscal nem recibo e não dá orientação tributária. Confirme os impostos com o seu contador."}},{"@type":"Question","name":"Como controlo quem está me devendo?","acceptedAnswer":{"@type":"Answer","text":"Você registra entradas e parcelas e vê o que falta receber. O lembrete de cobrança vai pelo WhatsApp e é sempre você quem envia."}},{"@type":"Question","name":"O app é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim, com anúncios. Grátis: obras, gastos, horas, clientes, 2 obras em andamento, 4 orçamentos em PDF por mês e todas as calculadoras. O Premium (assinatura opcional, mensal ou anual) tira os anúncios e os limites e inclui o seu logotipo no PDF, o PDF detalhado, o relatório do ano e muito mais."}},{"@type":"Question","name":"Funciona no iPhone e no Android?","acceptedAnswer":{"@type":"Answer","text":"Sim. Está na App Store e no Google Play."}},{"@type":"Question","name":"Meus clientes e valores ficam privados?","acceptedAnswer":{"@type":"Answer","text":"Sim. Ficam no seu celular, criptografados, sem cadastro. Há backup com senha. Os anúncios são do Google; veja a política de privacidade."}},{"@type":"Question","name":"Para quem é e em quais idiomas está?","acceptedAnswer":{"@type":"Answer","text":"Para pintores, pedreiros, eletricistas, encanadores e quem faz reformas. Está em português do Brasil, português de Portugal e espanhol."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"LFSA Apps","url":"https://lfsaapps.github.io/","email":"lfsaapps@gmail.com"}</script>
+</head>
+<body>
+
+<header class="topo">
+  <div class="faixa barra">
+    <a class="marca" href="#topo"><img src="../img/icone.webp" alt="" width="34" height="34">Contas da Obra <small>por LFSA Apps</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#funcoes">Funções</a>
+      <a href="#passos">Como funciona</a>
+      <a href="#perguntas">Perguntas</a>
+      <a class="cta" href="#instalar">Instalar</a>
+    </nav>
+  </div>
+</header>
+
+<a class="saltar" href="#funcoes">Pular para o conteúdo</a>
+<main id="topo">
+
+<div class="heroi">
+  <div class="faixa">
+    <div>
+      <span class="etiqueta">Para quem trabalha com obra</span>
+      <h1>Orçamento em PDF e quanto você lucrou de verdade em cada obra</h1>
+      <p class="sub">Para pintores, pedreiros, eletricistas, encanadores e quem faz reformas. Monte o orçamento em 2 minutos, registre gastos e horas e veja o lucro por obra e por hora.</p>
+      <div class="lojas" id="instalar">
+      <a class="loja" aria-label="Instalar Contas da Obra no Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao">Google Play<small>Android</small></a>
+      <a class="loja" aria-label="Instalar Contas da Obra na App Store (iPhone)" href="https://apps.apple.com/app/id6833074391?ct=site">App Store<small>iPhone</small></a>
+      </div>
+      <p class="gratis">Grátis, com anúncios <span>· Premium opcional</span></p>
+    </div>
+    <div class="telemovel">
+      <img src="../img/pt-br/ecra-1.webp" width="540" height="960" alt="Contas da Obra: Lucro da obra" fetchpriority="high">
+    </div>
+  </div>
+</div>
+
+<section id="funcoes">
+  <div class="faixa">
+    <div class="cab">
+      <h2>Do orçamento ao lucro</h2>
+      <p>Orçamentos, gastos, horas, material e cobranças em um só lugar.</p>
+    </div>
+    <ul class="funcoes">
+      <li class="funcao"><div class="ico" aria-hidden="true">💰</div><div><h3>Lucro real por obra</h3><p>Quanto orçou, quanto gastou, quantas horas trabalhou e quanto ganhou por hora.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">📝</div><div><h3>Orçamento em PDF</h3><p>Itens por m², hora, diária, unidade ou valor fechado, com envio pelo WhatsApp, em PDF ou texto.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🧮</div><div><h3>Calcular material</h3><p>Cimento e cal para parede, reboco, chapisco, contrapiso, concreto, tinta, piso com argamassa e rejunte, drywall, com lista de compras.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">📸</div><div><h3>Gastei</h3><p>Foto da nota: material, combustível por quilômetro, ajudantes.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">⏱️</div><div><h3>Horas</h3><p>Comecei / Terminei: cronômetro de horas por obra.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">📅</div><div><h3>Agenda</h3><p>Visitas, dias de trabalho, idas à loja e cobranças, com lembretes.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🤝</div><div><h3>Quem me deve</h3><p>Entradas, parcelas e lembrete de cobrança pelo WhatsApp, sempre enviado por você.</p></div></li>
+      <li class="funcao"><div class="ico" aria-hidden="true">🔒</div><div><h3>Privado e sem cadastro</h3><p>Clientes e números ficam no celular, criptografados.</p></div></li>
+    </ul>
+    <p class="e-mais">E muito mais.</p>
+    <div class="galeria">
+      <h3>Veja por dentro<span class="desliza"> (deslize →)</span></h3>
+      <div class="tira">
+        <figure><img src="../img/pt-br/ecra-1.webp" width="540" height="960" loading="lazy" decoding="async" alt="Lucro da obra"><figcaption>Lucro da obra</figcaption></figure>
+        <figure><img src="../img/pt-br/ecra-2.webp" width="540" height="960" loading="lazy" decoding="async" alt="Orçamento em PDF"><figcaption>Orçamento em PDF</figcaption></figure>
+        <figure><img src="../img/pt-br/ecra-3.webp" width="540" height="960" loading="lazy" decoding="async" alt="Calculadora de piso"><figcaption>Calculadora de piso</figcaption></figure>
+        <figure><img src="../img/pt-br/ecra-4.webp" width="540" height="960" loading="lazy" decoding="async" alt="Gastei: foto da nota"><figcaption>Gastei: foto da nota</figcaption></figure>
+        <figure><img src="../img/pt-br/ecra-5.webp" width="540" height="960" loading="lazy" decoding="async" alt="Painel"><figcaption>Painel</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="passos" style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab">
+      <h2>Como funciona</h2>
+      <p>Três passos.</p>
+    </div>
+    <div class="passos">
+      <div class="passo" style="padding-bottom:24px">
+        <div class="num">1</div>
+        <h3>Monte o orçamento</h3>
+        <p>Escolha o cliente, junte os itens e envie o PDF. Salve os itens que você mais usa com o seu preço, para não digitar de novo.</p>
+      </div>
+      <div class="passo" style="padding-bottom:24px">
+        <div class="num">2</div>
+        <h3>Registre na obra</h3>
+        <p>Toque em Gastei para as notas e em Comecei para as horas. Junte fotos de antes e depois.</p>
+      </div>
+      <div class="passo" style="padding-bottom:24px">
+        <div class="num">3</div>
+        <h3>Veja o resultado</h3>
+        <p>O app mostra quanto você lucrou nesta obra e por hora, e o relatório do mês.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding:0 0 52px">
+  <div class="noite" style="padding:48px 0">
+    <div class="faixa">
+      <div>
+        <div class="cab">
+          <h2>Por que é diferente</h2>
+          <p>Feito para o seu dia a dia.</p>
+        </div>
+        <ul class="confianca">
+          <li><b>Feito para o Brasil</b><span>Valores em reais, diária, ISS ou sem imposto, CPF/CNPJ no orçamento e Pix como forma de pagamento.</span></li>
+          <li><b>Quanto cobrar por hora</b><span>Calculadora a partir dos seus custos e dos ajudantes.</span></li>
+          <li><b>Guia rápido</b><span>Toque em “Mostrar no app” e o app mostra onde tocar, passo a passo.</span></li>
+          <li><b>Seus dados são seus</b><span>Sem cadastro. Backup com senha (opcional) e backup automático semanal.</span></li>
+          <li><b>Não emite nota fiscal</b><span>Faz orçamentos e contas; não dá orientação tributária.</span></li>
+        </ul>
+        <p style="margin-top:18px;font-weight:800">Serviços extras, fotos de antes e depois, o que “Não inclui” no orçamento, obra criada quando o cliente aprova e muito mais.</p>
+      </div>
+      <div class="telemovel">
+        <img src="../img/pt-br/ecra-2.webp" width="540" height="960" loading="lazy" decoding="async" alt="Orçamento em PDF">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas" style="padding-top:8px">
+  <div class="faixa">
+    <div class="cab">
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="perguntas">
+      <details><summary>Como faço um orçamento de pintura em PDF no celular?</summary><p>No Contas da Obra você escolhe o cliente, junta os itens (m², hora, diária, unidade ou valor fechado) e o app gera o PDF para enviar pelo WhatsApp. Na versão grátis são 4 orçamentos em PDF por mês; depois, cada vídeo curto libera mais um.</p></details>
+      <details><summary>Qual aplicativo mostra quanto lucrei de verdade em uma obra?</summary><p>O Contas da Obra junta o valor orçado, os gastos e as horas, e mostra quanto você ganhou na obra e por hora.</p></details>
+      <details><summary>Como calculo quantos sacos de cimento ou galões de tinta preciso?</summary><p>Em “Calcular material” você informa as medidas e o app calcula sacos de cimento e cal, tinta em latas, galões e quartos, piso, argamassa e rejunte, entre outros, com lista de compras. As calculadoras são grátis.</p></details>
+      <details><summary>Quanto devo cobrar por hora?</summary><p>O app tem uma calculadora que parte dos seus custos (carro, seguro, ferramentas, contador, INSS) e dos ajudantes. Os valores são indicativos.</p></details>
+      <details><summary>O Contas da Obra emite nota fiscal?</summary><p>Não. Ele faz orçamentos e contas; não emite nota fiscal nem recibo e não dá orientação tributária. Confirme os impostos com o seu contador.</p></details>
+      <details><summary>Como controlo quem está me devendo?</summary><p>Você registra entradas e parcelas e vê o que falta receber. O lembrete de cobrança vai pelo WhatsApp e é sempre você quem envia.</p></details>
+      <details><summary>O app é grátis?</summary><p>Sim, com anúncios. Grátis: obras, gastos, horas, clientes, 2 obras em andamento, 4 orçamentos em PDF por mês e todas as calculadoras. O Premium (assinatura opcional, mensal ou anual) tira os anúncios e os limites e inclui o seu logotipo no PDF, o PDF detalhado, o relatório do ano e muito mais.</p></details>
+      <details><summary>Funciona no iPhone e no Android?</summary><p>Sim. Está na App Store e no Google Play.</p></details>
+      <details><summary>Meus clientes e valores ficam privados?</summary><p>Sim. Ficam no seu celular, criptografados, sem cadastro. Há backup com senha. Os anúncios são do Google; veja a política de privacidade.</p></details>
+      <details><summary>Para quem é e em quais idiomas está?</summary><p>Para pintores, pedreiros, eletricistas, encanadores e quem faz reformas. Está em português do Brasil, português de Portugal e espanhol.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="faixa">
+    <h2>Comece pelo próximo orçamento</h2>
+    <div class="lojas">
+      <a class="loja" aria-label="Instalar Contas da Obra no Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao">Google Play<small>Android</small></a>
+      <a class="loja" aria-label="Instalar Contas da Obra na App Store (iPhone)" href="https://apps.apple.com/app/id6833074391?ct=site">App Store<small>iPhone</small></a>
+    </div>
+    <p class="n">Sugestões e críticas são bem-vindas: <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="faixa">
+    <p>Responsável: Luís Almeida (LFSA Apps) · <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p>
+    <p><a href="../../../contasdaobra/">Política de privacidade</a> · <a href="../../../?lang=pt-BR">LFSA Apps</a></p>
+    <p class="aviso-vet">O Contas da Obra faz orçamentos e contas. Não emite nota fiscal nem recibo e não dá orientação tributária. © 2026 LFSA Apps</p>
+  </div>
+</footer>
+
+</body>
+</html>

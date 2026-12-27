@@ -166,6 +166,7 @@
   @media (max-width: 420px) { .faixa { padding: 0 16px; } }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .icones img { transition: none; } }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lfsaapps.github.io/#lfsaapps","name":"LFSA Apps","url":"https://lfsaapps.github.io/","email":"lfsaapps@gmail.com","founder":{"@type":"Person","name":"Luís Almeida"}},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"PetCare","url":"https://lfsaapps.github.io/petcare/apresentacao/"},{"@type":"ListItem","position":2,"name":"MediStock","url":"https://lfsaapps.github.io/medistock/apresentacao/"},{"@type":"ListItem","position":3,"name":"Contas da Obra","url":"https://lfsaapps.github.io/contasdaobra/apresentacao/"},{"@type":"ListItem","position":4,"name":"Sueca & Bisca","url":"https://lfsaapps.github.io/cartas/apresentacao/"},{"@type":"ListItem","position":5,"name":"Terra a Terra","url":"https://lfsaapps.github.io/terraaterra/apresentacao/"},{"@type":"ListItem","position":6,"name":"BancaPro","url":"https://lfsaapps.github.io/bancapro/apresentacao/"}]}]}</script>
 </head>
 <body>
 
@@ -268,6 +269,7 @@
             <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833540416"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
           <a class="ver" hidden data-pagina href="medistock/app/"><span data-i>Página completa da app →</span></a>
+          <a class="ver" data-apres-app="medistock" href="medistock/apresentacao/">Saber mais →</a>
         </div>
       </article>
     </div>
@@ -304,6 +306,7 @@
             <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
             <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6833074391"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
+          <a class="ver" data-apres-app="obra" href="contasdaobra/apresentacao/">Saber mais →</a>
         </div>
       </article>
 
@@ -329,6 +332,7 @@
           <div class="lojas coluna">
             <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.bancapro.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
           </div>
+          <a class="ver" data-apres-app="bancapro" href="bancapro/apresentacao/">Saber mais →</a>
         </div>
       </article>
 
@@ -380,6 +384,7 @@
             <a class="loja" data-play href="https://play.google.com/store/apps/details?id=pt.lfsaapps.terraaterra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg><span><small data-i>Disponível no</small><b>Google Play</b></span></a>
             <a class="loja" data-apple href="https://apps.apple.com/pt/app/id6835124256"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2"/><path d="M8.5 16.5 12 7.5l3.5 9M9.6 13.6h4.8" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small data-i>Descarregar na</small><b>App Store</b></span></a>
           </div>
+          <a class="ver" data-apres-app="terra" href="terraaterra/apresentacao/">Saber mais →</a>
         </div>
       </article>
     </div>
@@ -829,11 +834,15 @@
   var APRES = { pt: ["petcare/apresentacao/", "Conhecer a PetCare em detalhe →"], br: ["petcare/apresentacao/pt-br/", "Conhecer o PetCare em detalhe →"], en: ["petcare/apresentacao/en/", "Discover PetCare in detail →"], es: ["petcare/apresentacao/es/", "Conocer PetCare en detalle →"], fr: ["petcare/apresentacao/fr/", "Découvrir PetCare en détail →"], de: ["petcare/apresentacao/de/", "PetCare im Detail kennenlernen →"], it: ["petcare/apresentacao/it/", "Scopri PetCare nel dettaglio →"] };
   // Página de apresentação da Sueca: uma versão por língua (sem italiano: vai para a inglesa).
   var APRES_SUECA = { pt: ["cartas/apresentacao/", "Saber mais →"], br: ["cartas/apresentacao/pt-br/", "Saber mais →"], en: ["cartas/apresentacao/en/", "Learn more →"], es: ["cartas/apresentacao/es/", "Saber más →"], fr: ["cartas/apresentacao/fr/", "En savoir plus →"], de: ["cartas/apresentacao/de/", "Mehr erfahren →"], it: ["cartas/apresentacao/en/", "Scopri di più →"] };
+  // Páginas de apresentação das outras apps. Línguas sem página: Contas da Obra esconde a ligação; Terra a Terra é só em português.
+  var APRES_APPS = { medistock: { dir: "medistock", l: { pt: "", br: "pt-br/", en: "en/", es: "es/", fr: "fr/", de: "de/", it: "en/" } }, obra: { dir: "contasdaobra", l: { pt: "", br: "pt-br/", es: "es/" } }, bancapro: { dir: "bancapro", l: { pt: "", br: "", en: "en/", es: "es/", fr: "fr/", de: "de/", it: "en/" } }, terra: { dir: "terraaterra", l: { pt: "", br: "", en: "", es: "", fr: "", de: "", it: "" } } };
+  var SABER = { pt: "Saber mais →", br: "Saber mais →", en: "Learn more →", es: "Saber más →", fr: "En savoir plus →", de: "Mehr erfahren →", it: "Scopri di più →" };
   function pôr(l) {
     var br = l === "br", pt = l === "pt" || br;
     html.lang = HTMLLANG[l]; document.title = TITULOS[l];
     var ap = document.querySelector("a[data-apres]"); if (ap) { var A = APRES[l] || APRES.en; var gb = l === "en" && (navigator.languages || [navigator.language]).some(function (x) { return /^en[-_](gb|ie)\b/i.test(x || ""); }); ap.href = gb ? "petcare/apresentacao/en-gb/" : A[0]; ap.textContent = A[1]; ap.hidden = false; var vp = ap.previousElementSibling; if (vp) { vp.dataset.escondida = "1"; vp.hidden = true; } }
     var as = document.querySelector("a[data-apres-sueca]"); if (as) { var S = APRES_SUECA[l] || APRES_SUECA.en; as.href = S[0]; as.textContent = S[1]; }
+    document.querySelectorAll("a[data-apres-app]").forEach(function (a) { var P = APRES_APPS[a.dataset.apresApp], c = P.l[l]; a.hidden = c === undefined; if (a.hidden) return; a.href = P.dir + "/apresentacao/" + c; a.textContent = SABER[l] || SABER.en; var vp = a.previousElementSibling; if (vp && vp.hasAttribute("data-pagina")) { vp.dataset.escondida = "1"; vp.hidden = true; } });
     document.querySelectorAll("#lingua button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.l === (br ? "pt" : l) ? "true" : "false"); });
     document.querySelectorAll("[data-i]").forEach(function (e) {
       var k = e.dataset.k; e.textContent = pt ? ((br && T.br[k]) || k) : ((T[l] && T[l][k]) || T.en[k] || k);

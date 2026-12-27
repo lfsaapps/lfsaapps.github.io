@@ -19,30 +19,31 @@
 - App Store: https://apps.apple.com/app/id6829889489
 
 ### MediStock
-- Medication reminder with spoken alarm, stock of medicine boxes, appointments and exams, PDF report for the doctor. It is not a medical device.
-- For people who take medication and those who care for them. Android and iPhone. Free with ads; optional Premium subscription.
-- Page: https://lfsaapps.github.io/#medistock
+- Medication reminder that keeps count of medicine boxes and warns before they run out, reads a medicine box with the camera, keeps appointments and tests, logs blood pressure and blood sugar, tracks health costs and makes a PDF report for the doctor. Optional "Care from a distance" lets a family member see whether a dose was taken. It is not a medical device.
+- For people who take medication and those who care for them. Android (spoken alarm) and iPhone (notification). Free with ads; optional Premium subscription. Data encrypted on the phone, no account. Languages: English, Portuguese (Portugal and Brazil), Spanish, French, German.
+- Page: https://lfsaapps.github.io/medistock/apresentacao/en/
 - Google Play: https://play.google.com/store/apps/details?id=pt.medistock.app
 - App Store: https://apps.apple.com/app/id6833540416
 
 ### Contas da Obra
-- Quotes in PDF, expenses, hours and profit per job, plus paint and tile calculators.
-- For painters, builders, electricians and renovation workers. Android and iPhone. Free with ads; optional Premium subscription.
-- Page: https://lfsaapps.github.io/#obra
+- Quotes in PDF sent by WhatsApp, expenses with receipt photos, hours, money owed, real profit per job and per hour, and free material calculators (paint, tiles, bricks, concrete, drywall). It does not issue invoices.
+- For painters, builders, electricians, plumbers and renovation workers in Portugal, Brazil and Spain. Android and iPhone. Free with ads; optional Premium subscription. Languages: European Portuguese, Brazilian Portuguese, Spanish.
+- Page (Spanish): https://lfsaapps.github.io/contasdaobra/apresentacao/es/
+- Page (Portuguese): https://lfsaapps.github.io/contasdaobra/apresentacao/
 - Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra
 - App Store: https://apps.apple.com/app/id6833074391
 
 ### Terra a Terra
-- Word game in European Portuguese: a journey through the 308 municipalities of Portugal, each giving an illustrated stamp, with a new daily challenge.
-- For word game players, age 13+. Android and iPhone. Free with ads, no in-app purchases.
-- Page: https://lfsaapps.github.io/#terra
+- Word game in European Portuguese: a journey through the 308 municipalities of Portugal (924 games), each giving an illustrated stamp, with a new daily challenge.
+- For word game players, age 13+. Android and iPhone. Free with ads, no in-app purchases, no account.
+- Page: https://lfsaapps.github.io/terraaterra/apresentacao/
 - Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.terraaterra
 - App Store: https://apps.apple.com/app/id6835124256
 
 ### BancaPro
-- Record keeping and bankroll management notebook for sports bets, with statistics, spending limits and voluntary break. It is not a bookmaker: no bets are placed in the app.
-- Adults only (18+). Android only. Not available in Brazil. Free; optional Premium subscription.
-- Page: https://lfsaapps.github.io/#bancapro
+- Record keeping and bankroll management notebook for sports bets: real profit and loss, statistics by sport, league, team and sportsbook, bet slip reader, spending limits and voluntary break. It is not a bookmaker: no bets are placed in the app, and it gives no tips.
+- Adults only (18+). Android only. Not available in Brazil. Free with ads; optional Premium subscription.
+- Page: https://lfsaapps.github.io/bancapro/apresentacao/en/
 - Google Play: https://play.google.com/store/apps/details?id=pt.bancapro.app
 
 ## Português
@@ -51,7 +52,7 @@ A LFSA Apps é Luís Almeida, programador independente em Portugal, que faz apli
 
 - **PetCare**: caderneta de saúde do cão, do gato e de outros animais, com lembretes de vacinas, desparasitações e medicação e cartaz «Animal perdido». Android e iPhone. Grátis com anúncios, Premium opcional. Não substitui o médico veterinário. https://lfsaapps.github.io/petcare/apresentacao/
 - **Sueca & Bisca**: oito jogos (Sueca, Bisca, Copas, Truco, Sobe e Desce, Oito Maluco, Peixinho e Dominó), contra o computador ou com amigos por código de sala. Android e iPhone. Grátis com anúncios, sem compras na app e sem dinheiro a sério. https://lfsaapps.github.io/cartas/apresentacao/
-- **MediStock**: alarme de medicamentos com voz, stock das caixas, consultas e relatório em PDF. Android e iPhone. Grátis com anúncios, Premium opcional. Não é um dispositivo médico. https://lfsaapps.github.io/#medistock
-- **Contas da Obra**: orçamentos em PDF, gastos, horas e lucro de cada obra, para pintores, pedreiros, eletricistas e remodelações. Android e iPhone. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/#obra
-- **Terra a Terra**: jogo de palavras em português de Portugal pelos 308 concelhos. Android e iPhone. Grátis com anúncios, sem compras. https://lfsaapps.github.io/#terra
-- **BancaPro**: caderno de registo e gestão de banca de apostas desportivas. Não é uma casa de apostas: na app não se aposta. Só para maiores de 18 anos, só Android, não disponível no Brasil. Grátis, Premium opcional. https://lfsaapps.github.io/#bancapro
+- **MediStock**: lembrete de medicamentos com stock das caixas, leitura da caixa com a câmara, consultas, tensão e glicemia, gastos com a saúde e relatório em PDF. Android (alarme com voz) e iPhone (notificação). Grátis com anúncios, Premium opcional. Não é um dispositivo médico. https://lfsaapps.github.io/medistock/apresentacao/
+- **Contas da Obra**: orçamentos em PDF, gastos, horas, quem deve e lucro de cada obra, com calculadoras de material, para pintores, pedreiros, eletricistas, canalizadores e remodelações. Não emite faturas. Android e iPhone. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/contasdaobra/apresentacao/
+- **Terra a Terra**: jogo de palavras em português de Portugal pelos 308 concelhos, com selos ilustrados. Para maiores de 13 anos. Android e iPhone. Grátis com anúncios, sem compras. https://lfsaapps.github.io/terraaterra/apresentacao/
+- **BancaPro**: caderno de registo e gestão de banca de apostas desportivas. Não é uma casa de apostas: na app não se aposta. Só para maiores de 18 anos, só Android, não disponível no Brasil. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/bancapro/apresentacao/
