@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-19",
+ "atualizado": "2026-12-27",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -4835,7 +4835,7 @@
  ],
  "guia": {
   "app": [
-   "0.9.1"
+   "0.9.2"
   ],
   "seccoes": [
    {
@@ -4875,6 +4875,66 @@
        "it": "Cosa c'è di nuovo in questa versione?"
       },
       "r": [
+       {
+        "texto": {
+         "pt-PT": "«Agenda»: três botões, «Hoje», «Próximos 7 dias» e «Mais tarde». Abre sempre em «Hoje».",
+         "pt-BR": "«Agenda»: três botões, «Hoje», «Próximos 7 dias» e «Mais tarde». Abre sempre em «Hoje».",
+         "en-US": "“Schedule”: three buttons, “Today”, “Next 7 days” and “Later”. It always opens on “Today”.",
+         "en-GB": "“Schedule”: three buttons, “Today”, “Next 7 days” and “Later”. It always opens on “Today”.",
+         "es": "«Agenda»: tres botones, «Hoy», «Próximos 7 días» y «Más adelante». Se abre siempre en «Hoy».",
+         "fr": "« Agenda » : trois boutons, « Aujourd’hui », « 7 prochains jours » et « Plus tard ». Il s’ouvre toujours sur « Aujourd’hui ».",
+         "de": "„Termine“: drei Schaltflächen, „Heute“, „Nächste 7 Tage“ und „Später“. Es öffnet sich immer mit „Heute“.",
+         "it": "«Agenda»: tre pulsanti, «Oggi», «Prossimi 7 giorni» e «Più tardi». Si apre sempre su «Oggi»."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Em «Já dei», nas desparasitações, pode escrever qual foi o produto. Fica no histórico de aplicações.",
+         "pt-BR": "Em «Já apliquei», nos vermífugos e antipulgas, você pode escrever qual foi o produto. Fica no histórico de aplicações.",
+         "en-US": "In “Given”, for dewormings and flea treatments, you can write which product it was. It stays in the treatment history.",
+         "en-GB": "In “Given”, for wormings and flea treatments, you can write which product it was. It stays in the treatment history.",
+         "es": "En «Ya lo di», en las desparasitaciones, puedes escribir qué producto fue. Queda en el historial de tratamientos.",
+         "fr": "Dans « C’est fait », pour les antiparasitaires, vous pouvez écrire quel produit vous avez donné. Il reste dans l’historique des soins.",
+         "de": "Unter „Gegeben“ kannst du bei Entwurmungen und Parasitenmitteln eintragen, welches Produkt es war. Es bleibt im Behandlungsverlauf.",
+         "it": "In «Dato», per gli antiparassitari, puoi scrivere che prodotto era. Resta nello storico dei trattamenti."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Deu o mesmo a vários animais? Em «Já dei», marque-os em «Também dei a:» e fica registado para todos.",
+         "pt-BR": "Aplicou o mesmo em vários pets? Em «Já apliquei», marque-os em «Também apliquei em:» e fica registrado para todos.",
+         "en-US": "Gave the same to several pets? In “Given”, tick them under “I also gave it to:” and it is logged for all of them.",
+         "en-GB": "Gave the same to several pets? In “Given”, tick them under “I also gave it to:” and it is logged for all of them.",
+         "es": "¿Les diste lo mismo a varios animales? En «Ya lo di», márcalos en «También se lo di a:» y queda registrado para todos.",
+         "fr": "Vous avez donné la même chose à plusieurs animaux ? Dans « C’est fait », cochez-les sous « Je l’ai aussi donné à : » et c’est noté pour tous.",
+         "de": "Mehreren Tieren dasselbe gegeben? Hake sie unter „Gegeben“ bei „Auch gegeben an:“ an, dann ist es für alle eingetragen.",
+         "it": "Hai dato lo stesso a più animali? In «Dato», selezionali in «L’ho dato anche a:» e viene registrato per tutti."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Uma caixa para vários animais: em «Doses em casa», marque «Esta caixa também é de:». Cada «Já dei» desconta para todos.",
+         "pt-BR": "Uma caixa para vários pets: em «Doses em casa», marque «Esta caixa também é de:». Cada «Já apliquei» desconta para todos.",
+         "en-US": "One box for several pets: in “Doses at home”, tick “This box is also for:”. Every “Given” counts down for all of them.",
+         "en-GB": "One box for several pets: in “Doses at home”, tick “This box is also for:”. Every “Given” counts down for all of them.",
+         "es": "Una caja para varios animales: en «Dosis en casa», marca «Esta caja también es de:». Cada «Ya lo di» descuenta para todos.",
+         "fr": "Une boîte pour plusieurs animaux : dans « Doses à la maison », cochez « Cette boîte est aussi pour : ». Chaque « C’est fait » est décompté pour tous.",
+         "de": "Eine Packung für mehrere Tiere: Hake unter „Dosen zu Hause“ „Diese Packung ist auch für:“ an. Jedes „Gegeben“ zählt für alle herunter.",
+         "it": "Una confezione per più animali: in «Dosi in casa», seleziona «Questa confezione è anche di:». Ogni «Dato» scala per tutti."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Cartaz «Animal perdido»: pode levar tiras com o telefone para arrancar.",
+         "pt-BR": "Cartaz «Pet perdido»: pode ter tiras com o telefone para destacar.",
+         "en-US": "“Lost pet” poster: it can have tear-off strips with the phone number.",
+         "en-GB": "“Lost pet” poster: it can have tear-off strips with the phone number.",
+         "es": "Cartel «Animal perdido»: puede llevar tiras con el teléfono para arrancar.",
+         "fr": "Affiche « Animal perdu » : elle peut avoir des languettes détachables avec le téléphone.",
+         "de": "Plakat „Tier vermisst“: auf Wunsch mit Abreißzetteln mit der Telefonnummer.",
+         "it": "Volantino «Animale smarrito»: può avere strisce da strappare con il telefono."
+        }
+       },
        {
         "texto": {
          "pt-PT": "Crises: em «Saúde», registe o dia, a hora e quanto tempo durou cada uma.",
@@ -4921,42 +4981,6 @@
          "fr": "Dans « Santé », l’historique des soins : vaccins, antiparasitaires et consultations déjà faits.",
          "de": "Unter „Gesundheit“ der Behandlungsverlauf: erledigte Impfungen, Entwurmungen und Tierarztbesuche.",
          "it": "In «Salute», lo storico dei trattamenti: vaccini, antiparassitari e visite già fatti."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "«Como correu o dia?», no «Diário de saúde»: um toque por dia numa cara. Em «Ver como tem andado» vê o gráfico.",
-         "pt-BR": "«Como foi o dia?», no «Diário de saúde»: um toque por dia em uma carinha. Em «Ver como tem andado» você vê o gráfico.",
-         "en-US": "“How was their day?”, in the “Health journal”: one tap a day on a face. In “See how things have been” you see the chart.",
-         "en-GB": "“How was their day?”, in the “Health journal”: one tap a day on a face. In “See how things have been” you see the chart.",
-         "es": "«¿Qué tal ha ido el día?», en el «Diario de salud»: un toque al día en una carita. En «Ver cómo ha estado» ves el gráfico.",
-         "fr": "« Comment s’est passée la journée ? », dans le « Journal de santé » : un toucher par jour sur un visage. Dans « Voir l’évolution », vous voyez le graphique.",
-         "de": "„Wie war der Tag?“ im „Gesundheitstagebuch“: einmal am Tag auf ein Gesicht tippen. Unter „Verlauf ansehen“ siehst du die Grafik.",
-         "it": "«Com’è andata la giornata?», nel «Diario della salute»: un tocco al giorno su una faccina. In «Vedi come è andata» vedi il grafico."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "«Quanto custou?»: ao registar uma vacina ou uma consulta já dada, escreva o valor. Fica logo nas «Despesas».",
-         "pt-BR": "«Quanto custou?»: ao registrar uma vacina ou uma consulta já realizada, escreva o valor. Ele vai direto para as «Despesas».",
-         "en-US": "“How much did it cost?”: when you log a vaccine or a visit that has already happened, type the amount. It goes straight into “Expenses”.",
-         "en-GB": "“How much did it cost?”: when you log a vaccine or a visit that has already happened, type the amount. It goes straight into “Expenses”.",
-         "es": "«¿Cuánto costó?»: al registrar una vacuna o una consulta ya realizada, escribe el importe. Pasa enseguida a «Gastos».",
-         "fr": "« Combien cela a coûté ? » : en enregistrant un vaccin ou une consultation déjà faite, saisissez le montant. Il apparaît aussitôt dans « Dépenses ».",
-         "de": "„Was hat es gekostet?“: Wenn du eine Impfung oder einen schon erledigten Besuch einträgst, schreibe den Betrag. Er erscheint sofort unter „Ausgaben“.",
-         "it": "«Quanto è costato?»: quando registri un vaccino o una visita già fatta, scrivi l’importo. Compare subito nelle «Spese»."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "«Fotografia ou PDF»: junte a receita, o selo da vacina ou a fatura ao próprio registo.",
-         "pt-BR": "«Foto ou PDF»: anexe a receita, o selo da vacina ou a nota fiscal ao próprio registro.",
-         "en-US": "“Photo or PDF”: attach the prescription, the vaccine sticker or the invoice to the entry itself.",
-         "en-GB": "“Photo or PDF”: attach the prescription, the vaccine sticker or the invoice to the entry itself.",
-         "es": "«Foto o PDF»: adjunta la receta, la etiqueta de la vacuna o la factura al propio registro.",
-         "fr": "« Photo ou PDF » : joignez l’ordonnance, l’étiquette du vaccin ou la facture à l’entrée elle-même.",
-         "de": "„Foto oder PDF“: Hänge das Rezept, den Impfaufkleber oder die Rechnung an den Eintrag selbst.",
-         "it": "«Foto o PDF»: allega la ricetta, il bollino del vaccino o la fattura alla registrazione stessa."
         }
        }
       ]
