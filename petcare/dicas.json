@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-27",
+ "atualizado": "2026-12-28",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -4835,7 +4835,7 @@
  ],
  "guia": {
   "app": [
-   "0.9.2"
+   "0.9.3"
   ],
   "seccoes": [
    {
@@ -4875,6 +4875,54 @@
        "it": "Cosa c'è di nuovo in questa versione?"
       },
       "r": [
+       {
+        "texto": {
+         "pt-PT": "Cópia de segurança: já aguenta muitas mais fotografias e documentos.",
+         "pt-BR": "Backup: agora aguenta muito mais fotos e documentos.",
+         "en-US": "Backup: it now copes with many more photos and documents.",
+         "en-GB": "Backup: it now copes with many more photos and documents.",
+         "es": "Copia de seguridad: ahora admite muchas más fotos y documentos.",
+         "fr": "Sauvegarde : elle accepte désormais beaucoup plus de photos et de documents.",
+         "de": "Sicherung: Jetzt klappt sie auch mit viel mehr Fotos und Dokumenten.",
+         "it": "Backup: ora regge molte più foto e documenti."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "«Saúde»: toque no título de cada parte para a abrir ou fechar.",
+         "pt-BR": "«Saúde»: toque no título de cada parte para abrir ou fechar.",
+         "en-US": "“Health”: tap the title of each section to open or close it.",
+         "en-GB": "“Health”: tap the title of each section to open or close it.",
+         "es": "«Salud»: toca el título de cada apartado para abrirlo o cerrarlo.",
+         "fr": "« Santé » : touchez le titre de chaque partie pour l’ouvrir ou la fermer.",
+         "de": "„Gesundheit“: Tippe auf den Titel eines Abschnitts, um ihn zu öffnen oder zu schließen.",
+         "it": "«Salute»: tocca il titolo di ogni sezione per aprirla o chiuderla."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Doses do mesmo medicamento juntas por mês, no histórico e no PDF. Toque na linha para ver os dias.",
+         "pt-BR": "Doses do mesmo medicamento agrupadas por mês, no histórico e no PDF. Toque na linha para ver os dias.",
+         "en-US": "Doses of the same medicine grouped by month, in the history and in the PDF. Tap the line to see the days.",
+         "en-GB": "Doses of the same medicine grouped by month, in the history and in the PDF. Tap the line to see the days.",
+         "es": "Las dosis del mismo medicamento, agrupadas por mes en el historial y en el PDF. Toca la línea para ver los días.",
+         "fr": "Les doses du même médicament sont regroupées par mois, dans l’historique et le PDF. Touchez la ligne pour voir les jours.",
+         "de": "Dosen desselben Medikaments sind im Verlauf und im PDF nach Monat zusammengefasst. Tippe auf die Zeile, um die Tage zu sehen.",
+         "it": "Dosi dello stesso farmaco raggruppate per mese, nello storico e nel PDF. Tocca la riga per vedere i giorni."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "O histórico de aplicações está só em «Saúde». Na «Agenda» há uma ligação para lá.",
+         "pt-BR": "O histórico de aplicações agora fica só em «Saúde». Na «Agenda» há um link para lá.",
+         "en-US": "The treatment history is now only in “Health”. “Schedule” has a link to it.",
+         "en-GB": "The treatment history is now only in “Health”. “Schedule” has a link to it.",
+         "es": "El historial de tratamientos está solo en «Salud». En la «Agenda» hay un enlace para verlo.",
+         "fr": "L’historique des soins se trouve uniquement dans « Santé ». L’« Agenda » contient un lien pour y accéder.",
+         "de": "Der Behandlungsverlauf steht nur noch unter „Gesundheit“. In „Termine“ führt ein Link dorthin.",
+         "it": "Lo storico dei trattamenti è solo in «Salute». Nell’«Agenda» c’è un link per arrivarci."
+        }
+       },
        {
         "texto": {
          "pt-PT": "«Agenda»: três botões, «Hoje», «Próximos 7 dias» e «Mais tarde». Abre sempre em «Hoje».",
@@ -4969,18 +5017,6 @@
          "fr": "Avec plusieurs animaux, chaque carte de l’« Agenda » affiche la photo et le nom de l’animal.",
          "de": "Bei mehreren Tieren zeigt jede Karte unter „Termine“ Foto und Namen des Tieres.",
          "it": "Con più animali, ogni scheda dell’«Agenda» mostra la foto e il nome dell’animale."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "Em «Saúde», o histórico de aplicações: vacinas, desparasitações e consultas já feitas.",
-         "pt-BR": "Em «Saúde», o histórico de aplicações: vacinas, vermífugos e consultas já feitas.",
-         "en-US": "In “Health”, the treatment history: vaccines, deworming and vet visits already done.",
-         "en-GB": "In “Health”, the treatment history: vaccines, worming and vet visits already done.",
-         "es": "En «Salud», el historial de tratamientos: vacunas, desparasitaciones y consultas ya hechas.",
-         "fr": "Dans « Santé », l’historique des soins : vaccins, antiparasitaires et consultations déjà faits.",
-         "de": "Unter „Gesundheit“ der Behandlungsverlauf: erledigte Impfungen, Entwurmungen und Tierarztbesuche.",
-         "it": "In «Salute», lo storico dei trattamenti: vaccini, antiparassitari e visite già fatti."
         }
        }
       ]
