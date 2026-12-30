@@ -8,6 +8,7 @@
 - Health record for dogs, cats and other pets: vaccines, deworming and medication reminders, weight, vet visits, PDF record and a "lost pet" poster. It does not replace a vet.
 - For pet owners. Android and iPhone. Free with ads; optional Premium subscription.
 - Page: https://lfsaapps.github.io/petcare/apresentacao/en/
+- Spanish guide to the animal registration rules in Spain (RD 986/2026, Ley 7/2023): https://lfsaapps.github.io/petcare/apresentacao/es/registro-animales-2027/
 - Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.petcare
 - App Store: https://apps.apple.com/app/id6829416820
 
