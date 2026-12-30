@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-30",
  "gerado_por": "PetCare scripts/gerar-dicas-json.mjs (não editar à mão: editar www/js/conteudo/*.js e as traduções e voltar a gerar)",
  "quiz": [
   {
@@ -4835,7 +4835,7 @@
  ],
  "guia": {
   "app": [
-   "0.9.3"
+   "0.9.4"
   ],
   "seccoes": [
    {
@@ -4875,6 +4875,42 @@
        "it": "Cosa c'è di nuovo in questa versione?"
       },
       "r": [
+       {
+        "texto": {
+         "pt-PT": "O que regista fica guardado de forma mais segura, mesmo que a app se feche de repente.",
+         "pt-BR": "O que você registra fica salvo com mais segurança, mesmo que o app feche de repente.",
+         "en-US": "What you record is now saved more safely, even if the app closes suddenly.",
+         "en-GB": "What you record is now saved more safely, even if the app closes suddenly.",
+         "es": "Lo que registras se guarda de forma más segura, aunque la app se cierre de repente.",
+         "fr": "Ce que vous notez est enregistré de façon plus sûre, même si l’app se ferme soudainement.",
+         "de": "Deine Einträge werden jetzt sicherer gespeichert, auch wenn sich die App plötzlich schließt.",
+         "it": "Ciò che registri viene salvato in modo più sicuro, anche se l’app si chiude all’improvviso."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "Cópia automática: uma cópia só com os dados já não substitui as completas, com fotografias e documentos.",
+         "pt-BR": "Backup automático: um backup só com os dados não substitui mais os completos, com fotos e documentos.",
+         "en-US": "Automatic backup: a data-only backup no longer replaces the full ones, with photos and documents.",
+         "en-GB": "Automatic backup: a data-only backup no longer replaces the full ones, with photos and documents.",
+         "es": "Copia automática: una copia solo con los datos ya no sustituye a las completas, con fotos y documentos.",
+         "fr": "Sauvegarde automatique : une sauvegarde des données seules ne remplace plus les complètes, avec photos et documents.",
+         "de": "Automatische Sicherung: Eine Sicherung nur mit den Daten ersetzt nicht mehr die vollständigen mit Fotos und Dokumenten.",
+         "it": "Backup automatico: un backup con i soli dati non sostituisce più quelli completi, con foto e documenti."
+        }
+       },
+       {
+        "texto": {
+         "pt-PT": "«Ver todos os tratamentos» abre logo na parte da «Agenda» onde os há.",
+         "pt-BR": "«Ver todos os tratamentos» abre direto na parte da «Agenda» em que eles estão.",
+         "en-US": "“See all treatments” opens straight at the part of “Schedule” that has them.",
+         "en-GB": "“See all treatments” opens straight at the part of “Schedule” that has them.",
+         "es": "«Ver todos los tratamientos» se abre directamente en la parte de la «Agenda» donde los hay.",
+         "fr": "« Voir tous les soins » s’ouvre directement dans la partie de l’« Agenda » qui en contient.",
+         "de": "„Alle Behandlungen ansehen“ öffnet gleich den Teil von „Termine“, in dem welche stehen.",
+         "it": "«Vedi tutti i trattamenti» si apre subito nella parte dell’«Agenda» in cui ce ne sono."
+        }
+       },
        {
         "texto": {
          "pt-PT": "Cópia de segurança: já aguenta muitas mais fotografias e documentos.",
@@ -4981,42 +5017,6 @@
          "fr": "Affiche « Animal perdu » : elle peut avoir des languettes détachables avec le téléphone.",
          "de": "Plakat „Tier vermisst“: auf Wunsch mit Abreißzetteln mit der Telefonnummer.",
          "it": "Volantino «Animale smarrito»: può avere strisce da strappare con il telefono."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "Crises: em «Saúde», registe o dia, a hora e quanto tempo durou cada uma.",
-         "pt-BR": "Crises: em «Saúde», registre o dia, a hora e quanto tempo durou cada uma.",
-         "en-US": "Seizures and other attacks: in “Health”, log the day, the time and how long each one lasted.",
-         "en-GB": "Seizures and other attacks: in “Health”, log the day, the time and how long each one lasted.",
-         "es": "Crisis: en «Salud», registra el día, la hora y cuánto duró cada una.",
-         "fr": "Crises : dans « Santé », notez le jour, l’heure et la durée de chacune.",
-         "de": "Anfälle: Trag unter „Gesundheit“ Tag, Uhrzeit und Dauer ein.",
-         "it": "Crisi: in «Salute», registra il giorno, l’ora e quanto è durata ognuna."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "«Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
-         "pt-BR": "«Resumo do mês para o veterinário»: um PDF com as crises e o diário dos últimos 30 dias.",
-         "en-US": "“Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
-         "en-GB": "“Monthly summary for the vet”: a PDF with the attacks and the journal for the past 30 days.",
-         "es": "«Resumen del mes para el veterinario»: un PDF con las crisis y el diario de los últimos 30 días.",
-         "fr": "« Résumé du mois pour le vétérinaire » : un PDF avec les crises et le journal des 30 derniers jours.",
-         "de": "„Monatsübersicht für den Tierarzt“: ein PDF mit den Anfällen und dem Tagebuch der letzten 30 Tage.",
-         "it": "«Riepilogo del mese per il veterinario»: un PDF con le crisi e il diario degli ultimi 30 giorni."
-        }
-       },
-       {
-        "texto": {
-         "pt-PT": "Com vários animais, cada cartão da «Agenda» mostra a foto e o nome do animal.",
-         "pt-BR": "Com vários pets, cada cartão da «Agenda» mostra a foto e o nome do pet.",
-         "en-US": "With several pets, every card in the “Schedule” shows the pet's photo and name.",
-         "en-GB": "With several pets, every card in the “Schedule” shows the pet's photo and name.",
-         "es": "Con varios animales, cada tarjeta de la «Agenda» muestra la foto y el nombre del animal.",
-         "fr": "Avec plusieurs animaux, chaque carte de l’« Agenda » affiche la photo et le nom de l’animal.",
-         "de": "Bei mehreren Tieren zeigt jede Karte unter „Termine“ Foto und Namen des Tieres.",
-         "it": "Con più animali, ogni scheda dell’«Agenda» mostra la foto e il nome dell’animale."
         }
        }
       ]
