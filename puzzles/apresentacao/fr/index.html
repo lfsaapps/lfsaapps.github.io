@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puzzles et Différences : puzzles et jeu des différences sur mobile</title>
+<link rel="canonical" href="https://lfsaapps.github.io/puzzles/apresentacao/fr/">
+<link rel="alternate" hreflang="pt-PT" href="https://lfsaapps.github.io/puzzles/apresentacao/">
+<link rel="alternate" hreflang="pt-BR" href="https://lfsaapps.github.io/puzzles/apresentacao/pt-br/">
+<link rel="alternate" hreflang="en" href="https://lfsaapps.github.io/puzzles/apresentacao/en/">
+<link rel="alternate" hreflang="es" href="https://lfsaapps.github.io/puzzles/apresentacao/es/">
+<link rel="alternate" hreflang="fr" href="https://lfsaapps.github.io/puzzles/apresentacao/fr/">
+<link rel="alternate" hreflang="de" href="https://lfsaapps.github.io/puzzles/apresentacao/de/">
+<link rel="alternate" hreflang="it" href="https://lfsaapps.github.io/puzzles/apresentacao/it/">
+<link rel="alternate" hreflang="x-default" href="https://lfsaapps.github.io/puzzles/apresentacao/en/">
+<meta name="description" content="Assemblez des puzzles de 9 à 64 pièces et trouvez les différences entre deux images. Plus de 140 images : tableaux célèbres, animaux, gastronomie, pays et bien plus. Gratuit sur Android, avec publicités.">
+<meta property="og:title" content="Puzzles et Différences : puzzles et jeu des différences sur mobile">
+<meta property="og:description" content="Assemblez des puzzles de 9 à 64 pièces et trouvez les différences entre deux images. Plus de 140 images : tableaux célèbres, animaux, gastronomie, pays et bien plus. Gratuit sur Android, avec publicités.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lfsaapps.github.io/puzzles/apresentacao/fr/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Puzzles et Différences">
+<meta property="og:image" content="https://lfsaapps.github.io/puzzles/apresentacao/img/fr/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ec">
+<link rel="icon" href="../img/icone.webp">
+<style>
+  :root {
+    --tinta: #172033; --mudo: #5a6578; --fundo: #f6f3ec; --cartao: #ffffff; --linha: #e7e1d3;
+    --noite: #131c33; --ouro: #ffc233; --raio: 24px;
+    --sombra: 0 1px 2px rgba(23,32,51,.06), 0 12px 32px rgba(23,32,51,.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fundo); line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  ul { list-style: none; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #2b64f0; outline-offset: 2px; }
+  .saltar { position: absolute; left: -9999px; top: 8px; z-index: 50; background: #fff; padding: 8px 14px; border-radius: 10px; }
+  .saltar:focus { left: 12px; }
+  .tambem { margin-top: 36px; }
+  .tambem h3 { font-size: 22px; margin-bottom: 14px; }
+  .tambem ul { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .tambem li { display: flex; gap: 12px; background: var(--cartao); border: 1px solid var(--linha); border-radius: 18px; padding: 14px 16px; }
+  .tambem li > span { font-size: 24px; line-height: 1.2; }
+  .tambem li p { color: var(--mudo); font-size: 15px; margin-top: 2px; }
+  @media (min-width: 720px) { .desliza { display: none; } }
+  @media (max-width: 719px) { .passo img { width: 52%; max-height: 260px; object-fit: cover; object-position: top; margin-left: auto; margin-right: auto; } }
+  .faixa { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+  /* cabeçalho */
+  .topo { position: sticky; top: 0; z-index: 20; background: rgba(246,243,236,.9); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--linha); }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 60px; }
+  .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 20px; font-weight: 900; letter-spacing: -.02em; }
+  .marca img { width: 34px; height: 34px; border-radius: 22%; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .marca small { font-weight: 500; color: var(--mudo); font-size: 14px; }
+  .menu { display: flex; align-items: center; gap: 4px; }
+  .menu a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 8px 12px; border-radius: 999px; }
+  .menu a:hover { background: rgba(23,32,51,.07); }
+  .menu a.cta { background: var(--tinta); color: #fff; }
+
+  /* herói */
+  .heroi { padding: 40px 0 44px; background:
+      radial-gradient(900px 380px at 85% -10%, rgba(255,194,51,.4), transparent 60%),
+      radial-gradient(700px 360px at 0% 10%, rgba(43,100,240,.12), transparent 60%); }
+  .heroi .faixa { display: grid; gap: 30px; align-items: center; }
+  .etiqueta { display: inline-block; font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #7a5a00; background: #fff1c9; border-radius: 999px; padding: 5px 12px; }
+  h1 { font-size: clamp(34px, 8.6vw, 58px); line-height: 1.05; letter-spacing: -.035em; font-weight: 900; margin-top: 14px; }
+  .sub { font-size: clamp(17px, 4.2vw, 20px); color: var(--mudo); margin-top: 16px; max-width: 52ch; }
+  .lojas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  a.loja { display: inline-block; text-decoration: none; background: var(--tinta); color: #fff; border-radius: 14px; padding: 11px 22px; font-weight: 800; font-size: 17px; min-width: 168px; text-align: center; line-height: 1.25; }
+  a.loja small { display: block; font-weight: 600; font-size: 12px; opacity: .8; }
+  a.loja:hover { filter: brightness(1.15); }
+  .gratis { margin-top: 12px; font-weight: 800; font-size: 15px; }
+  .gratis span { color: var(--mudo); font-weight: 600; }
+  .telemovel { justify-self: center; width: min(78%, 300px); }
+  .telemovel img { border-radius: 26px; box-shadow: 0 22px 50px rgba(23,32,51,.28); }
+
+  /* secções */
+  section { padding: 52px 0; }
+  .cab { margin-bottom: 28px; max-width: 62ch; }
+  h2 { font-size: clamp(27px, 6vw, 38px); line-height: 1.1; letter-spacing: -.03em; font-weight: 900; }
+  .cab p { color: var(--mudo); margin-top: 10px; font-size: 17px; }
+
+  /* cartões de funções */
+  .funcoes { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  .funcao { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: 20px; box-shadow: var(--sombra); padding: 20px 20px 22px; display: flex; gap: 16px; align-items: flex-start; }
+  .ico { flex: none; width: 48px; height: 48px; border-radius: 15px; background: #fff1c9; display: grid; place-items: center; font-size: 25px; line-height: 1; }
+  .funcao h3 { font-size: 18px; line-height: 1.25; letter-spacing: -.01em; }
+  .funcao p { color: var(--mudo); font-size: 15px; margin-top: 4px; }
+  .selo { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #7a5a00; background: #ffe69a; border-radius: 999px; padding: 2px 8px; vertical-align: 2px; margin-left: 4px; }
+  .e-mais { margin-top: 22px; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
+
+  /* galeria */
+  .galeria { margin-top: 38px; }
+  .galeria h3 { font-size: 20px; letter-spacing: -.02em; margin-bottom: 14px; }
+  .tira { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 18px; margin: 0 -20px; -webkit-overflow-scrolling: touch; }
+  .tira figure { flex: none; width: 210px; scroll-snap-align: start; }
+  .tira img { border-radius: 18px; box-shadow: var(--sombra); }
+  .tira figcaption { font-size: 13.5px; font-weight: 700; color: var(--mudo); margin-top: 8px; text-align: center; }
+
+  /* passos */
+  .passos { display: grid; gap: 22px; grid-template-columns: 1fr; counter-reset: p; }
+  .passo { background: var(--cartao); border: 1px solid rgba(23,32,51,.05); border-radius: var(--raio); box-shadow: var(--sombra); padding: 24px 22px 0; overflow: hidden; display: flex; flex-direction: column; }
+  .passo .num { width: 38px; height: 38px; border-radius: 50%; background: var(--ouro); display: grid; place-items: center; font-weight: 900; font-size: 18px; }
+  .passo h3 { font-size: 21px; letter-spacing: -.02em; margin-top: 12px; }
+  .passo p { color: var(--mudo); margin-top: 6px; font-size: 15.5px; }
+  .passo img { width: 70%; max-width: 230px; margin: 20px auto 0; border-radius: 16px 16px 0 0; box-shadow: 0 -4px 24px rgba(23,32,51,.12); }
+
+  /* confiança */
+  .noite { background: var(--noite); color: #eef1f8; border-radius: 32px; margin: 0 12px; }
+  .noite .faixa { display: grid; gap: 30px; align-items: center; }
+  .noite h2 { color: #fff; }
+  .noite .cab p { color: #aab4cb; }
+  .confianca { display: grid; gap: 14px; margin-top: 4px; }
+  .confianca li { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.13); border-radius: 18px; padding: 16px 18px; }
+  .confianca b { display: block; font-size: 17px; color: var(--ouro); }
+  .confianca span { color: #d3daea; font-size: 15px; }
+  .noite .telemovel { width: min(70%, 250px); }
+  .noite .telemovel img { box-shadow: 0 22px 50px rgba(0,0,0,.45); }
+
+  /* história */
+  .historia { background: var(--cartao); border-radius: var(--raio); box-shadow: var(--sombra); padding: 28px 24px; max-width: 760px; border: 1px solid rgba(23,32,51,.05); }
+  .historia h2 { font-size: clamp(24px, 5.4vw, 32px); }
+  .historia p { margin-top: 14px; font-size: 17px; }
+  .retrato { margin-top: 18px; max-width: 320px; }
+  .retrato img { border-radius: 18px; }
+  .retrato figcaption { margin-top: 6px; font-size: 13px; color: var(--mudo); }
+  @media (min-width: 720px) { .historia { display: grid; grid-template-columns: 1fr 260px; column-gap: 28px; grid-template-rows: auto 1fr; } .historia p { align-self: start; } .historia h2, .historia p { grid-column: 1; } .retrato { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; } }
+  .provisorio { display: inline-block; margin-top: 16px; font-size: 13px; font-weight: 800; color: #8a2b00; background: #ffe3d3; border: 1px dashed #d9763f; border-radius: 10px; padding: 6px 10px; }
+
+  /* imprensa */
+  .imprensa-lista { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .imprensa-lista li { background: var(--cartao); border: 1px solid var(--linha); border-radius: 999px; padding: 9px 18px; font-weight: 800; }
+  .imprensa-lista small { font-weight: 600; color: var(--mudo); }
+  .mais-imp { margin-top: 18px; }
+  .mais-imp a { font-weight: 800; }
+
+  /* perguntas */
+  .perguntas { display: grid; gap: 10px; max-width: 820px; }
+  details { background: var(--cartao); border: 1px solid var(--linha); border-radius: 16px; }
+  summary { cursor: pointer; list-style: none; padding: 16px 48px 16px 18px; font-weight: 800; font-size: 16.5px; position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 500; color: var(--mudo); }
+  details[open] summary::after { content: "–"; }
+  details p { padding: 0 18px 18px; color: #2c374b; font-size: 15.5px; }
+
+  /* chamada final */
+  .final { text-align: center; padding: 56px 0 64px; }
+  .final .lojas { justify-content: center; }
+  .final p.n { color: var(--mudo); margin-top: 14px; font-size: 14.5px; }
+
+  /* rodapé */
+  footer { background: var(--tinta); color: #d7dceb; padding: 30px 0 36px; font-size: 14.5px; }
+  footer .faixa { display: grid; gap: 14px; }
+  footer a { color: #fff; font-weight: 700; }
+  .redes { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .aviso-vet { opacity: .85; }
+
+  @media (min-width: 720px) {
+    .funcoes { grid-template-columns: 1fr 1fr; }
+    .passos { grid-template-columns: repeat(3, 1fr); }
+    .tira { padding: 4px 0 18px; margin: 0; overflow: visible; display: grid; grid-template-columns: repeat(5, 1fr); }
+    .tira figure { width: auto; }
+  }
+  @media (min-width: 960px) {
+    .heroi { padding: 64px 0 72px; }
+    .heroi .faixa { grid-template-columns: 1.1fr .9fr; gap: 56px; }
+    .funcoes { grid-template-columns: repeat(4, 1fr); }
+    .funcao { flex-direction: column; gap: 14px; }
+    .noite { margin: 0 auto; max-width: 1136px; }
+    .noite .faixa { grid-template-columns: 1.15fr .85fr; gap: 48px; }
+    .noite { padding: 20px 0; }
+  }
+  @media (max-width: 560px) { .menu a:not(.cta) { display: none; } .marca small { display: none; } }
+  
+  h1 { overflow-wrap: break-word; hyphens: manual; }
+.ico{background:#e2ebff}.heroi{background:radial-gradient(900px 380px at 85% -10%,rgba(38,92,196,.28),transparent 60%),radial-gradient(700px 360px at 0% 10%,rgba(255,194,51,.25),transparent 60%)}
+  .temas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.temas li{background:var(--cartao);border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}
+  @media(min-width:960px){.funcoes{grid-template-columns:repeat(3,1fr)}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Puzzles et Différences","alternateName":"Puzzles e Diferenças","description":"Assemblez des puzzles de 9 à 64 pièces et trouvez les différences entre deux images. Plus de 140 images : tableaux célèbres, animaux, gastronomie, pays et bien plus. Gratuit sur Android, avec publicités.","url":"https://lfsaapps.github.io/puzzles/apresentacao/fr/","operatingSystem":"Android","applicationCategory":"GameApplication","inLanguage":"fr","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"installUrl":"https://play.google.com/store/apps/details?id=pt.lfsaapps.puzzles","author":{"@type":"Organization","name":"LFSA Apps","url":"https://lfsaapps.github.io/","email":"lfsaapps@gmail.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Quelle est une bonne app de jeu des différences sur mobile ?","acceptedAnswer":{"@type":"Answer","text":"Puzzles et Différences est une app gratuite pour Android avec plus de 140 images. Dans chacune, vous cherchez 3, 5, 7 ou jusqu'à 10 différences, selon le niveau, et la même image est aussi un puzzle."}},{"@type":"Question","name":"Est-ce la même chose que le jeu des 7 erreurs ?","acceptedAnswer":{"@type":"Answer","text":"C'est le même type de jeu : deux images presque identiques, et il faut trouver ce qui a changé. Ici, vous choisissez combien de différences chercher, de 3 à 10."}},{"@type":"Question","name":"Combien de pièces ont les puzzles ?","acceptedAnswer":{"@type":"Answer","text":"Vous pouvez choisir 9, 16, 36 ou 64 pièces pour chaque image. Quand la pièce est proche de sa place, elle s'emboîte toute seule."}},{"@type":"Question","name":"Est-ce gratuit ?","acceptedAnswer":{"@type":"Answer","text":"Oui. L'app est gratuite et sans achats intégrés. Elle contient des publicités, uniquement pendant les pauses, jamais au milieu d'un puzzle. Certaines images se débloquent avec les pièces du jeu, que l'on gagne en jouant, avec le défi du jour ou en regardant une vidéo."}},{"@type":"Question","name":"Y a-t-il une limite de temps ?","acceptedAnswer":{"@type":"Answer","text":"Non. Le chrono affiche seulement votre temps et n'arrête jamais la partie. Si vous partez, la partie est enregistrée et reprend là où vous l'avez laissée."}},{"@type":"Question","name":"Faut-il créer un compte ?","acceptedAnswer":{"@type":"Answer","text":"Non. On ouvre et on joue. Votre progression est enregistrée uniquement sur votre téléphone."}},{"@type":"Question","name":"Quelles images y a-t-il ?","acceptedAnswer":{"@type":"Answer","text":"Tableaux célèbres, chiens et chats, gastronomie, boutiques et petits coins, foires et fêtes, voyages et transports, pays, animaux, fleurs, monuments et paysages."}},{"@type":"Question","name":"Les images sont-elles créées par intelligence artificielle ?","acceptedAnswer":{"@type":"Answer","text":"Les peintures du thème Tableaux sont de vraies œuvres d'art du domaine public. Les autres images ont été créées avec l'IA. Les différences de toutes les images ont également été réalisées avec l'IA."}},{"@type":"Question","name":"L'app est-elle disponible sur iPhone ?","acceptedAnswer":{"@type":"Answer","text":"Pour l'instant, elle est uniquement sur Google Play, pour Android."}},{"@type":"Question","name":"En quelles langues est-elle ?","acceptedAnswer":{"@type":"Answer","text":"En 7 langues : français, portugais du Portugal et du Brésil, anglais, espagnol, allemand et italien."}}]}</script>
+</head>
+<body>
+<a class="saltar" href="#jogos">Aller au contenu</a>
+<header class="topo"><div class="faixa barra">
+<a class="marca" href="#topo"><img src="../img/icone.webp" alt="" width="34" height="34">Puzzles et Différences <small>par LFSA Apps</small></a>
+<nav class="menu"><a href="#jogos">Jeux</a><a href="#passos">Comment jouer</a><a href="#perguntas">Questions</a><a class="cta" href="#instalar">Installer</a></nav>
+</div></header>
+<main id="topo">
+<div class="heroi"><div class="faixa"><div>
+<span class="etiqueta">Deux passe-temps dans une seule app</span>
+<h1>Puzzles et jeu des différences</h1>
+<p class="sub">Plus de 140 images pleines de couleurs. Pour chacune, vous pouvez assembler le puzzle ou trouver les différences, tranquillement et à votre rythme.</p>
+<div id="instalar"><div class="lojas"><a class="loja" aria-label="Installer Puzzles et Différences depuis Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.puzzles&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao">Google Play<small>Android</small></a></div></div>
+<p class="gratis">Gratuit, sans achats intégrés <span>· avec publicités, uniquement pendant les pauses</span></p>
+</div><div class="telemovel"><img src="../img/fr/2-diferencas.webp" width="540" height="960" fetchpriority="high" alt="Deux images presque identiques, avec les différences trouvées entourées"></div></div></div>
+
+<section id="jogos"><div class="faixa">
+<div class="cab"><h2>Deux jeux dans chaque image</h2><p>Pour se détendre quelques minutes ou tout un après-midi.</p></div>
+<ul class="funcoes">
+<li class="funcao"><div class="ico" aria-hidden="true">🧩</div><div><h3>Puzzles</h3><p>9, 16, 36 ou 64 pièces. Faites glisser la pièce à sa place : quand elle est proche, elle s'emboîte toute seule.</p></div></li>
+<li class="funcao"><div class="ico" aria-hidden="true">🔍</div><div><h3>Jeu des différences</h3><p>Trouvez 3, 5, 7 ou jusqu'à 10 différences entre deux images, des plus visibles aux plus discrètes.</p></div></li>
+<li class="funcao"><div class="ico" aria-hidden="true">📅</div><div><h3>Défi du jour</h3><p>Un nouveau défi chaque jour, le même pour tout le monde, avec des pièces à gagner.</p></div></li>
+<li class="funcao"><div class="ico" aria-hidden="true">🧺</div><div><h3>Pièces toujours bien rangées</h3><p>Jamais en tas. Le bouton « Bords » aide à commencer par le contour dans les grands puzzles.</p></div></li>
+<li class="funcao"><div class="ico" aria-hidden="true">💡</div><div><h3>Des indices au besoin</h3><p>Un coup de pouce pour la pièce ou la différence qui se cache.</p></div></li>
+<li class="funcao"><div class="ico" aria-hidden="true">🏆</div><div><h3>Étoiles et succès</h3><p>De 1 à 4 étoiles par image dans chaque jeu et 15 succès à obtenir.</p></div></li>
+</ul>
+<h3 style="margin-top:38px;font-size:20px">Des images pour tous les goûts</h3>
+<ul class="temas"><li>🎨 Tableaux célèbres</li><li>🐶 Chiens et chats</li><li>🍰 Gastronomie</li><li>🏪 Boutiques et petits coins</li><li>🎡 Foires et fêtes</li><li>🚂 Voyages et transports</li><li>🌍 Pays</li><li>🦊 Animaux</li><li>🌻 Fleurs</li><li>🏰 Monuments</li><li>🏞️ Paysages</li></ul>
+<p class="e-mais">Et bien plus encore.</p>
+<div class="galeria"><h3>Un aperçu de l'app<span class="desliza"> (faites glisser →)</span></h3>
+<div class="tira"><figure><img src="../img/fr/1-puzzle.webp" width="540" height="960" loading="lazy" decoding="async" alt="Puzzles"><figcaption>Puzzles</figcaption></figure><figure><img src="../img/fr/2-diferencas.webp" width="540" height="960" loading="lazy" decoding="async" alt="Jeu des différences"><figcaption>Jeu des différences</figcaption></figure><figure><img src="../img/fr/3-temas.webp" width="540" height="960" loading="lazy" decoding="async" alt="Les thèmes"><figcaption>Les thèmes</figcaption></figure><figure><img src="../img/fr/4-imagens.webp" width="540" height="960" loading="lazy" decoding="async" alt="Choisir l'image"><figcaption>Choisir l'image</figcaption></figure><figure><img src="../img/fr/7-dificuldade.webp" width="540" height="960" loading="lazy" decoding="async" alt="Choisir la difficulté"><figcaption>Choisir la difficulté</figcaption></figure></div></div>
+</div></section>
+
+<section id="passos" style="padding-top:8px"><div class="faixa">
+<div class="cab"><h2>Comment jouer</h2></div><div class="passos">
+<div class="passo" style="padding-bottom:24px"><div class="num">1</div><h3>Choisissez une image</h3><p>Il y a 11 thèmes, des tableaux célèbres aux chiens et chats.</p></div>
+<div class="passo" style="padding-bottom:24px"><div class="num">2</div><h3>Choisissez la difficulté</h3><p>Quatre niveaux, de Facile à Maître, pour chaque image et chaque jeu.</p></div>
+<div class="passo" style="padding-bottom:24px"><div class="num">3</div><h3>Jouez à votre rythme</h3><p>Vous devez partir ? La partie est enregistrée et reprend là où vous l'avez laissée.</p></div>
+</div></div></section>
+
+<section style="padding:0 0 52px"><div class="noite" style="padding:48px 0"><div class="faixa"><div>
+<div class="cab"><h2>Pourquoi c'est différent</h2><p>Conçue pour se détendre, sans se presser.</p></div>
+<ul class="confianca"><li><b>Deux jeux dans une seule app</b><span>La même image donne un puzzle et un jeu des différences.</span></li>
+<li><b>Pas de course contre la montre</b><span>Le chrono ne fait que compter votre temps, il n'arrête jamais la partie.</span></li>
+<li><b>N'interrompt jamais un puzzle</b><span>Les publicités n'apparaissent que pendant les pauses.</span></li>
+<li><b>Sans compte et sans inscription</b><span>On ouvre et on joue. Votre progression est enregistrée uniquement sur votre téléphone.</span></li></ul></div>
+<div class="telemovel"><img src="../img/fr/1-puzzle.webp" width="540" height="960" loading="lazy" decoding="async" alt="Puzzle de 36 pièces représentant un renard, presque terminé"></div></div></div></section>
+
+<section id="perguntas" style="padding-top:8px"><div class="faixa"><div class="cab"><h2>Questions fréquentes</h2></div>
+<div class="perguntas"><details><summary>Quelle est une bonne app de jeu des différences sur mobile ?</summary><p>Puzzles et Différences est une app gratuite pour Android avec plus de 140 images. Dans chacune, vous cherchez 3, 5, 7 ou jusqu'à 10 différences, selon le niveau, et la même image est aussi un puzzle.</p></details>
+<details><summary>Est-ce la même chose que le jeu des 7 erreurs ?</summary><p>C'est le même type de jeu : deux images presque identiques, et il faut trouver ce qui a changé. Ici, vous choisissez combien de différences chercher, de 3 à 10.</p></details>
+<details><summary>Combien de pièces ont les puzzles ?</summary><p>Vous pouvez choisir 9, 16, 36 ou 64 pièces pour chaque image. Quand la pièce est proche de sa place, elle s'emboîte toute seule.</p></details>
+<details><summary>Est-ce gratuit ?</summary><p>Oui. L'app est gratuite et sans achats intégrés. Elle contient des publicités, uniquement pendant les pauses, jamais au milieu d'un puzzle. Certaines images se débloquent avec les pièces du jeu, que l'on gagne en jouant, avec le défi du jour ou en regardant une vidéo.</p></details>
+<details><summary>Y a-t-il une limite de temps ?</summary><p>Non. Le chrono affiche seulement votre temps et n'arrête jamais la partie. Si vous partez, la partie est enregistrée et reprend là où vous l'avez laissée.</p></details>
+<details><summary>Faut-il créer un compte ?</summary><p>Non. On ouvre et on joue. Votre progression est enregistrée uniquement sur votre téléphone.</p></details>
+<details><summary>Quelles images y a-t-il ?</summary><p>Tableaux célèbres, chiens et chats, gastronomie, boutiques et petits coins, foires et fêtes, voyages et transports, pays, animaux, fleurs, monuments et paysages.</p></details>
+<details><summary>Les images sont-elles créées par intelligence artificielle ?</summary><p>Les peintures du thème Tableaux sont de vraies œuvres d'art du domaine public. Les autres images ont été créées avec l'IA. Les différences de toutes les images ont également été réalisées avec l'IA.</p></details>
+<details><summary>L'app est-elle disponible sur iPhone ?</summary><p>Pour l'instant, elle est uniquement sur Google Play, pour Android.</p></details>
+<details><summary>En quelles langues est-elle ?</summary><p>En 7 langues : français, portugais du Portugal et du Brésil, anglais, espagnol, allemand et italien.</p></details></div></div></section>
+
+<div class="final"><div class="faixa"><h2>Par quelle image allez-vous commencer ?</h2><div class="lojas"><a class="loja" aria-label="Installer Puzzles et Différences depuis Google Play (Android)" href="https://play.google.com/store/apps/details?id=pt.lfsaapps.puzzles&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dapresentacao">Google Play<small>Android</small></a></div>
+<p class="n">Vos suggestions et critiques sont les bienvenues : <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p></div></div>
+</main>
+<footer><div class="faixa">
+<p>Responsable : Luís Almeida (LFSA Apps) · <a href="mailto:lfsaapps@gmail.com">lfsaapps@gmail.com</a></p>
+<p><a href="../../">Politique de confidentialité</a> · <a href="../../../">LFSA Apps</a></p>
+<p class="aviso-vet">© 2026 LFSA Apps</p></div></footer>
+</body></html>

@@ -34,6 +34,12 @@
 - Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.contasdaobra
 - App Store: https://apps.apple.com/app/id6833074391
 
+### Puzzles e Diferenças (Jigsaw Puzzles & Differences)
+- Jigsaw puzzles (9, 16, 36 or 64 pieces) and spot the difference (3 to 10 differences) in one app, with more than 140 pictures: famous paintings, cats and dogs, food, countries, animals, flowers, landscapes, monuments and more. Every picture has both games. Daily challenge, hints, no time limit.
+- For anyone who enjoys calm puzzle games, age 13+. Android. Free with ads, no in-app purchases, no account. Languages: English, Portuguese (Portugal and Brazil), Spanish, French, German, Italian.
+- Page: https://lfsaapps.github.io/puzzles/apresentacao/en/
+- Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.puzzles
+
 ### Terra a Terra
 - Word game in European Portuguese: a journey through the 308 municipalities of Portugal (924 games), each giving an illustrated stamp, with a new daily challenge.
 - For word game players, age 13+. Android and iPhone. Free with ads, no in-app purchases, no account.
@@ -55,5 +61,6 @@ A LFSA Apps é Luís Almeida, programador independente em Portugal, que faz apli
 - **Sueca & Bisca**: oito jogos (Sueca, Bisca, Copas, Truco, Sobe e Desce, Oito Maluco, Peixinho e Dominó), contra o computador ou com amigos por código de sala. Android e iPhone. Grátis com anúncios, sem compras na app e sem dinheiro a sério. https://lfsaapps.github.io/cartas/apresentacao/
 - **MediStock**: lembrete de medicamentos com stock das caixas, leitura da caixa com a câmara, consultas, tensão e glicemia, gastos com a saúde e relatório em PDF. Android (alarme com voz) e iPhone (notificação). Grátis com anúncios, Premium opcional. Não é um dispositivo médico. https://lfsaapps.github.io/medistock/apresentacao/
 - **Contas da Obra**: orçamentos em PDF, gastos, horas, quem deve e lucro de cada obra, com calculadoras de material, para pintores, pedreiros, eletricistas, canalizadores e remodelações. Não emite faturas. Android e iPhone. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/contasdaobra/apresentacao/
+- **Puzzles e Diferenças**: puzzles de peças (9 a 64) e jogo das diferenças (3 a 10) numa só app, com mais de 140 imagens; cada imagem tem os dois jogos. Android. Grátis com anúncios, sem compras na app e sem conta. https://lfsaapps.github.io/puzzles/apresentacao/
 - **Terra a Terra**: jogo de palavras em português de Portugal pelos 308 concelhos, com selos ilustrados. Para maiores de 13 anos. Android e iPhone. Grátis com anúncios, sem compras. https://lfsaapps.github.io/terraaterra/apresentacao/
 - **BancaPro**: caderno de registo e gestão de banca de apostas desportivas. Não é uma casa de apostas: na app não se aposta. Só para maiores de 18 anos, só Android, não disponível no Brasil. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/bancapro/apresentacao/
