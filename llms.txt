@@ -13,7 +13,7 @@
 - App Store: https://apps.apple.com/app/id6829416820
 
 ### Sueca & Bisca (Sueca: Classic Card Games)
-- Eight card and tile games: Sueca, Bisca/Briscola, Hearts, Brazilian Truco, Rams, Crazy Eights, Go Fish and Dominoes. Play against the computer or with friends using a room code; same daily hand for everyone.
+- Eight card and tile games: Sueca, Bisca/Briscola, Hearts, Brazilian Truco, Rams, Crazy Eights, Go Fish and Dominoes. Play against the computer or with friends using a room code; same daily hand for everyone. You can shuffle and cut the cards yourself, challenge a friend on the daily hand, climb 50 levels and choose from 13 tables.
 - For card players and learners. Android and iPhone. Free with ads, no in-app purchases, no betting and no real money.
 - Page: https://lfsaapps.github.io/cartas/apresentacao/en/
 - Google Play: https://play.google.com/store/apps/details?id=pt.lfsaapps.cartas
@@ -58,7 +58,7 @@
 A LFSA Apps é Luís Almeida, programador independente em Portugal, que faz aplicações simples para o telemóvel.
 
 - **PetCare**: caderneta de saúde do cão, do gato e de outros animais, com lembretes de vacinas, desparasitações e medicação e cartaz «Animal perdido». Android e iPhone. Grátis com anúncios, Premium opcional. Não substitui o médico veterinário. https://lfsaapps.github.io/petcare/apresentacao/
-- **Sueca & Bisca**: oito jogos (Sueca, Bisca, Copas, Truco, Sobe e Desce, Oito Maluco, Peixinho e Dominó), contra o computador ou com amigos por código de sala. Android e iPhone. Grátis com anúncios, sem compras na app e sem dinheiro a sério. https://lfsaapps.github.io/cartas/apresentacao/
+- **Sueca & Bisca**: oito jogos (Sueca, Bisca, Copas, Truco, Sobe e Desce, Oito Maluco, Peixinho e Dominó), contra o computador ou com amigos por código de sala. Dá para baralhar e partir as cartas, desafiar um amigo na Mão do dia, subir 50 níveis e escolher entre 13 mesas. Android e iPhone. Grátis com anúncios, sem compras na app e sem dinheiro a sério. https://lfsaapps.github.io/cartas/apresentacao/
 - **MediStock**: lembrete de medicamentos com stock das caixas, leitura da caixa com a câmara, consultas, tensão e glicemia, gastos com a saúde e relatório em PDF. Android (alarme com voz) e iPhone (notificação). Grátis com anúncios, Premium opcional. Não é um dispositivo médico. https://lfsaapps.github.io/medistock/apresentacao/
 - **Contas da Obra**: orçamentos em PDF, gastos, horas, quem deve e lucro de cada obra, com calculadoras de material, para pintores, pedreiros, eletricistas, canalizadores e remodelações. Não emite faturas. Android e iPhone. Grátis com anúncios, Premium opcional. https://lfsaapps.github.io/contasdaobra/apresentacao/
 - **Puzzles e Diferenças**: puzzles de peças (9 a 64) e jogo das diferenças (3 a 10) numa só app, com mais de 140 imagens; cada imagem tem os dois jogos. Android. Grátis com anúncios, sem compras na app e sem conta. https://lfsaapps.github.io/puzzles/apresentacao/
